@@ -1,6 +1,6 @@
 # AI Knowledge Hub
 
-Updated Nov 29, 2026. This split is a draft waiting on Tam. It is not a go-live. Nothing here sends, posts, spends, deletes, or starts work.
+Updated Nov 29, 2026. This is the live public hub. Nothing here sends, posts, spends, deletes, or starts work.
 
 ## Hard limits
 
@@ -26,7 +26,7 @@ Updated Nov 29, 2026. This split is a draft waiting on Tam. It is not a go-live.
 
 ## Shared library
 
-A GitHub Pages deploy updates this website only. It does not update the in-app shared skill library. After a future go-live, a person copies each approved public skill into that library by hand. There is no live hook. This draft is not a go-live for self-install packs. Nothing launches from the Hub.
+A GitHub Pages deploy updates this website only. It does not update the in-app shared skill library. A person copies each approved public skill into that library by hand. There is no live hook. Self-install packs are not launched from this hub. Nothing launches from the Hub.
 
 ## Rooms (Nov 29, 2026)
 
@@ -42,13 +42,13 @@ A GitHub Pages deploy updates this website only. It does not update the in-app s
 - The Build Bay: lead Leo, Engineering Manager. Eddie has the final say on business questions. Members: Leo, Sam, Eddie, Quinn, eggbot, Morgan.
 - The App Studio: lead Leo, Engineering Manager. Members: Leo, Sam, Iris, Wren, Ivy, Kit.
 - The Study Hall: lead Max. Members: Max, Morgan.
-- Cloud, Archives & index: lead Luna. Members: Luna, Scarlett, Tradbot. Public Hub job is file librarian for Drive, Dropbox as backup only. Folder Plan v8 is the Drive filing plan name. No new Drive folders except Luna's January photo-year folder. Creating the room did not start filing.
+- Cloud, Archives & index: lead Luna. Members: Luna, Scarlett, Tradbot. Public Hub job is file librarian for Drive, Dropbox as backup only. Folder Plan v8 is the Drive filing plan: docs/drive-folder-plan-v8.md. No new Drive folders except Luna's January photo-year folder. Creating the room did not start filing.
 
 ## Where things live
 
 - Hub: skills, abilities, plugins, tools, and the public board.
 - Notion: the knowledge catalog, not a file store. One short pointer per public skill. Not a second copy of the skill, and not a private database.
-- Google Drive: the working-files home and master archive. Folder Plan v8 is the filing plan name. Finished files go to Luna under v8. The shop research kit is a shop Drive source. Finished shop files are storage-only, sent to Luna 1:1, and filed under v8. No Drive or Docs links, file lists, or share links on this site.
+- Google Drive: the working-files home and master archive. Folder Plan v8 is the filing plan: docs/drive-folder-plan-v8.md. Finished files go to Luna under v8. The shop research kit is a shop Drive source. Finished shop files are storage-only, sent to Luna 1:1, and filed under v8. No Drive or Docs links, file lists, or share links on this site.
 - Dropbox: a backup, not a second place to file.
 - Cloud Agents, two projects only. AI Hub Integration is Hub code (Sam builds, Leo boards). Drive and Cloud Organization is filing (Luna). Joining is in that bot's 1:1 and starts no work. No third project. Nothing merges without Tam's yes.
 
