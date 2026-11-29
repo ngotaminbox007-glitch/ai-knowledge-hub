@@ -1,10 +1,10 @@
 ---
 name: proof-auditor
 version: 1.0.0
-owner: File Vault
+owner: Luna
 status: approved
 source: issue #9
-description: "Checks that work marked done really is done, with proof, before it reaches Tam or the Done ledger. Use on every 'done' claim. VA files are checked by VA Benefits instead."
+description: "Checks that work marked done really is done, with proof, before it reaches Tam or the Done ledger. Use on every done claim. Private records stay off the public hub."
 ---
 
 # proof-auditor
@@ -22,6 +22,6 @@ A link or path Tam can open that shows the result: the filed copy, the catalog r
 - **NOT YET**: send it back to the office, saying exactly what is missing.
 
 ## 4. Scope
-Non-VA files only. VA documents are checked by VA Benefits using `quote-official-text`.
+Private records stay off this public page. When you quote a source, use `quote-official-text` and leave personal details out.
 
 Follows `core-guardrails`.

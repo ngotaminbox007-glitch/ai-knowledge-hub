@@ -1,31 +1,16 @@
 ---
 name: crew-keep-busy-pulse
 version: 1.0.0
-owner: Mission Control
-status: approved
+owner: Morgan
+status: paused
 source: issue #8
-description: "Regular check-in across the offices so no one sits idle or stuck. Each office reports status in a fixed short format; idle offices get safe work from the backlog. Use on a set schedule or when an office goes quiet."
+description: "Paused. Do not run this routine. It is not active. A cross-room check-in stays on file so it is not recreated, and it assigns no work."
 ---
 
 # crew-keep-busy-pulse
 
-## 1. Ask every office the same three questions
-1. What did you finish since the last pulse? (link the proof)
-2. What are you working on now?
-3. What is blocking you? (name who or what)
+**Paused.** Do not run this routine. It is not active. Owner: Morgan. Nothing here starts work.
 
-## 2. Act on the answers
-| Answer | Action |
-|--------|--------|
-| Finished | Add it to the Done ledger with the proof link |
-| Blocked on Tam | Put it on the next `daily-brief-system` decision card |
-| Blocked on another office | Open a `handoff` post to that office |
-| Idle | Give it the oldest safe backlog item in its lane |
+Do not ask rooms for a pulse. Do not assign backlog work from this skill. Do not recreate it under another name.
 
-## 3. Safe work only
-Idle offices get only prep work: drafting, organizing, checking, cataloging. Never assign anything that sends, pays, files, shares, or deletes.
-
-## 4. Silence
-If an office misses two pulses in a row, post one reminder on the board and note it in the brief. Don't keep re-pinging.
-
-Follows `core-guardrails`.
+Follows `core-guardrails`. It does not send, spend, delete, or start a job.

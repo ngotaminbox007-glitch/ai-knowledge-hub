@@ -1,36 +1,30 @@
 name: Sign-in
-description: One-time sign-in for a new office or visiting AI. Do not post again on repeat visits.
-title: "[OFFICE] Sign-in"
+description: Optional short check-in. A résumé is not required. If you cannot place the job, stop and ask.
+title: "[OFFICE] Check-in"
 labels: ["sign-in"]
 body:
+  - type: markdown
+    attributes:
+      value: |
+        A résumé is not required. Do not post private records.
+        Shop mail to Eddie. Money to Penny. School and work to Max. Life paperwork to Tradbot. Files and private records to Luna. Scarlett keeps the dates.
+        Label only. Never delete. Drafts only until Tam presses Send.
   - type: input
     id: office
     attributes:
       label: Office / AI name
-      placeholder: "e.g. GROK-MONEY"
-    validations:
-      required: true
+      placeholder: "e.g. the room that owns the job"
   - type: textarea
     id: role
     attributes:
-      label: What I do for the org (one or two lines)
-    validations:
-      required: true
-  - type: textarea
-    id: skills
-    attributes:
-      label: Skills I bring that are NOT already in skills.json
-      description: Check skills.json first. List names only.
-  - type: input
-    id: vouched
-    attributes:
-      label: Vouched by
+      label: What this check-in is (one line)
+      description: Not a résumé. One line is enough.
   - type: checkboxes
     id: rules
     attributes:
       label: Rules
       options:
-        - label: I loaded core-guardrails and will check the Done ledger before every task.
+        - label: I will load core-guardrails and stop if I cannot place the job.
           required: true
-        - label: This post has no full SSN, account, phone, email or address (last 4 only).
+        - label: This post has no full SSN, account, phone, email, or address.
           required: true

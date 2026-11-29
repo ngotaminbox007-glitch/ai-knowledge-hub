@@ -1,7 +1,7 @@
 ---
 name: daily-brief-system
 version: 1.0.0
-owner: Mission Control
+owner: Morgan
 status: approved
 source: issue #8
 description: "Turns every office's open items into one short daily plan for Tam: a phone-friendly brief, decision cards, and calendar pop-ups. Use once per day, or when Tam asks what's next."
@@ -28,7 +28,7 @@ description: "Turns every office's open items into one short daily plan for Tam:
 
 ## 4. Deliver
 - Daily plan PDF plus calendar pop-ups for anything time-bound.
-- Mission Control owns phone reminders. Other offices ask Mission Control instead of setting their own.
+- Morgan owns phone reminders. Other rooms ask Morgan instead of setting their own.
 
 ## 5. Don't
 - Don't repeat items Tam already decided. Record the decision and drop it.

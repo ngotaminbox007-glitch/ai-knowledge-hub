@@ -1,14 +1,14 @@
 ---
 name: core-guardrails
 version: 1.0.0
-owner: Mission Control
+owner: Morgan
 status: approved
 description: "Shared safety rules every office loads before any task. Merges draft-until-send, phone-and-pii-hygiene and hold-open into one skill. Use at the start of every session and before anything is sent, submitted, shared, uploaded or deleted."
 ---
 
 # core-guardrails
 
-One copy, one update. Every office (Money, File Vault, Mission Control, Mail & Schedule, VA Benefits, School & Work, Photo Desk, visitors) loads this skill. If an office skill disagrees with this file, this file wins.
+One copy, one update. Every room loads this skill before a task. draft-until-send lives in this file and is not a separate live skill. If another skill disagrees with this file, this file wins.
 
 ## 1. Draft until send (was: draft-until-send)
 - Write emails, forms, letters, posts and payments as **drafts only**.
