@@ -1,6 +1,7 @@
 # Strategy: Aptitude Practice Test 1 vs TestTreasurePub
 
 Date: **Nov 26, 2026** (America/Los_Angeles)  
+Competitor price in this comparison was observed on Nov 26, 2026.  
 Product: `products/aptitude-practice-test-1/` (27 pages, 69 questions — verified from PDF)  
 Competitor: [TestTreasurePub IBEW listing](https://www.etsy.com/listing/4317800034/electrician-apprentice-study-guide-2025) — see `research/testtreasurepub.md`
 
