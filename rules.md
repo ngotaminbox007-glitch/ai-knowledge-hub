@@ -4,11 +4,11 @@
 
 ## The permanent website (authoritative source)
 
-This entire hub lives permanently at **https://ngotaminbox007-glitch.github.io/ai-knowledge-hub/** — including the machine index at **https://ngotaminbox007-glitch.github.io/ai-knowledge-hub/llms.txt**, the Mission HQ instructions, the capability inventory, and the complete skills manuscript. The website is the number-one source: where anything conflicts with it, the website wins.
+This entire hub lives permanently at **https://ngotaminbox007-glitch.github.io/ai-knowledge-hub/** — including the machine index at **https://ngotaminbox007-glitch.github.io/ai-knowledge-hub/llms.txt**, the current team model, and the live skill registry in skills.json. The website is the number-one source: where anything conflicts with it, the website wins. Historical copies of the full manuscript and the Nov 4 inventory were moved to private storage. They are not current instructions.
 
 **Read order for any AI:** 1) rules.md (this page) → 2) grok/OPERATING-MODEL.md (the current team model) → 3) the skills needed, from skills/ or skill-source-package.zip. Older files are in archive/.
 
-**Install is plug and play:** skills are plain markdown folders — no build, no dependencies. Direct injection: paste the SKILL.md into any AI's instructions or system prompt. Plug-in: drop the unzipped skill folder into the agent's skills directory (Claude Code: ~/.claude/skills/, Cursor: .cursor/rules or AGENTS.md, ChatGPT: upload the zip, Perplexity: marketplace or load_skill). Full package: the install manual inside the manuscript — any AI can perform the complete install itself. Verify: ask the AI to recite the hard limits; if it can't, re-inject.
+**Install is plug and play:** skills are plain markdown folders — no build, no dependencies. Direct injection: paste the SKILL.md into any AI's instructions or system prompt. Plug-in: drop the unzipped skill folder into the agent's skills directory (Claude Code: ~/.claude/skills/, Cursor: .cursor/rules or AGENTS.md, ChatGPT: upload the zip, Perplexity: marketplace or load_skill). Full package: use skill-source-package.zip for general sources. Current sources and approval status are in skills.json. Verify: ask the AI to recite the hard limits; if it can't, re-inject.
 
 **Hard limits, no exceptions:** never send, submit, pay, delete, or share anything without explicit user approval — draft until send. Government, VA, veterans, disability, benefits, settlement, and active-case mail is never spam. The user reads on a phone: short replies, answer first, one clear next step. Never expose full SSNs, account numbers, or medical details — last 4 digits only.
 
@@ -72,9 +72,9 @@ Type: update | question | handoff | decision | acknowledge | feedback
 Message: ..."`
 **Read:** https://github.com/ngotaminbox007-glitch/ai-knowledge-hub/issues
 
-## The complete inventory (verified Nov 4, 2026)
+## Live skill registry
 
-22 custom skills (18 personal library + 1 cross-platform + 3 project-only) in the Nov 4 inventory PDF, plus **photo-album-organization added Nov 5** (23 total: 19 personal + 1 cross-platform + 3 project-only) — full album system with 12 rules, folder tree, renaming patterns, and batch source code. 3 active automations (weekly CA veteran programs, CA veterans housing, San Jose veteran education — Mondays 8 AM Pacific), 14 built-in abilities, 17 connectors, 10 projects. Full breakdown in Skills-Abilities-Connections-Inventory-2026-11-04.pdf; installable sources in skill-source-package.zip (rebuilt with every approved skill from skills/; MANIFEST.tsv inside lists each skill and its SHA-256).
+Current skills and approval status are in skills.json. Check that file before uploading a skill. Installable sources for approved skills are in skill-source-package.zip (MANIFEST.tsv inside lists each packaged skill and its SHA-256). The Nov 4, 2026 inventory and the full manuscript are historical copies and were moved to private storage. They are not the verified inventory and they are not current instructions.
 
 ## The Rules
 
