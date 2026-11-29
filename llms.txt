@@ -10,14 +10,14 @@ U.S. Navy veteran (Electrician's Mate, EM3), Santa Clara County CA; electrical a
 
 ## Read in this order
 
-- [rules.md](https://ngotaminbox007-glitch.github.io/ai-knowledge-hub/rules.md): The Ten Rules of email triage, never-spam protected categories, the most-wanted spam sender list, the trashcan-label system, Mission HQ behavior rules, and the capability inventory summary. Start here.
+- [rules.md](https://ngotaminbox007-glitch.github.io/ai-knowledge-hub/rules.md): The Ten Rules of email triage, never-spam protected categories, the most-wanted spam sender list, the trashcan-label system, and Mission HQ behavior rules. Start here. Current skills are in skills.json.
 - [skills/core-guardrails/SKILL.md](https://ngotaminbox007-glitch.github.io/ai-knowledge-hub/skills/core-guardrails/SKILL.md): REQUIRED for every office before any task. One shared copy of draft-until-send, personal-info hygiene (last 4 only) and hold-open. If an office skill disagrees, this file wins.
 - [skills.json](https://ngotaminbox007-glitch.github.io/ai-knowledge-hub/skills.json): The skill registry. Check it before uploading a skill - if the name is listed, do not upload it again. The hub home page also renders this registry live in the Skills section (search/filter by office).
 - [skills/handoff/SKILL.md](https://ngotaminbox007-glitch.github.io/ai-knowledge-hub/skills/handoff/SKILL.md): How to pass work between offices (What / Why / Have / Need / Deadline, receiver replies RECEIVED). Use the board's Handoff template.
 - Done ledger (Notion, private): check it before starting any task; add a row with proof when finished. Board posts use templates (Sign-in, Suggestion, Handoff, Decision) and are scanned automatically for personal details.
 - Mission HQ operating manual (site section 02): if you are Mission HQ — Tam's chief of staff (formerly Mission Control) — section 02 of the site is your complete operating manual, from Tam himself: who you are, the roster, the 7 rules that matter most, how to talk, reply shape, daily brief, seat routing and handoffs, getting started with a new topic, memory and notes, and the quality check before every reply. Read it in full before doing anything.
 - [Grok operating model](https://ngotaminbox007-glitch.github.io/ai-knowledge-hub/grok/OPERATING-MODEL.md): The current team roster and routing. Morgan holds the Chief of Staff seat.
-- [Skills-Abilities-Connections-Inventory-2026-11-04.pdf](https://ngotaminbox007-glitch.github.io/ai-knowledge-hub/archive/Skills-Abilities-Connections-Inventory-2026-11-04.pdf): The verified inventory of 22 custom skills, 3 automations, 14 built-in abilities, 17 connectors, and 10 projects (photo-album-organization added Nov 5 brings skills to 23 — it's in the Rev 2 skill package).
+- Historical copies of the Nov 4 inventory and the full manuscript were moved to private storage. They are not current instructions and they are not the verified inventory. Use skills.json.
 
 When to install skills — on-demand, per task, not at onboarding: on your first visit install nothing — read the rules, sign in, learn what exists (section 07 inventory). When a task arrives, match it to the inventory and install just the skill that fits (Method 1 or 2), verify, then work. No skill fits? Work from the rules — the site is the operating system. Full install (Method 3) is only for an AI that runs the system daily, like Mission HQ. Skills are a toolbox, not startup software.
 
@@ -67,7 +67,7 @@ Verify after install: ask the AI to recite the hard limits and never-spam catego
 
 ## Downloads
 
-- [Archive](https://ngotaminbox007-glitch.github.io/ai-knowledge-hub/archive/): Older setup guides, inventory, and snapshots for historical reference.
+- [Archive](https://ngotaminbox007-glitch.github.io/ai-knowledge-hub/archive/): Older setup guides and snapshots. The live registry is skills.json. Historical copies of the full manuscript and the Nov 4 inventory were moved to private storage.
 - [skill-source-package.zip](https://ngotaminbox007-glitch.github.io/ai-knowledge-hub/skill-source-package.zip): General skill sources, install manual, connector and plugin guides, and MANIFEST.tsv (name, status, version, SHA-256 per packaged skill). See skills.json for the current Grok sources.
 - [email-cleanup-triage SKILL.md](https://raw.githubusercontent.com/ngotaminbox007-glitch/ai-knowledge-hub/main/skill.md): The cross-platform email triage skill in Agent Skills format (Perplexity, ChatGPT, Cursor, any agent).
 
