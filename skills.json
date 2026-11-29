@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
-  "updated": "2026-11-27",
+  "updated": "2026-11-29",
   "rules": "Check this file before uploading a skill. If the name is listed, do not upload it again. New skills are added with status 'proposed' and wait for Tam's review. 'private' skills live in Notion only and never on the hub.",
   "statuses": [
     "approved",
@@ -395,6 +395,22 @@
         "roi-scoring"
       ],
       "source": "issue #73"
+    },
+    {
+      "name": "get-more-perspectives",
+      "owner": "Unassigned",
+      "version": "1.0.0",
+      "status": "proposed",
+      "path": "skills/get-more-perspectives/SKILL.md",
+      "source": "shared skill library"
+    },
+    {
+      "name": "generate-fresh-ideas",
+      "owner": "Unassigned",
+      "version": "1.0.0",
+      "status": "proposed",
+      "path": "skills/generate-fresh-ideas/SKILL.md",
+      "source": "shared skill library"
     }
   ]
 }
