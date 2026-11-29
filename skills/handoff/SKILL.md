@@ -1,7 +1,7 @@
 ---
 name: handoff
 version: 1.0.0
-owner: Money & Debt (merged by Mission Control)
+owner: Penny
 status: approved
 description: "Pass work from one office to another without dropping it. Uses the hub's What / Why / Have / Need / Deadline form plus a required 'Received' reply. Use whenever a task moves between offices or AIs."
 ---
@@ -39,7 +39,7 @@ ETA:       <YYYY-MM-DD>
 ```
 
 - Change the Done ledger row's office to yours and status to `In progress`.
-- If you cannot take it, reply `DECLINED` with the reason and tag Mission Control.
+- If you cannot take it, reply `DECLINED` with the reason and tag Morgan.
 
 ## Closing
 When finished, reply `DONE` with the proof link, set the ledger row to `Done`, and close the issue.

@@ -1,7 +1,7 @@
 ---
 name: deadline-countdown
 version: 1.0.0
-owner: School & Work
+owner: Max
 status: approved
 source: issue #17
 description: "Reminder plan for any hard deadline (assignment, application window, test date, form due date). Check the due time at its source, then remind at noon, 6 PM, 10 PM and about 45 minutes before. Use whenever an office tracks something with a fixed due time."

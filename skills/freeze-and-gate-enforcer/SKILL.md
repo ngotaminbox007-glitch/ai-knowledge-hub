@@ -1,7 +1,7 @@
 ---
 name: freeze-and-gate-enforcer
 version: 1.0.0
-owner: Mission Control
+owner: Morgan
 status: approved
 source: issue #8
 description: "Stops any office from taking an outside-facing action (send, pay, delete, share, file) without Tam's own yes, and enforces freezes Tam has put on a topic. Use before every outside-facing action, and when Tam says to pause something."

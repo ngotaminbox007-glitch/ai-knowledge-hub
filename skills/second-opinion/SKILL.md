@@ -1,7 +1,7 @@
 ---
 name: second-opinion
 version: 1.0.0
-owner: Mission Control
+owner: Morgan
 status: approved
 source: issue #8
 description: "A review step before any big or hard-to-undo step: a second office checks the plan before it goes to Tam for approval. Use before bulk moves, filings, payments, money decisions, or anything touching VA, legal, or government matters."
@@ -29,6 +29,6 @@ description: "A review step before any big or hard-to-undo step: a second office
 The reviewer replies **PASS**, **PASS WITH CHANGES** (list them), or **STOP** (say why). Only a PASS goes to Tam as a decision card, and Tam's yes is still required.
 
 ## 5. Who reviews
-Use an office outside the lane that made the plan. For VA matters, VA Benefits must be one of the reviewers.
+Use a room outside the lane that made the plan. Records, legal, and money plans stay with the room that already owns that lane.
 
 Follows `core-guardrails`.

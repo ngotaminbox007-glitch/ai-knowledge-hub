@@ -1,7 +1,7 @@
 ---
 name: vault-ocr-pdf
 version: 1.0.0
-owner: File Vault
+owner: Luna
 status: approved
 source: issue #9
 description: "Makes scanned or image-only PDFs searchable by adding a text layer, without changing the original. Use on new intake files and any PDF that search can't read."
@@ -24,6 +24,6 @@ A PDF needs OCR if you can't select or search its text. Check new intake files f
 If OCR shows a full SSN, account number, or medical detail, move the file to `vault-pii-quarantine` before doing anything else.
 
 ## 5. Report
-One line per batch to Mission Control: files checked, files OCR'd, how many marked OCR-LOW, how many quarantined.
+One line per batch to Morgan: files checked, files OCR'd, how many marked OCR-LOW, how many quarantined.
 
 Follows `core-guardrails`.
