@@ -1,3 +1,4 @@
 {
-  "install": "python3 --version && node --version"
+  "install": "[ ! -d '/agent/repos/ai-knowledge-hub' ] || cd '/agent/repos/ai-knowledge-hub' || exit $?\nset -euo pipefail\nNODE_BIN=\"$HOME/.nvm/versions/node/v22.23.4/bin/node\"\nif [ -x \"$NODE_BIN\" ]; then\n  sudo ln -sfn \"$NODE_BIN\" /usr/local/bin/node\n  if [ -x \"$HOME/.nvm/versions/node/v22.23.4/bin/npm\" ]; then\n    sudo ln -sfn \"$HOME/.nvm/versions/node/v22.23.4/bin/npm\" /usr/local/bin/npm\n  fi\nfi\ncommand -v node\nnode --version\ncommand -v python3\npython3 --version\ncommand -v unzip\ncommand -v zip\ntest -f index.html\ntest -f skills.json\ntest -f grok/check_skills.py",
+  "start": "[ ! -d '/agent/repos/ai-knowledge-hub' ] || cd '/agent/repos/ai-knowledge-hub' || exit $?\nset -euo pipefail\nPORT=8080\nif python3 -c 'import socket,sys; s=socket.socket(); r=s.connect_ex((\"127.0.0.1\",8080)); s.close(); sys.exit(0 if r==0 else 1)'; then\n  echo \"AI Knowledge Hub already listening on ${PORT}\"\n  exit 0\nfi\necho \"Serving AI Knowledge Hub on 0.0.0.0:${PORT}\"\nexec python3 -m http.server \"$PORT\" --bind 0.0.0.0"
 }
