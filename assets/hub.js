@@ -6,7 +6,11 @@
   }
 
   function excerpt(text, n) {
-    var t = String(text || '').replace(/\s+/g, ' ').trim();
+    var t = String(text || '')
+      .replace(/https?:\/\/\S+/gi, '')
+      .replace(/\bwww\.\S+/gi, '')
+      .replace(/\s+/g, ' ')
+      .trim();
     if (t.length <= n) return t;
     return t.slice(0, n - 1).trim() + '…';
   }
