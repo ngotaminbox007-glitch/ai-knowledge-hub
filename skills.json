@@ -398,17 +398,17 @@
     },
     {
       "name": "get-more-perspectives",
-      "owner": "Unassigned",
+      "owner": "Morgan, Eddie, Quinn",
       "version": "1.0.0",
-      "status": "proposed",
+      "status": "approved",
       "path": "skills/get-more-perspectives/SKILL.md",
       "source": "shared skill library"
     },
     {
       "name": "generate-fresh-ideas",
-      "owner": "Unassigned",
+      "owner": "Eddie, Maya, Hugo",
       "version": "1.0.0",
-      "status": "proposed",
+      "status": "approved",
       "path": "skills/generate-fresh-ideas/SKILL.md",
       "source": "shared skill library"
     }
