@@ -3,8 +3,7 @@
 Draft only — **$0 spent by the agent**. Tam approves and clicks everything in Shop Manager / Pinterest.
 
 Date: **Nov 26, 2026** (America/Los_Angeles)  
-Primary listing: Aptitude Practice Test 1 (publish first)  
-Secondary (only if still 0 sales after the ad start date): VA Migraine Diary (per strategy plan)
+Listing: Aptitude Practice Test 1 (the one active offer; publish first)
 
 ---
 
@@ -23,7 +22,7 @@ Secondary (only if still 0 sales after the ad start date): VA Migraine Diary (pe
 | Setting | Value |
 |---------|--------|
 | Campaign type | Etsy Ads (on-site) |
-| Listings | Aptitude Practice Test 1 first; add Diary only if aptitude has views but 0 sales after 3 days |
+| Listings | Aptitude Practice Test 1 |
 | Daily budget | **$1 / day** (Etsy minimum) |
 | Hard stop | Cap total spend at **$10** with **0 sales** → pause |
 | Soft win | First sale or ≥1 add-to-cart with measurable click-through → pause and review before raising budget |

@@ -25,7 +25,6 @@ includes:
   - reading answer key with line citations
   - score page
 etsy_category: Study Guides
-drive_folder: https://drive.google.com/drive/folders/1qO4cl0M1HsxQbPU3CN5UIFPgDnnue29D
 ```
 
 ## Claims allowed (from PDF cover)
@@ -34,6 +33,6 @@ drive_folder: https://drive.google.com/drive/folders/1qO4cl0M1HsxQbPU3CN5UIFPgDn
 - Original practice questions; not real test questions; cannot predict official score.
 - Not affiliated with electrical training ALLIANCE, IBEW, or NECA.
 
-## Preview images (Drive)
+## Preview images
 
 Ordered for Etsy upload: `01-cover.png`, `02-whats-inside.png`, `03-algebra-sample.png`, `04-reading-sample.png`, `05-answer-key.png` (+ optional listing video). Still need one real phone photo of printed pages before/at publish for Etsy digital-item rules.

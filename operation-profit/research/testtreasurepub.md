@@ -2,6 +2,8 @@
 
 Checked: **Nov 26, 2026** (America/Los_Angeles). Sources: Etsy shop + listing pages via Context scrape.
 
+Competitor price in this note was observed on Nov 26, 2026.
+
 ## Shop
 
 | Field | Value |
@@ -23,7 +25,7 @@ Checked: **Nov 26, 2026** (America/Los_Angeles). Sources: Etsy shop + listing pa
 | URL | https://www.etsy.com/listing/4317800034/electrician-apprentice-study-guide-2025 |
 | Title | IBEW Electrician Apprentice Exam Prep: Study Guide + 2 Practice Tests (PDF Download) |
 | Category | Study Guides |
-| Price seen | **$11.99** now (sale); original **$15.99**; ~25% off, sale ends in ~5 days at check time |
+| Price seen | **$11.99** sale; list **$15.99**; ~25% off. Observed Nov 26, 2026. The page’s “sale ends in ~5 days” line is stale as of Nov 29, 2026. |
 | Favorites | 11 |
 | Digital | 1 PDF |
 | Content claim | Study guide + **2 practice tests (100 questions each = 200 total)** + 16 reading passages + worked explanations + 23 quick-reference tables |
