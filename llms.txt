@@ -1,6 +1,6 @@
 # AI Knowledge Hub
 
-Updated Nov 29, 2026. This is the live public hub. Nothing here sends, posts, spends, deletes, or starts work.
+Updated Nov 30, 2026. This is the live public hub. Nothing here sends, posts, spends, deletes, or starts work.
 
 ## Hard limits
 
@@ -14,7 +14,7 @@ Updated Nov 29, 2026. This is the live public hub. Nothing here sends, posts, sp
 1. Hard limits, on the homepage and in this file.
 2. Where things live: Hub, Notion, Google Drive, and two Cloud Agent projects. See the rooms page.
 3. Rooms and owners, Nov 29, 2026, on the rooms page. Do not use older office names or a seven-seat roster.
-4. One skill that matches the job, from skills.json and roster.json. Load that name from the shared skill library.
+4. Every room names one approved skill from skills.json in the first line, then loads that name. No skill, no work. If none fits, name team-development and stop. Do not invent a skill.
 5. Handoff: owner, one next step, and nothing live without Tam's yes.
 
 ## Files

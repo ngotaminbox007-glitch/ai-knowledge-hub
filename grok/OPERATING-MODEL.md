@@ -1,3 +1,5 @@
+Every room names one approved skill from skills.json before it works. No skill, no work. If none fits, name team-development and stop. Do not invent a skill. Proposed skills are named and then wait for Tam. They are not run.
+
 # Grok Operating System for Tam's AI Team (Nov 26, 2026)
 
 Public rooms and filing, Nov 29, 2026: use the Hub rooms page. Shop mail to Eddie. Money to Penny. School and work to Max. Life paperwork to Tradbot. Files and private records to Luna. Scarlett keeps the dates. Luna's public Hub job is file librarian for Drive, with Dropbox as backup only. Folder Plan v8 is the Drive filing plan name. Older seat names in this file are previous names.
