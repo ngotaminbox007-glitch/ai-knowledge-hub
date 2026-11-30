@@ -602,6 +602,18 @@
       "version": "1.0.0",
       "path": "skills/school-assignment-reviewer/SKILL.md",
       "url": "skills/school-assignment-reviewer/SKILL"
+    },
+    {
+      "name": "memory-month",
+      "owner": "Morgan",
+      "status": "approved",
+      "does": "Once a month, sort one bot profile into keep, drop, and never. The live profile stays until Tam says yes.",
+      "when": "The first Monday of the month, or when Tam says memory month. One bot at a time.",
+      "load": "Load this name from the shared skill library. The Hub file is the public copy. A Pages deploy does not update that library. Nothing here edits a live profile.",
+      "notion": "Notion knowledge library \u2014 skill note: memory-month",
+      "version": "1.0.0",
+      "path": "skills/memory-month/SKILL.md",
+      "url": "skills/memory-month/SKILL"
     }
   ]
 }
