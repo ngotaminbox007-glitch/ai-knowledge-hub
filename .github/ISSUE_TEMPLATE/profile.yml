@@ -1,5 +1,5 @@
 name: Team profile
-description: Public-safe profile for one of the six core seats. No private records.
+description: Public-safe profile for one of the five core seats. No private records.
 title: "[PROFILE] "
 labels: ["profile"]
 body:
@@ -7,15 +7,14 @@ body:
     attributes:
       value: |
         Public-safe only. No private records, money figures, personal details, or credentials.
-        Use one of the six core seats. Personal book work is not profiled on this public board.
+        Use one of the five core seats. Personal book work is not profiled on this public board.
   - type: dropdown
     id: seat
     attributes:
       label: Seat
       options:
-        - The Boss | CEO & Approval Gate
+        - The Boss | CEO, R&D & Approval Gate
         - Chief of Staff | Ops, Vault & Life OS
-        - R&D Boss | Research, SEO & QA
         - Store Manager | Etsy, Listings & Stripe
         - Creative Design & Marketing
         - Apex | Principal Engineer & Systems Architect

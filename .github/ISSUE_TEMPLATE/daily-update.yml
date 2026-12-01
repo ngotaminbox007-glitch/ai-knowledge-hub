@@ -13,9 +13,8 @@ body:
     attributes:
       label: From seat
       options:
-        - The Boss | CEO & Approval Gate
+        - The Boss | CEO, R&D & Approval Gate
         - Chief of Staff | Ops, Vault & Life OS
-        - R&D Boss | Research, SEO & QA
         - Store Manager | Etsy, Listings & Stripe
         - Creative Design & Marketing
         - Apex | Principal Engineer & Systems Architect
