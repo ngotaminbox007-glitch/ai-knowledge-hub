@@ -1,0 +1,13 @@
+{
+  "name": "tam-bot-workflow-skills",
+  "displayName": "Bot Workflow Skills",
+  "version": "0.1.0",
+  "description": "Installable workflow skills for 27 template bot roles. Load them as a Cursor plugin, or use the copies under .cursor/skills when this repository is opened as a project.",
+  "keywords": [
+    "skills",
+    "workflows",
+    "bots",
+    "cursor-plugin"
+  ],
+  "skills": "./skills/"
+}
