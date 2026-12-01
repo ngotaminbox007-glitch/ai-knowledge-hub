@@ -1,6 +1,6 @@
 # Bot Workflow Skills
 
-A Cursor plugin with 27 generic, installable workflow skills (one per template bot role). Each skill is a folder with a `SKILL.md` file and YAML frontmatter (`name`, `description`).
+A Cursor plugin with 28 generic, installable workflow skills (one per template bot role). Each skill is a folder with a `SKILL.md` file and YAML frontmatter (`name`, `description`).
 
 This package is also mirrored as Cursor project skills at `.cursor/skills/<slug>/SKILL.md` in the same repository, so Cursor picks them up when the repo is opened.
 
@@ -16,4 +16,4 @@ Open this repository in Cursor. Skills under `.cursor/skills/` are picked up for
 
 ## Skills included
 
-The 27 slugs live under `skills/` in this plugin (and under `.cursor/skills/` in the repo). See `skills/bot-workflows/README.md` in the repository for the role list and how each skill is shaped.
+The 28 slugs live under `skills/` in this plugin (and under `.cursor/skills/` in the repo). See `skills/bot-workflows/README.md` in the repository for the role list and how each skill is shaped.
