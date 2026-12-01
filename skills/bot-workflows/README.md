@@ -1,15 +1,15 @@
 # Bot Skill Playbook
 
-Reusable workflow skills distilled from the 27 template-bot getting-started playbooks.  
+Reusable workflow skills distilled from the 28 template-bot getting-started playbooks.  
 Written December 1, 2026. Generic and reusable: no private personal, medical, or account data.
 
 These skills are the operational playbooks for each template role. They are distinct from the existing `*-getting-started` skills, which only cover first-conversation setup.
 
 ## Source paths
 
-These skills were distilled from the 27 template-bot getting-started playbooks and, where they existed, public-safe role packs. Live bot profiles were used only as a job check; only the generic role was kept. Internal workstation paths from the authoring environment are omitted here.
+These skills were distilled from the 28 template-bot getting-started playbooks and, where they existed, public-safe role packs. Live bot profiles were used only as a job check; only the generic role was kept. Internal workstation paths from the authoring environment are omitted here.
 
-## Bots covered (27)
+## Bots covered (28)
 
 Each row is one template bot, one getting-started playbook, and one new reusable skill.
 
@@ -42,16 +42,17 @@ Each row is one template bot, one getting-started playbook, and one new reusable
 | 25 | Shifts, Skills & School | `shifts-skills-school-template-getting-started` | `shifts-skills-school-workflow` |
 | 26 | Shop Director | `shop-director-template-getting-started` | `shop-director-workflow` |
 | 27 | Software Engineer | `software-engineer-template-getting-started` | `software-engineer-workflow` |
+| 28 | Apex Builder | `apex-builder-getting-started` | `build-and-design-workflow` |
 
-Not in this set (other workflow skills in the library, not these 27 templates): `creative-content-suite`, `generate-fresh-ideas`, `get-more-perspectives`, `google-photos-assistant`, `life-os-new-connectors`, `pdf-form-filler`, a personal Life OS file-and-inbox guardian skill.
+Not in this set (other workflow skills in the library, not these 28 templates): `creative-content-suite`, `generate-fresh-ideas`, `get-more-perspectives`, `google-photos-assistant`, `life-os-new-connectors`, `pdf-form-filler`, a personal Life OS file-and-inbox guardian skill.
 
 ## Unreadable or unavailable profiles
 
 The skills were written from the getting-started playbooks and, where they existed, public-safe role packs. Live `profile.json` files were used only as a job check, and only the generic role was kept.
 
 - **No current profile on disk** for several template seats that were later folded or retired (among them Loop Closer, Haggle Bot, Public Page Checks, Nightly Audit, Life Paperwork Mail, Operations Manager, Competitor Watch, Marketing Analytics / Ad Reports, Idea Stress Test, Copy Editor, Market Researcher, and Research & Fact-Check). For those, the getting-started skill and the public-safe pack (when one existed) were the source of truth.
-- **Thin profile:** "Apex Builder" has only a short blurb (~254 characters). The fuller "Apex" profile was not copied into the reusable skill because it contains private team detail. The Apex skill is based on the getting-started playbook.
-- **Empty descriptions:** room entries such as Home Base, The Bridge, The Shop, The Build Bay, and other rooms have empty `description` fields. They are rooms, not part of the 27 template bots.
+- **Thin profile:** "Apex Builder" has only a short blurb. The reusable skill for that seat is `build-and-design-workflow` (row 28), written from the getting-started playbook and the generic role blurb. The fuller "Apex" profile was not copied into `apex-workflow` because it contains private team detail.
+- **Empty descriptions:** room entries such as Home Base, The Bridge, The Shop, The Build Bay, and other rooms have empty `description` fields. They are rooms, not part of the 28 template bots.
 - **Ten unreadable template share links** (checked earlier; all public fetches returned 404, while a known public template loaded successfully). Those share ids were not used as sources and no skill content was guessed from them. The ids themselves are omitted from this public copy.
 
 ## Skill shape
