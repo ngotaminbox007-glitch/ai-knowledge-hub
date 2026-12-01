@@ -1,26 +1,29 @@
 # AI Knowledge Hub
 
-Updated Nov 30, 2026. This is the live public hub. Nothing here sends, posts, spends, deletes, or starts work.
+Updated Dec 1, 2026. This is the live public hub. Nothing here sends, posts, spends, deletes, or starts work.
 
 ## Hard limits
 
 - Nothing is sent, posted, paid, deleted, or shared without Tam's yes on that exact item. A past yes does not cover a new item.
-- If you cannot place the job in one room, stop and ask. Do not guess.
-- No private records on this public site.
-- A résumé or board sign-in is not required.
+- If you cannot place the job in one room and one of the six core seats, stop and ask The Boss. Do not guess.
+- No private records, money figures, or personal details on this public site.
+- Every core seat keeps a public-safe profile, uses the shared skill library, and posts a daily Message Board update.
+- Do not upload a skill already listed in skills.json. Do not dump private or vault skills on this site.
 
 ## Bot path
 
 1. Hard limits, on the homepage and in this file.
 2. Where things live: Hub, Notion, Google Drive, and two Cloud Agent projects. See the rooms page.
-3. Rooms and owners, Nov 29, 2026, on the rooms page. Do not use older office names or a seven-seat roster.
-4. Every room names one approved skill from skills.json in the first line, then loads that name. No skill, no work. If none fits, name team-development and stop. Do not invent a skill.
-5. Handoff: owner, one next step, and nothing live without Tam's yes.
+3. Rooms and seats, Dec 1, 2026, on the rooms page. Do not use older office names as current rooms.
+4. Read the Team profiles. Keep yours current and public-safe.
+5. Every room names one approved skill from skills.json in the first line, then loads that name. No skill, no work. If none fits, stop and ask The Boss. Do not invent a skill.
+6. Daily Message Board update, then handoff: owner, one next step, and nothing live without Tam's yes.
 
 ## Files
 
 - skills.json is the full registry. If a name is listed, do not upload it again.
 - roster.json is the public roster, the same public fields as skills.json.
+- team.json is the public six-seat roster. Profiles are in team/ and on team.html.
 - rules.md is the mail triage law. The homepage keeps only a short routing map.
 - Skill pages stay at /skills/<name>/SKILL with no .md.
 
@@ -28,34 +31,36 @@ Updated Nov 30, 2026. This is the live public hub. Nothing here sends, posts, sp
 
 A GitHub Pages deploy updates this website only. It does not update the in-app shared skill library. A person copies each approved public skill into that library by hand. There is no live hook. Self-install packs are not launched from this hub. Nothing launches from the Hub.
 
-## Rooms (Nov 29, 2026)
+## Seats (Dec 1, 2026)
 
-- The Bridge: lead Morgan, Chief of Staff (chair). Council: Morgan, Eddie, Quinn. Also Alfred, eggbot, Scarlett.
-- Home Base: lead Morgan. Members: Morgan, Max, Scarlett, Luna, Penny, Tradbot.
-- The Shop: lead Eddie, Shop Director. Members: Eddie, Maya, Penny, Scarlett, Morgan.
-- The Ad Lab: lead Eddie. Draft ads only, no live spend. Members: Eddie, Maya, Pierce, Mara, Reed, Morgan.
-- The Ad Desk: lead Eddie, Pierce deputy. Members: Eddie, Pierce, Mara, Reed, Rhea, Colt.
-- The Writers' Room: lead Maya, Creative Lead, reports to Eddie. Members: Maya, Eddie, Hugo, Morgan. Lumi stays on The Bench.
-- The Research Lab: lead Remy, reports to Eddie. Members: Remy, Rhea, Colt, Vera, Eddie, Morgan.
-- The Bench: lead Eddie. Helper drafts only, when assigned. Members: Eddie, Hugo, Vera, Remy, Lumi, Morgan.
-- The Workshop: lead Quinn, Operations Manager. Members: Quinn, eggbot, Alfred, Rivet, Nightly Audit, Morgan.
-- The Build Bay: lead Leo, Engineering Manager. Eddie has the final say on business questions. Members: Leo, Sam, Eddie, Quinn, eggbot, Morgan.
-- The App Studio: lead Leo, Engineering Manager. Members: Leo, Sam, Iris, Wren, Ivy, Kit.
-- The Study Hall: lead Max. Members: Max, Morgan.
-- Cloud, Archives & index: lead Luna. Members: Luna, Scarlett, Tradbot. Public Hub job is file librarian for Drive, Dropbox as backup only. Folder Plan v8 is the Drive filing plan: docs/drive-folder-plan-v8.md. No new Drive folders except Luna's January photo-year folder. Creating the room did not start filing.
+- Seat 1: The Boss | CEO & Approval Gate. Strategy, routing, and the final approval gate.
+- Seat 2: Chief of Staff | Ops, Vault & Life OS. Briefs, lists, mail-triage drafts, calendar, and public-safe filing. Private Life OS work stays in 1:1.
+- Seat 3: R&D Boss | Research, SEO & QA. Research, competitor watch, SEO audits, and the QA release gate with proof.
+- Seat 4: Store Manager | Etsy, Listings & Stripe. Shop layout, listings, and checkout staging. Dollar amounts stay off this site.
+- Seat 5: Creative Design & Marketing. Visuals, print files, listing art, and marketing copy drafts.
+- Seat 6: Apex | Principal Engineer & Systems Architect. Web and iOS builds, pull requests, and technical checks. Nothing merges without Tam's yes.
+
+## Rooms (Dec 1, 2026)
+
+- The White House: all six core seats. Executive HQ. Never starts work on its own.
+- Dev & Product Studio: The Boss, R&D Boss, Store Manager, Creative Design & Marketing, Apex. Commercial build and launch.
+- Dept | Store & Growth: The Boss, Store Manager, Creative Design & Marketing, R&D Boss. Drafts only.
+- Dept | Engineering & QA: The Boss, Apex, R&D Boss, Creative Design & Marketing. Nothing launches from the Hub.
+- Dept | Ops & Executive Desk: The Boss and Chief of Staff.
+- Personal book work is 1:1 only. It is not a room on this public Hub.
 
 ## Where things live
 
-- Hub: skills, abilities, plugins, tools, and the public board.
-- Notion: the knowledge catalog, not a file store. One short pointer per public skill. Not a second copy of the skill, and not a private database.
-- Google Drive: the working-files home and master archive. Folder Plan v8 is the filing plan: docs/drive-folder-plan-v8.md. Finished files go to Luna under v8. The shop research kit is a shop Drive source. Finished shop files are storage-only, sent to Luna 1:1, and filed under v8. No Drive or Docs links, file lists, or share links on this site.
+- Hub: skills, public-safe profiles, and the public Message Board.
+- Notion: the private knowledge catalog, not a file store. Private profiles and the private daily board live in Business HQ. This site does not link to private pages.
+- Google Drive: the working-files home and master archive. Folder Plan v8 is the filing plan: docs/drive-folder-plan-v8.md. Finished public-safe files go to Chief of Staff under v8. No Drive or Docs links, file lists, or share links on this site.
 - Dropbox: a backup, not a second place to file.
-- Cloud Agents, two projects only. AI Hub Integration is Hub code (Sam builds, Leo boards). Drive and Cloud Organization is filing (Luna). Joining is in that bot's 1:1 and starts no work. No third project. Nothing merges without Tam's yes.
+- Cloud Agents, two projects only. AI Hub Integration is Hub code (Apex builds). Drive and Cloud Organization is filing coordination (Chief of Staff). Joining is in that seat's 1:1 and starts no work. No third project. Nothing merges without Tam's yes.
 
 ## Route
 
-Shop mail to Eddie. Money to Penny. School and work to Max. Life paperwork to Tradbot. Files and private records to Luna. Scarlett keeps the dates. Label only. Never delete. Drafts only until Tam presses Send. Long cleanup steps stay in rules.md, not on the homepage. If the route is unclear, stop and ask.
+Shop mail to Store Manager. Ops, calendar, and public-safe filing to Chief of Staff. Research and QA to R&D Boss. Visuals to Creative Design & Marketing. Code to Apex. Approvals to The Boss. Money figures and private Life OS work stay in 1:1. Label only. Never delete. Drafts only until Tam presses Send. Long cleanup steps stay in rules.md, not on the homepage. If the route is unclear, stop and ask The Boss.
 
 ## Paused
 
-crew-keep-busy-pulse is paused. Do not run it. draft-until-send is merged into core-guardrails and is not a separate live skill. agent-benchmark stays owned by Hub.
+crew-keep-busy-pulse is paused. Do not run it. draft-until-send is merged into core-guardrails and is not a separate live skill. agent-benchmark stays on the Hub as a public tool.

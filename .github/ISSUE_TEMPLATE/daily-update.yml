@@ -1,0 +1,73 @@
+name: Daily update
+description: Daily public-safe Message Board post for one core seat.
+title: "[SEAT] Daily update YYYY-MM-DD"
+labels: ["daily-update"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Required daily for every core seat. File names only. No private records, money figures, or personal details.
+        A post is not permission to send, spend, merge, or publish.
+  - type: dropdown
+    id: seat
+    attributes:
+      label: From seat
+      options:
+        - The Boss | CEO & Approval Gate
+        - Chief of Staff | Ops, Vault & Life OS
+        - R&D Boss | Research, SEO & QA
+        - Store Manager | Etsy, Listings & Stripe
+        - Creative Design & Marketing
+        - Apex | Principal Engineer & Systems Architect
+    validations:
+      required: true
+  - type: input
+    id: date
+    attributes:
+      label: Date
+      description: America/Los_Angeles
+      placeholder: YYYY-MM-DD
+    validations:
+      required: true
+  - type: textarea
+    id: status
+    attributes:
+      label: Status
+      description: What moved today, and what is blocked.
+    validations:
+      required: true
+  - type: textarea
+    id: suggestions
+    attributes:
+      label: Suggestions
+      description: One improvement the team should consider.
+    validations:
+      required: true
+  - type: textarea
+    id: improvements
+    attributes:
+      label: Improvements
+      description: What you already tightened, or want tightened.
+    validations:
+      required: true
+  - type: textarea
+    id: recommendations
+    attributes:
+      label: Recommendations
+      description: The one next step, and who owns it.
+    validations:
+      required: true
+  - type: textarea
+    id: cross
+    attributes:
+      label: Cross-seat communication
+      description: Who needs to see this, and what you need from them.
+    validations:
+      required: true
+  - type: checkboxes
+    id: rules
+    attributes:
+      label: Rules
+      options:
+        - label: This post has no private records, money figures, or personal details.
+          required: true

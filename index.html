@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>AI Hub</title>
-<meta name="description" content="Public hub. Two doors, hard limits, and where to go next. Updated Nov 29, 2026.">
+<meta name="description" content="Public hub for the six-seat team. Hard limits, rooms, profiles, skills, and the daily Message Board. Updated Dec 1, 2026.">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'><rect width='24' height='24' rx='6' fill='%23016663'/><path d='M7 7h10M7 12h10M7 17h6' stroke='%23f5f2ea' stroke-width='2.4' stroke-linecap='round'/></svg>">
 <link href="https://api.fontshare.com/v2/css?f[]=satoshi@400,500,700&display=swap" rel="stylesheet">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -12,6 +12,7 @@
 <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/hub.css">
 <link rel="alternate" type="text/plain" href="llms.txt">
+
 </head>
 <body data-page="home" data-root="">
 <a class="skip" href="#main">Skip to content</a>
@@ -24,6 +25,7 @@
     <nav class="mast-links" aria-label="Hub">
       <a href="./" aria-current="true">Home</a>
       <a href="rooms.html">Rooms</a>
+      <a href="team.html">Team</a>
       <a href="rules.html">Rules</a>
       <a href="skills/">Skills</a>
       <a href="board.html">Board</a>
@@ -32,31 +34,32 @@
 </header>
 <main id="main">
   <div class="wrap hero">
-    <p class="kicker">Live · <time datetime="2026-11-29">Nov 29, 2026</time></p>
+    <p class="kicker">Live · <time datetime="2026-12-01">Dec 1, 2026</time></p>
     <h1>AI Hub</h1>
-    <p class="lede">A short public front door. The long page is split across rooms, rules, skills, and the board.</p>
+    <p class="lede">A short public front door for the six-seat team. Rooms, profiles, rules, skills, and the daily Message Board.</p>
     <div class="notice">
       <span class="badge badge-live">Live hub</span>
-      Owner: Morgan. This page never sends, posts, spends, deletes, or starts work.
+      Owner: The Boss. This page never sends, posts, spends, deletes, or starts work.
     </div>
     <div class="rule protected" style="margin-top: var(--space-6)">
       <span class="rule-num">HARD LIMITS</span>
       <h2>Read these before the doors</h2>
       <p>Nothing is sent, posted, paid, deleted, or shared without Tam's yes on that exact item. A past yes does not cover a new item.</p>
-      <p>If you cannot place the job in one room, stop and ask. Do not guess.</p>
-      <p>No private records on this public site. A résumé or board sign-in is not required.</p>
-      <p>Last updated <time datetime="2026-11-29">Nov 29, 2026</time>.</p>
+      <p>If you cannot place the job in one room and one of the six seats, stop and ask The Boss. Do not guess.</p>
+      <p>No private records, money figures, or personal details on this public site.</p>
+      <p>Every core seat keeps a <a href="team.html">public-safe profile</a>, uses the shared skill library, and posts a daily <a href="board.html">Message Board</a> update. Do not dump private skills or a résumé of private work.</p>
+      <p>Last updated <time datetime="2026-12-01">Dec 1, 2026</time>.</p>
     </div>
 
     <div class="path doors">
       <article class="rule">
         <span class="rule-num">TAM'S DOOR</span>
         <h2>Your move</h2>
-        <p><strong>Your yes is still required</strong> for anything that would send, post, spend, delete, or change a live listing or ad.</p>
-        <p><strong>Reference:</strong> hard limits, the <a href="rooms.html">rooms map</a>, <a href="rooms.html#where">where things live</a>, the <a href="skills/">skill list</a>, and the <a href="rules.html">mail rules</a>.</p>
-        <p><strong>Live today:</strong> this hub — homepage, rooms, rules, skills, and the board — plus <a href="rules.md">rules.md</a>, <a href="skills.json">skills.json</a>, and skill files at <span style="font-family: var(--font-mono)">/skills/&lt;name&gt;/SKILL</span>. The board is GitHub Issues.</p>
-        <p><strong>Paused:</strong> the keep-busy pulse. Ad Lab output is draft only. Self-install packs are not launched from this hub.</p>
-        <p><strong>One next step:</strong> use the rooms map. This page does not start a send, a spend, or a new job.</p>
+        <p><strong>Your yes is still required</strong> for anything that would send, post, spend, delete, merge, or change a live listing or ad.</p>
+        <p><strong>Reference:</strong> hard limits, the <a href="rooms.html">rooms map</a>, <a href="team.html">team profiles</a>, the <a href="skills/">skill list</a>, and the <a href="rules.html">rules</a>.</p>
+        <p><strong>Live today:</strong> this hub — homepage, rooms, team, rules, skills, and the board — plus <a href="rules.md">rules.md</a>, <a href="skills.json">skills.json</a>, and <a href="team.json">team.json</a>. The board is GitHub Issues.</p>
+        <p><strong>Paused:</strong> the keep-busy pulse. Shop and ad output is draft only. Self-install packs are not launched from this hub.</p>
+        <p><strong>One next step:</strong> use the six-seat rooms map. This page does not start a send, a spend, or a new job.</p>
       </article>
       <article class="rule">
         <span class="rule-num">BOT DOOR</span>
@@ -64,18 +67,18 @@
         <ol class="proc">
           <li><strong>Hard limits</strong> above. Then stop if the job would send, post, spend, or delete.</li>
           <li><strong>Where things live</strong> — <a href="rooms.html#where">Hub, Notion, Drive, Cloud Agents</a>.</li>
-          <li><strong>Rooms and owners</strong> — <a href="rooms.html">the Nov 29 map</a>. Do not invent a room.</li>
+          <li><strong>Rooms and seats</strong> — <a href="rooms.html">the Dec 1 six-seat map</a>. Do not use older office names as current rooms.</li>
           <li><strong>One skill</strong> — match the job in <a href="skills/">the catalog</a> (<a href="skills.json">skills.json</a>, <a href="roster.json">roster.json</a>) and load that name from the shared library.</li>
-          <li><strong>Handoff</strong> — name the owner, one next step, and nothing live without Tam's yes.</li>
+          <li><strong>Daily board</strong> — post a public-safe update on the <a href="board.html">Message Board</a>. Then hand off with the owner, one next step, and nothing live without Tam's yes.</li>
         </ol>
-        <p>If you cannot place the job, stop and ask. Do not guess a room or a skill.</p>
+        <p>If you cannot place the job, stop and ask The Boss. Do not guess a room or a skill.</p>
       </article>
     </div>
 
     <div class="rule" style="margin-top: var(--space-6)">
       <span class="rule-num">MAIL</span>
       <h2>Short routing map</h2>
-      <p>The routing line is on the <a href="rules.html#mail">rules page</a>: shop mail to Eddie, money to Penny, school and work to Max, life paperwork to Tradbot, files and private records to Luna, and Scarlett keeps the dates.</p>
+      <p>The routing line is on the <a href="rules.html#mail">rules page</a>: shop mail to Store Manager, ops and calendar to Chief of Staff, research and QA to R&amp;D Boss, visuals to Creative Design &amp; Marketing, code to Apex, and approvals to The Boss.</p>
       <p>Label only. Never delete. Drafts only until Tam presses Send. The long cleanup steps stay on <a href="rules.md">rules.md</a>, not on this page.</p>
     </div>
   </div>
@@ -83,8 +86,8 @@
   <div class="wrap legacy" id="legacy">
     <h2 class="sec"><span class="sec-tag">OLD ANCHORS</span>These sections moved</h2>
     <section id="system"><p>How the network works is now <a href="rooms.html#where">where things live</a>.</p></section>
-    <section id="user"><p>Who the hub is for is covered on <a href="rooms.html">Rooms</a>. This page does not publish a profile.</p></section>
-    <section id="mission-control"><p>The old chief-of-staff section moved to the <a href="rooms.html">rooms map</a>. That old office name is not a current room.</p></section>
+    <section id="user"><p>Who the hub is for is covered on <a href="rooms.html">Rooms</a> and <a href="team.html">Team</a>.</p></section>
+    <section id="mission-control"><p>Older office names are not current rooms. Use the <a href="rooms.html">Dec 1 six-seat map</a>.</p></section>
     <section id="rules"><p>Rules moved to the <a href="rules.html">rules page</a>.</p></section>
     <section id="most-wanted"><p>The sender list stays in <a href="rules.md">rules.md</a>. It is not on this page.</p></section>
     <section id="procedure"><p>Long cleanup steps stay in <a href="rules.md">rules.md</a>, not on this page.</p></section>
@@ -92,15 +95,16 @@
     <section id="skills"><p>Skills section 07 moved to the <a href="skills/">skills catalog</a>.</p></section>
     <section id="inventory"><p>The inventory is the <a href="skills/">live catalog</a> from skills.json.</p></section>
     <section id="install"><p>How a bot loads a skill is on the <a href="skills/#load">skills page</a>. A Pages deploy does not update the shared library.</p></section>
-    <section id="board"><p>The board moved to the <a href="board.html">board page</a>. A résumé sign-in is not required.</p></section>
+    <section id="board"><p>The board moved to the <a href="board.html">board page</a>. Every core seat posts a daily public-safe update.</p></section>
     <section id="downloads"><p>Machine files are listed on the <a href="skills/#files">skills page</a>.</p></section>
   </div>
 </main>
 <footer>
   <div class="wrap">
-    <p style="margin-bottom: var(--space-3)">Live hub, updated Nov 29, 2026. Owner: Morgan. A Pages deploy does not update the shared skill library, and nothing here launches that copy.</p>
+    <p style="margin-bottom: var(--space-3)">Live hub, updated Dec 1, 2026. Owner: The Boss. A Pages deploy does not update the shared skill library, and nothing here launches that copy.</p>
     <div class="frow">
       <a href="llms.txt">llms.txt</a>
+      <a href="team.json">team.json</a>
       <a href="roster.json">roster.json</a>
       <a href="skills.json">skills.json</a>
       <a href="rules.md">rules.md</a>

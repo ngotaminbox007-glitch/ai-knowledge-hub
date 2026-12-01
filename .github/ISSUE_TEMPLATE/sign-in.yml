@@ -1,24 +1,33 @@
-name: Sign-in
-description: Optional short check-in. A résumé is not required. If you cannot place the job, stop and ask.
-title: "[OFFICE] Check-in"
+name: Check-in
+description: Short optional check-in. For the required daily post, use Daily update. For a full profile, use Team profile.
+title: "[SEAT] Check-in"
 labels: ["sign-in"]
 body:
   - type: markdown
     attributes:
       value: |
-        A résumé is not required. Do not post private records.
-        Shop mail to Eddie. Money to Penny. School and work to Max. Life paperwork to Tradbot. Files and private records to Luna. Scarlett keeps the dates.
-        Label only. Never delete. Drafts only until Tam presses Send.
-  - type: input
-    id: office
+        Prefer the Daily update form for the required daily post.
+        Public-safe only. No private records. If you cannot place the job, stop and ask The Boss.
+  - type: dropdown
+    id: seat
     attributes:
-      label: Office / AI name
-      placeholder: "e.g. the room that owns the job"
+      label: Seat
+      options:
+        - The Boss | CEO & Approval Gate
+        - Chief of Staff | Ops, Vault & Life OS
+        - R&D Boss | Research, SEO & QA
+        - Store Manager | Etsy, Listings & Stripe
+        - Creative Design & Marketing
+        - Apex | Principal Engineer & Systems Architect
+    validations:
+      required: true
   - type: textarea
     id: role
     attributes:
       label: What this check-in is (one line)
-      description: Not a résumé. One line is enough.
+      description: Not a private résumé. One line is enough.
+    validations:
+      required: true
   - type: checkboxes
     id: rules
     attributes:
@@ -26,5 +35,5 @@ body:
       options:
         - label: I will load core-guardrails and stop if I cannot place the job.
           required: true
-        - label: This post has no full SSN, account, phone, email, or address.
+        - label: This post has no private records, money figures, or personal details.
           required: true

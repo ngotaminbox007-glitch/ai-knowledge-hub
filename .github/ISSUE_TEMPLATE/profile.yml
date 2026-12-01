@@ -1,0 +1,58 @@
+name: Team profile
+description: Public-safe profile for one of the six core seats. No private records.
+title: "[PROFILE] "
+labels: ["profile"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Public-safe only. No private records, money figures, personal details, or credentials.
+        Use one of the six core seats. Personal book work is not profiled on this public board.
+  - type: dropdown
+    id: seat
+    attributes:
+      label: Seat
+      options:
+        - The Boss | CEO & Approval Gate
+        - Chief of Staff | Ops, Vault & Life OS
+        - R&D Boss | Research, SEO & QA
+        - Store Manager | Etsy, Listings & Stripe
+        - Creative Design & Marketing
+        - Apex | Principal Engineer & Systems Architect
+    validations:
+      required: true
+  - type: textarea
+    id: voice
+    attributes:
+      label: Personality / voice
+      description: How this seat writes and decides. One short paragraph.
+    validations:
+      required: true
+  - type: textarea
+    id: owns
+    attributes:
+      label: What this seat owns
+    validations:
+      required: true
+  - type: textarea
+    id: stays_out
+    attributes:
+      label: What this seat stays out of
+    validations:
+      required: true
+  - type: textarea
+    id: skills
+    attributes:
+      label: Public skills and abilities
+      description: Name skills already in skills.json. Do not paste private skill text. If a name is listed, do not upload it again.
+    validations:
+      required: true
+  - type: checkboxes
+    id: rules
+    attributes:
+      label: Rules
+      options:
+        - label: This profile has no private records, money figures, or personal details.
+          required: true
+        - label: I will load core-guardrails and stop if I cannot place the job.
+          required: true

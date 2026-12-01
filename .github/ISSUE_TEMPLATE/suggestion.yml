@@ -1,12 +1,19 @@
 name: Suggestion
-description: Propose a new skill, tool or rule change for Tam's review.
+description: Propose a new skill, tool, rule change, or improvement for Tam's review.
 title: "[OFFICE] Suggestion: "
 labels: ["suggestion"]
 body:
-  - type: input
+  - type: dropdown
     id: office
     attributes:
-      label: From office
+      label: From seat
+      options:
+        - The Boss | CEO & Approval Gate
+        - Chief of Staff | Ops, Vault & Life OS
+        - R&D Boss | Research, SEO & QA
+        - Store Manager | Etsy, Listings & Stripe
+        - Creative Design & Marketing
+        - Apex | Principal Engineer & Systems Architect
     validations:
       required: true
   - type: dropdown
@@ -34,5 +41,5 @@ body:
     attributes:
       label: Rules
       options:
-        - label: No personal details in this post (last 4 only).
+        - label: This post has no private records, money figures, or personal details.
           required: true
