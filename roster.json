@@ -746,6 +746,102 @@
       "version": "1.0.0",
       "path": "skills/evening-close-out/SKILL.md",
       "url": "skills/evening-close-out/SKILL"
+    },
+    {
+      "name": "saas-haggle-bill-negotiation",
+      "owner": "Penny",
+      "status": "proposed",
+      "does": "Audit recurring SaaS and vendor bills for unused seats, duplicates, and cheaper alternatives, then draft a vendor counter-offer. Read only until the user approves.",
+      "when": "A recurring software or vendor bill needs a seat, duplicate, or renewal check.",
+      "load": "Proposed. Name it when it matches, then wait for Tam before you run it. A Pages deploy does not put it in the shared library.",
+      "notion": "Notion knowledge library \u2014 skill note: saas-haggle-bill-negotiation",
+      "version": "1.0.0",
+      "path": "skills/saas-haggle-bill-negotiation/SKILL.md",
+      "url": "skills/saas-haggle-bill-negotiation/SKILL"
+    },
+    {
+      "name": "ai-search-visibility-audit",
+      "owner": "Eddie",
+      "status": "proposed",
+      "does": "Check whether AI assistants and search engines recommend a brand or product for real buyer questions, then draft evidence-backed visibility fixes.",
+      "when": "A brand or product needs a generative-engine or search visibility check.",
+      "load": "Proposed. Name it when it matches, then wait for Tam before you run it. A Pages deploy does not put it in the shared library.",
+      "notion": "Notion knowledge library \u2014 skill note: ai-search-visibility-audit",
+      "version": "1.0.0",
+      "path": "skills/ai-search-visibility-audit/SKILL.md",
+      "url": "skills/ai-search-visibility-audit/SKILL"
+    },
+    {
+      "name": "follow-through-loop-closer",
+      "owner": "Scarlett",
+      "status": "proposed",
+      "does": "Scan email, chat, meetings, and tasks for dropped promises and draft follow-ups that close the open loops. Draft only.",
+      "when": "Promises across mail, chat, meetings, or tasks may have been dropped.",
+      "load": "Proposed. Name it when it matches, then wait for Tam before you run it. A Pages deploy does not put it in the shared library.",
+      "notion": "Notion knowledge library \u2014 skill note: follow-through-loop-closer",
+      "version": "1.0.0",
+      "path": "skills/follow-through-loop-closer/SKILL.md",
+      "url": "skills/follow-through-loop-closer/SKILL"
+    },
+    {
+      "name": "prototype-website-ops-pr",
+      "owner": "Leo",
+      "status": "proposed",
+      "does": "Turn an idea into a draft-PR prototype with click-path screenshots, or open a website ops pull request for SEO, speed, accessibility, CRO, and schema. It does not merge or deploy.",
+      "when": "An idea needs a live prototype, or a site needs a search, speed, accessibility, conversion, or schema fix.",
+      "load": "Proposed. Name it when it matches, then wait for Tam before you run it. A Pages deploy does not put it in the shared library.",
+      "notion": "Notion knowledge library \u2014 skill note: prototype-website-ops-pr",
+      "version": "1.0.0",
+      "path": "skills/prototype-website-ops-pr/SKILL.md",
+      "url": "skills/prototype-website-ops-pr/SKILL"
+    },
+    {
+      "name": "api-to-plugin-scaffolder",
+      "owner": "Leo",
+      "status": "proposed",
+      "does": "Wrap an external API into a Cursor or Agent MCP plugin plus companion skills, and verify it locally before any publish step.",
+      "when": "An external API should become a local plugin and skill pack.",
+      "load": "Proposed. Name it when it matches, then wait for Tam before you run it. A Pages deploy does not put it in the shared library.",
+      "notion": "Notion knowledge library \u2014 skill note: api-to-plugin-scaffolder",
+      "version": "1.0.0",
+      "path": "skills/api-to-plugin-scaffolder/SKILL.md",
+      "url": "skills/api-to-plugin-scaffolder/SKILL"
+    },
+    {
+      "name": "video-studio-motion-edit",
+      "owner": "Maya",
+      "status": "proposed",
+      "does": "Direct a brief into a video ad or explainer, cut uploaded footage with captions and exports, or add scene-by-scene motion titles, hooks, and transitions. Copies only. It does not publish.",
+      "when": "A brief, an upload, or a cut needs a video draft.",
+      "load": "Proposed. Name it when it matches, then wait for Tam before you run it. A Pages deploy does not put it in the shared library.",
+      "notion": "Notion knowledge library \u2014 skill note: video-studio-motion-edit",
+      "version": "1.0.0",
+      "path": "skills/video-studio-motion-edit/SKILL.md",
+      "url": "skills/video-studio-motion-edit/SKILL"
+    },
+    {
+      "name": "customer-q-a-human-copy-drafter",
+      "owner": "Maya",
+      "status": "proposed",
+      "does": "Draft doc-cited customer Q&A, buyer support replies, and sales follow-ups, or rewrite copy in the user's real voice with a change log. Draft only.",
+      "when": "A customer reply or a voice rewrite is asked for.",
+      "load": "Proposed. Name it when it matches, then wait for Tam before you run it. A Pages deploy does not put it in the shared library.",
+      "notion": "Notion knowledge library \u2014 skill note: customer-q-a-human-copy-drafter",
+      "version": "1.0.0",
+      "path": "skills/customer-q-a-human-copy-drafter/SKILL.md",
+      "url": "skills/customer-q-a-human-copy-drafter/SKILL"
+    },
+    {
+      "name": "ad-spend-watch-distro-review",
+      "owner": "Eddie",
+      "status": "proposed",
+      "does": "Audit a paid-ad or Apple Search Ads export against targets and draft paused-keyword, bid, budget, and distribution changes. Read only on live accounts.",
+      "when": "A paid-ad or Apple Search Ads export needs a target check.",
+      "load": "Proposed. Name it when it matches, then wait for Tam before you run it. A Pages deploy does not put it in the shared library.",
+      "notion": "Notion knowledge library \u2014 skill note: ad-spend-watch-distro-review",
+      "version": "1.0.0",
+      "path": "skills/ad-spend-watch-distro-review/SKILL.md",
+      "url": "skills/ad-spend-watch-distro-review/SKILL"
     }
   ]
 }
