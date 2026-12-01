@@ -5,7 +5,7 @@ Updated Dec 1, 2026. This is the live public hub. Nothing here sends, posts, spe
 ## Hard limits
 
 - Nothing is sent, posted, paid, deleted, or shared without Tam's yes on that exact item. A past yes does not cover a new item.
-- If you cannot place the job in one room and one of the six core seats, stop and ask The Boss. Do not guess.
+- If you cannot place the job in one room and one of the five core seats, stop and ask The Boss. Do not guess.
 - No private records, money figures, or personal details on this public site.
 - Every core seat keeps a public-safe profile, uses the shared skill library, and posts a daily Message Board update.
 - Do not upload a skill already listed in skills.json. Do not dump private or vault skills on this site.
@@ -23,7 +23,7 @@ Updated Dec 1, 2026. This is the live public hub. Nothing here sends, posts, spe
 
 - skills.json is the full registry. If a name is listed, do not upload it again.
 - roster.json is the public roster, the same public fields as skills.json.
-- team.json is the public six-seat roster. Profiles are in team/ and on team.html.
+- team.json is the public five-seat roster. Profiles are in team/ and on team.html.
 - rules.md is the mail triage law. The homepage keeps only a short routing map.
 - Skill pages stay at /skills/<name>/SKILL with no .md.
 
@@ -33,33 +33,32 @@ A GitHub Pages deploy updates this website only. It does not update the in-app s
 
 ## Seats (Dec 1, 2026)
 
-- Seat 1: The Boss | CEO & Approval Gate. Strategy, routing, and the final approval gate.
+- Seat 1: The Boss | CEO, R&D & Approval Gate. Strategy, routing, market research, SEO audits, skeptical QA, and the final approval gate.
 - Seat 2: Chief of Staff | Ops, Vault & Life OS. Briefs, lists, mail-triage drafts, calendar, and public-safe filing. Private Life OS work stays in 1:1.
-- Seat 3: R&D Boss | Research, SEO & QA. Research, competitor watch, SEO audits, and the QA release gate with proof.
-- Seat 4: Store Manager | Etsy, Listings & Stripe. Shop layout, listings, and checkout staging. Dollar amounts stay off this site.
-- Seat 5: Creative Design & Marketing. Visuals, print files, listing art, and marketing copy drafts.
-- Seat 6: Apex | Principal Engineer & Systems Architect. Web and iOS builds, pull requests, and technical checks. Nothing merges without Tam's yes.
+- Seat 3: Store Manager | Etsy, Listings & Stripe. Shop layout, listings, and checkout staging. Dollar amounts stay off this site.
+- Seat 4: Creative Design & Marketing. Visuals, print files, listing art, and marketing copy drafts.
+- Seat 5: Apex | Principal Engineer & Systems Architect. Web and iOS builds, pull requests, and technical checks. Nothing merges without Tam's yes. Finished builds go to The Boss for QA.
 
 ## Rooms (Dec 1, 2026)
 
-- The White House: all six core seats. Executive HQ. Never starts work on its own.
-- Dev & Product Studio: The Boss, R&D Boss, Store Manager, Creative Design & Marketing, Apex. Commercial build and launch.
-- Dept | Store & Growth: The Boss, Store Manager, Creative Design & Marketing, R&D Boss. Drafts only.
-- Dept | Engineering & QA: The Boss, Apex, R&D Boss, Creative Design & Marketing. Nothing launches from the Hub.
+- The White House: all five core seats. Executive HQ. Never starts work on its own.
+- Dev & Product Studio: The Boss, Store Manager, Creative Design & Marketing, Apex. Commercial build and launch.
+- Dept | Store & Growth: The Boss, Store Manager, Creative Design & Marketing. Drafts only.
+- Dept | Engineering & QA: The Boss, Apex, Creative Design & Marketing. Nothing launches from the Hub.
 - Dept | Ops & Executive Desk: The Boss and Chief of Staff.
 - Personal book work is 1:1 only. It is not a room on this public Hub.
 
 ## Where things live
 
 - Hub: skills, public-safe profiles, and the public Message Board.
-- Notion: the private knowledge catalog, not a file store. Private profiles and the private daily board live in Business HQ. This site does not link to private pages.
+- Notion: the private knowledge catalog, not a file store. Private profiles and the private daily board live in Business HQ. All work is organized in Google Drive and synced cleanly with Notion. This site does not link to private pages.
 - Google Drive: the working-files home and master archive. Folder Plan v8 is the filing plan: docs/drive-folder-plan-v8.md. Finished public-safe files go to Chief of Staff under v8. No Drive or Docs links, file lists, or share links on this site.
 - Dropbox: a backup, not a second place to file.
 - Cloud Agents, two projects only. AI Hub Integration is Hub code (Apex builds). Drive and Cloud Organization is filing coordination (Chief of Staff). Joining is in that seat's 1:1 and starts no work. No third project. Nothing merges without Tam's yes.
 
 ## Route
 
-Shop mail to Store Manager. Ops, calendar, and public-safe filing to Chief of Staff. Research and QA to R&D Boss. Visuals to Creative Design & Marketing. Code to Apex. Approvals to The Boss. Money figures and private Life OS work stay in 1:1. Label only. Never delete. Drafts only until Tam presses Send. Long cleanup steps stay in rules.md, not on the homepage. If the route is unclear, stop and ask The Boss.
+Shop mail to Store Manager. Ops, calendar, and public-safe filing to Chief of Staff. Research and QA to The Boss. Visuals to Creative Design & Marketing. Code to Apex. Approvals to The Boss. Money figures and private Life OS work stay in 1:1. Label only. Never delete. Drafts only until Tam presses Send. Long cleanup steps stay in rules.md, not on the homepage. If the route is unclear, stop and ask The Boss.
 
 ## Paused
 
