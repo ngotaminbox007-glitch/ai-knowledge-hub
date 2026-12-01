@@ -105,6 +105,18 @@
       "notion": "Notion knowledge library \u2014 skill note: photo-privacy-check"
     },
     {
+      "name": "google-photos-assistant",
+      "owner": "Luna",
+      "version": "1.0.0",
+      "status": "proposed",
+      "path": "skills/google-photos-assistant/SKILL.md",
+      "public_page": true,
+      "does": "Organize and file photos from Google Photos or Drive using the public Permanent Drive Folder Plan v8. Distinguishes document-photos from real photos. Proposal-only.",
+      "when": "Tam mentions Google Photos, organize photos, file photos, photo folder plan, Takeout, or 10 Photos.",
+      "load": "Proposed. Name it when it matches, then wait for Tam before you run it. A Pages deploy does not put it in the shared library.",
+      "notion": "Notion knowledge library \u2014 skill note: google-photos-assistant"
+    },
+    {
       "name": "master-financial-reconciliation",
       "owner": "Penny",
       "version": "1.0.0",
@@ -680,6 +692,18 @@
       "notion": "Notion knowledge library \u2014 skill note: generate-fresh-ideas"
     },
     {
+      "name": "creative-content-suite",
+      "owner": "Maya",
+      "version": "1.0.0",
+      "status": "proposed",
+      "path": "skills/creative-content-suite/SKILL.md",
+      "public_page": true,
+      "does": "All-in-one content studio: design-system extraction, image generation, PDF creation/processing, humanizing AI text, scholarly polish, and marketing campaign briefs. Draft only.",
+      "when": "Tam wants campaign briefs, images, PDFs, humanized writing, academic polish, or a design system from UI screenshots.",
+      "load": "Proposed. Name it when it matches, then wait for Tam before you run it. A Pages deploy does not put it in the shared library.",
+      "notion": "Notion knowledge library \u2014 skill note: creative-content-suite"
+    },
+    {
       "name": "team-development",
       "owner": "Morgan",
       "version": "1.0.0",
@@ -694,14 +718,26 @@
     {
       "name": "tam-life-os-orchestrator",
       "owner": "Morgan",
-      "version": "1.0.0",
+      "version": "3.0.0",
       "status": "proposed",
       "path": "skills/tam-life-os-orchestrator/SKILL.md",
       "public_page": true,
-      "does": "Name the one approved skill for a job. It does not do the job.",
-      "when": "A room is unsure which skill to load.",
+      "does": "Single Life OS orchestrator: inbox triage, Drive folder-plan enforcement, one-way Drive-to-Dropbox sync, master index, preflight fact checks, and Notion Best-copy automation. Proposal-only.",
+      "when": "Tam asks to clean inbox, sync the vault, run a full Life OS pass, or a health check.",
       "load": "Proposed. Name it when it matches, then wait for Tam before you run it. A Pages deploy does not put it in the shared library.",
       "notion": "Notion knowledge library \u2014 skill note: tam-life-os-orchestrator"
+    },
+    {
+      "name": "life-os-new-connectors",
+      "owner": "Morgan",
+      "version": "1.0.0",
+      "status": "proposed",
+      "path": "skills/life-os-new-connectors/SKILL.md",
+      "public_page": true,
+      "does": "Points a bot at new connectors and workflows that are not already on the Life OS desk. It does not install them.",
+      "when": "Tam asks to add a new connector, plugin, or automation that is not already covered.",
+      "load": "Proposed. Name it when it matches, then wait for Tam before you run it. A Pages deploy does not put it in the shared library.",
+      "notion": "Notion knowledge library \u2014 skill note: life-os-new-connectors"
     },
     {
       "name": "life-os-inbox-triage",
