@@ -99,7 +99,7 @@ When processing a batch of loose photos (Inbox, old Photos by Category, Takeout 
 
 1. Prefer running the companion script `scripts/photo_embeddings.py` on a local or exported copy of the batch.
 2. Ingest the JSON output:
-   - Near-duplicates (cosine similarity > ~0.95) → add to Trash approval list (never auto-delete; plan Rule 4).
+   - Near-duplicates (cosine similarity at or above the script threshold) → keep the first copy in each group and add only the extra copies to the Trash approval list (never auto-delete; plan Rule 4).
    - Clusters → treat as candidate groups for bulk proposals.
 3. Combine with vision analysis:
    - For each cluster, analyze 1–3 representative images with vision (text extraction, people, places, document vs real).
