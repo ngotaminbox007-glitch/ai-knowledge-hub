@@ -1,7 +1,7 @@
 ---
 name: vault-dedupe-hash
 version: 1.0.0
-owner: Luna
+owner: Chief of Staff
 status: approved
 source: issue #9
 description: "Finds exact duplicate files by sha256 hash and tags them. Nothing is deleted without Tam's OK. Use after big imports (Takeout, Dropbox, OneDrive) or when copies pile up."
@@ -23,6 +23,6 @@ For each duplicate group, keep the copy that is:
 - Write the tags to the catalog and the undo log.
 
 ## 4. Report and wait
-Tell Morgan: number of groups, number of extra copies, and space they use. Deleting the extras needs Tam's yes (`freeze-and-gate-enforcer`). Dropbox is the never-delete backup, so its copies are never removed.
+Tell Chief of Staff: number of groups, number of extra copies, and space they use. Deleting the extras needs Tam's yes (`freeze-and-gate-enforcer`). Dropbox is the never-delete backup, so its copies are never removed.
 
 Follows `core-guardrails`.

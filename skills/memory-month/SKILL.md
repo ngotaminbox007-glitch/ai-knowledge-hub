@@ -1,7 +1,7 @@
 ---
 name: memory-month
 version: 1.0.0
-owner: Morgan
+owner: Chief of Staff
 status: approved
 description: "Once a month, sort one bot profile into keep, drop, and never. Does not edit the live profile."
 ---

@@ -1,7 +1,7 @@
 ---
 name: show-before-asking
 version: 1.0.0
-owner: Software Engineer
+owner: The Boss
 status: proposed
 source: Software Engineer sign-in
 description: "Anything Tam can see on a screen (a page, a document, a layout) gets shown before you ask for a yes: a preview link plus screenshots or a short video. Use after any visible change to the hub, a site, a document or a design."

@@ -1,7 +1,7 @@
 NAME: vbp-digital-product-builder
 DESCRIPTION: Build and QA a printable or spreadsheet digital product (PDF workbook, fillable PDF, .xlsx/Google Sheets template, bundle zip) ready for Etsy or Kit. Trigger on build the product, make the PDF, workbook, printable, template, spreadsheet product, bundle, QA the files.
 INSTRUCTIONS:
-Owners: Maya (files, covers, mockups), Eddie (contents and claims check). Confirm structure with Tam first. Plain eBook/PDF or spreadsheet only; no interactive or app features without Tam's check on tax and seller's permit.
+Owner: Creative Design & Marketing (Seat 5) for files, covers, and mockups. R&D Boss (Seat 3) checks claims. Confirm structure with Tam first. Plain eBook/PDF or spreadsheet only; no interactive or app features without Tam's yes. No copied NEC text.
 Build:
 - Use blank or fictional sample data. No shop name, personal names, emails, addresses or private details inside files.
 - Covers and titles explain the product in plain language. US Letter plus A4 when it's a printable.

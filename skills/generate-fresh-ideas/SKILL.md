@@ -1,7 +1,7 @@
 ---
 name: generate-fresh-ideas
 version: 1.0.0
-owner: Eddie, Maya, Hugo
+owner: Creative Design & Marketing
 status: approved
 source: shared skill library
 description: "Use when Tam shares existing content, such as an article, post, notes, a transcript, a quote, or an excerpt, and wants fresh ideas, new angles, a remix, a contrarian take, or a way to repurpose it. Use it only when there is a real source. Do not use it without a source."
@@ -22,4 +22,4 @@ description: "Use when Tam shares existing content, such as an article, post, no
 
 ## 2. Who uses it
 
-Assigned to Eddie, Maya, and Hugo. Use it when there is a real source. Do not use it without a source.
+Assigned to Creative Design & Marketing. Use it when there is a real source. Do not use it without a source.

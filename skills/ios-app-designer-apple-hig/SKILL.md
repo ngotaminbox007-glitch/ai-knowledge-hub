@@ -1,7 +1,7 @@
 ---
 name: ios-app-designer-apple-hig
 version: 1.0.0
-owner: Leo
+owner: Apex
 status: proposed
 description: "Use when designing iOS app user flows, screens, app icons, and a compact Apple HIG design system handed off as build-ready specs."
 ---

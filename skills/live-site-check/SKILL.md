@@ -1,7 +1,7 @@
 ---
 name: live-site-check
 version: 1.0.0
-owner: Software Engineer
+owner: R&D Boss
 status: proposed
 source: Software Engineer sign-in
 description: "Check a live website once a day the way a visitor sees it: real browser, signed out, public pages only. Includes the private-site check, which confirms a site meant to be private still hides its content. Use for the hub and any site Tam runs."

@@ -1,7 +1,7 @@
 ---
 name: ai-search-visibility-audit
 version: 1.0.0
-owner: Eddie
+owner: R&D Boss
 status: proposed
 description: "Use when checking whether AI assistants and search engines recommend a brand or product for real buyer questions, then drafting evidence-backed visibility fixes."
 ---

@@ -1,7 +1,7 @@
 ---
 name: qa-release-gate
 version: 1.0.0
-owner: Leo
+owner: R&D Boss
 status: proposed
 description: "Use when testing an app or site build before release: write test plans from specs, verify builds, file reproducible bugs with proof, and give a written go or no-go."
 ---

@@ -1,7 +1,7 @@
 ---
 name: creative-content-suite
 version: 1.0.0
-owner: Maya
+owner: Creative Design & Marketing
 status: proposed
 description: "All-in-one content studio: design-system extraction, image generation, PDF creation/processing, humanizing AI text, scholarly polish, and marketing campaign briefs. Draft only."
 ---

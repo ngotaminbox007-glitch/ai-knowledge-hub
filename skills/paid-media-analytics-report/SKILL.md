@@ -1,7 +1,7 @@
 ---
 name: paid-media-analytics-report
 version: 1.0.0
-owner: Eddie
+owner: R&D Boss
 status: proposed
 description: "Use when turning Google, Meta, LinkedIn, TikTok, or Etsy ad exports into a consistent weekly or monthly report with commentary and spend-threshold checks."
 ---

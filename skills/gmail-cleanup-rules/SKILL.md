@@ -1,7 +1,7 @@
 ---
 name: gmail-cleanup-rules
 version: 1.0.0
-owner: Scarlett
+owner: Chief of Staff
 status: proposed
 description: "Label mail. Never delete. Never send."
 ---

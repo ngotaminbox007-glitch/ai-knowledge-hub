@@ -1,7 +1,7 @@
 ---
 name: google-photos-assistant
 version: 1.0.0
-owner: Luna
+owner: Chief of Staff
 status: proposed
 description: "Organize and file photos from Google Photos or Drive using the public Permanent Drive Folder Plan v8. Distinguishes document-photos from real photos. Proposal-only; family names stay out of the public copy."
 ---

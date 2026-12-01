@@ -1,7 +1,7 @@
 ---
 name: follow-through-loop-closer
 version: 1.0.0
-owner: Scarlett
+owner: Chief of Staff
 status: proposed
 description: "Use when scanning email, chat, meetings, and tasks for dropped promises, then drafting follow-ups that close the open loops. Draft only."
 ---

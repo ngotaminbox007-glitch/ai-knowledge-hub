@@ -1,7 +1,7 @@
 ---
 name: core-guardrails
 version: 1.0.0
-owner: Morgan
+owner: The Boss
 status: approved
 description: "Shared safety rules every office loads before any task. Merges draft-until-send, phone-and-pii-hygiene and hold-open into one skill. Use at the start of every session and before anything is sent, submitted, shared, uploaded or deleted."
 ---

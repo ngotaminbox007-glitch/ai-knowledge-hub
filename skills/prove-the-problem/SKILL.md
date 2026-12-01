@@ -1,7 +1,7 @@
 ---
 name: prove-the-problem
 version: 1.0.0
-owner: Software Engineer
+owner: R&D Boss
 status: proposed
 source: Software Engineer sign-in
 description: "Before you tell Tam something is broken, show the proof, and try to disprove it first. Hunches stay in your log. Use whenever you're about to report a bug, an outage, a broken link or a wrong number."

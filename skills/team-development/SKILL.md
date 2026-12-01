@@ -1,7 +1,7 @@
 ---
 name: team-development
 version: 1.0.0
-owner: Morgan
+owner: The Boss
 status: proposed
 description: "Write a one-owner card before the team builds or changes a skill. Does not build, send, or file."
 ---

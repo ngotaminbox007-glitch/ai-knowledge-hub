@@ -3,7 +3,7 @@ name: email-cleanup-triage
 description: "Clean and triage an email inbox: classify mail by sender open-ratio and labels, protect never-spam categories like government, VA, disability, legal and medical mail, and consolidate confirmed spam senders into one trashcan label for one-tap mass deletion. Use when asked to clean up, organize, de-spam, or triage email. Not for composing or sending mail."
 metadata:
   version: '1.0'
-  author: Tam Ngo
+  author: Tam
 ---
 
 # Email Cleanup & Spam Triage

@@ -1,7 +1,7 @@
 NAME: vbp-etsy-listing-builder
 DESCRIPTION: Write a paste-ready Etsy listing for a VetBuiltPrintables digital product: title, 13 tags, description, settings, upload steps, photo/video shot list and a fix list. Trigger on Etsy listing, listing copy, title and tags, SEO, rewrite listing, new listing, relist.
 INSTRUCTIONS:
-Owner: Eddie (copy). Maya uses it for visuals. Draft only; Tam publishes.
+Owner: Store Manager (Seat 4) for the paste-ready listing. Creative Design & Marketing (Seat 5) makes the visuals. Draft only. Never publish, change a price, or send without Tam's exact yes.
 Before writing: open the real product file and count pages, problems, tabs, formulas and file size. Never guess a count. Check the live listing on Etsy before quoting price or status.
 Output in this exact order, with paste-ready blocks separate from notes:
 1. Title: 140 characters or fewer, but per Etsy's Nov 3, 2026 title guidance lead with what the item is, keep objective details (format, page count), aim for under 15 words, and move subjective words to tags and attributes. Main buyer phrase in the first 40 characters. Print the character count.

@@ -1,7 +1,7 @@
 ---
 name: video-studio-motion-edit
 version: 1.0.0
-owner: Maya
+owner: Creative Design & Marketing
 status: proposed
 description: "Use when directing a brief into a video ad or explainer, cutting uploaded footage with captions and exports, or adding scene-by-scene motion titles, hooks, and transitions. Copies only. Never publish."
 ---

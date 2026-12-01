@@ -1,7 +1,7 @@
 ---
 name: connector-identity-check
 version: 1.0.0
-owner: Scarlett
+owner: Chief of Staff
 status: approved
 source: issue #21
 description: "Before relying on a connector slot, ask it who it is signed in as and report that real identity, not the slot label. Use on every mail, calendar or drive pass."

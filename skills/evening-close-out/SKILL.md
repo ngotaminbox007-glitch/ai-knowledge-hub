@@ -1,7 +1,7 @@
 ---
 name: evening-close-out
 version: 1.0.0
-owner: Morgan
+owner: Chief of Staff
 status: proposed
 description: "Use at the end of the day to close completed loops with proof, park FYI items, and queue tomorrow's morning brief and top priority."
 ---

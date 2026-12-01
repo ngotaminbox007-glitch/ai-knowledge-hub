@@ -1,7 +1,7 @@
 ---
 name: checked-sources
 version: 1.0.0
-owner: Luna
+owner: R&D Boss
 status: approved
 source: issue #25
 description: "Every status or 'nothing new' line names the sources actually opened this run and any usual source that was skipped or failed. Use on every status line, brief entry and board check-in."
@@ -16,7 +16,7 @@ A status line can sound like the official record was reviewed when only one sour
 2. Name any usual source you did **not** open: `not opened: portal`.
 3. A failed, timed-out or signed-out read is **not** an empty read. Write `failed: portal (signed out)`.
 4. "Nothing new" is only as wide as the checked list. Never widen coverage after the fact.
-5. Morgan copies the list as written into briefs. Morgan does not merge or widen it.
+5. Chief of Staff copies the list as written into briefs. Chief of Staff does not merge or widen it.
 
 ## Format
 ```

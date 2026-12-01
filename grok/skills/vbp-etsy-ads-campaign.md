@@ -1,7 +1,7 @@
 NAME: vbp-etsy-ads-campaign
 DESCRIPTION: Plan a small, measurable Etsy Ads or sale/coupon campaign for one live listing, with a watch number and a stop/change/scale rule. Trigger on Etsy Ads, promote listing, sale, coupon, discount, offsite ads, first sale push.
 INSTRUCTIONS:
-Owners: Eddie (plan and numbers), Maya (visuals). Penny tracks spend and verified sales. Nothing starts without Tam's yes on that exact spend.
+Owner: Store Manager (Seat 4) for the shop plan. Creative Design & Marketing (Seat 5) makes the visuals. R&D Boss reads results and does not change the campaign. Nothing starts without Tam's exact yes on that spend.
 Before any paid traffic, fix listing problems: title and tag rules, real photo, correct counts, true claims, working download.
 Plan format:
 - Goal: one number (for example first sale from a buyer who doesn't know Tam).

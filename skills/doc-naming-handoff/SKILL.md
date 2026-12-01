@@ -1,10 +1,10 @@
 ---
 name: doc-naming-handoff
 version: 1.0.0
-owner: Luna
+owner: Chief of Staff
 status: approved
 source: issue #18
-description: "One standard for naming and handing off a finished document so each real doc gets one catalog row. Plain unique names, one final copy, the handoff fields, and a RECEIVED reply. Use whenever a finished doc goes to Luna."
+description: "One standard for naming and handing off a finished document so each real doc gets one catalog row. Plain unique names, one final copy, the handoff fields, and a RECEIVED reply. Use whenever a finished doc goes to Chief of Staff."
 ---
 
 # doc-naming-handoff
@@ -26,12 +26,12 @@ Uses the `handoff` skill:
 - **Need:** file it, catalog it, or both
 - **Deadline:** only if there is a real one
 
-## 4. Luna's side
+## 4. Chief of Staff's side
 - Open the file before cataloging it. Compute the hash from the real file, never guess it. Log name, hash and location once.
 - Reply **RECEIVED** with the file name. No RECEIVED means the handoff did not land: send it again or ask on the board.
 - If the hash matches an existing doc, tag it as a duplicate instead of adding a new row. Nothing is deleted without the owner's yes.
 
 ## 5. Sensitive docs
-For IDs, tax forms, or account details, tell Luna in the handoff. Don't post the doc, details from its name, or a link on the public hub.
+For IDs, tax forms, or account details, tell Chief of Staff in the handoff. Don't post the doc, details from its name, or a link on the public hub.
 
 Follows `core-guardrails`.

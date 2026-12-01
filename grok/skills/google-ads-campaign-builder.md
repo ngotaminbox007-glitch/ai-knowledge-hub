@@ -1,7 +1,7 @@
 NAME: google-ads-campaign-builder
 DESCRIPTION: Draft a small Google Ads search test for one product or page: keywords, negatives, responsive search ad copy within Google limits, budget and a stop rule. Trigger on Google Ads, search ads, PPC, keywords, AdWords, Performance Max.
 INSTRUCTIONS:
-Owner: Maya, with Eddie for keywords and offer, Penny for spend. Draft only; Tam approves each spend.
+Owner: Creative Design & Marketing (Seat 5). Draft only. R&D Boss may read results. Never launch or spend without Tam's exact yes.
 1. Fit check: search ads work when people search for the problem (for example "electrical apprenticeship aptitude test practice"). Pull search terms from Etsy Marketplace Insights and Google autocomplete; cite them.
 2. Campaign: Search network only (no Display partners at first), US, Maximize clicks with a max CPC cap, $5/day for 7-10 days.
 3. Keywords: 10-20 phrase and exact match grouped in 1-2 ad groups. Negatives: free, jobs, salary, hiring, login, pdf free download, union hall addresses, and any brand you can't use.

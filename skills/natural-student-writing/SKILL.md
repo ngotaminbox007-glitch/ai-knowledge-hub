@@ -1,7 +1,7 @@
 ---
 name: natural-student-writing
 version: 1.0.0
-owner: Max
+owner: Chief of Staff
 status: proposed
 description: "Draft from the assignment in the student's own voice. Does not submit."
 ---

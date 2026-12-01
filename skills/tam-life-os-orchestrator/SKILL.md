@@ -1,7 +1,7 @@
 ---
 name: tam-life-os-orchestrator
 version: 3.0.0
-owner: Morgan
+owner: Chief of Staff
 status: proposed
 description: "Single Life OS orchestrator: inbox triage, Drive folder-plan enforcement, one-way Drive-to-Dropbox sync, master index, preflight fact checks, and Notion Best-copy automation. Proposal-only. Modes: inbox, vault, full, or health."
 ---

@@ -1,7 +1,7 @@
 ---
 name: competitor-public-page-watch
 version: 1.0.0
-owner: Eddie
+owner: R&D Boss
 status: proposed
 description: "Use for a read-only competitor and public-page check: pricing, product, hiring, ads, landing pages, and marketplace listings, reported with the exact link and date."
 ---

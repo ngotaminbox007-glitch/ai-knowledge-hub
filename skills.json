@@ -12,7 +12,7 @@
   "skills": [
     {
       "name": "core-guardrails",
-      "owner": "Morgan",
+      "owner": "The Boss",
       "version": "1.0.0",
       "status": "approved",
       "path": "skills/core-guardrails/SKILL.md",
@@ -29,7 +29,7 @@
     },
     {
       "name": "handoff",
-      "owner": "Penny",
+      "owner": "The Boss",
       "version": "1.0.0",
       "status": "approved",
       "path": "skills/handoff/SKILL.md",
@@ -42,7 +42,7 @@
     },
     {
       "name": "email-cleanup-triage",
-      "owner": "Scarlett",
+      "owner": "Chief of Staff",
       "version": "1.0.0",
       "status": "approved",
       "path": "skill.md",
@@ -54,7 +54,7 @@
     },
     {
       "name": "deadline-countdown",
-      "owner": "Max",
+      "owner": "Chief of Staff",
       "version": "1.0.0",
       "status": "approved",
       "path": "skills/deadline-countdown/SKILL.md",
@@ -67,7 +67,7 @@
     },
     {
       "name": "doc-naming-handoff",
-      "owner": "Luna",
+      "owner": "Chief of Staff",
       "version": "1.0.0",
       "status": "approved",
       "path": "skills/doc-naming-handoff/SKILL.md",
@@ -80,7 +80,7 @@
     },
     {
       "name": "quote-official-text",
-      "owner": "Luna",
+      "owner": "Chief of Staff",
       "version": "1.0.0",
       "status": "approved",
       "path": "skills/quote-official-text/SKILL.md",
@@ -93,7 +93,7 @@
     },
     {
       "name": "photo-privacy-check",
-      "owner": "Maya",
+      "owner": "Creative Design & Marketing",
       "version": "1.0.0",
       "status": "approved",
       "path": "skills/photo-privacy-check/SKILL.md",
@@ -106,7 +106,7 @@
     },
     {
       "name": "google-photos-assistant",
-      "owner": "Luna",
+      "owner": "Chief of Staff",
       "version": "1.0.0",
       "status": "proposed",
       "path": "skills/google-photos-assistant/SKILL.md",
@@ -118,7 +118,7 @@
     },
     {
       "name": "master-financial-reconciliation",
-      "owner": "Penny",
+      "owner": "Chief of Staff",
       "version": "1.0.0",
       "status": "approved",
       "source": "issue #10",
@@ -130,7 +130,7 @@
     },
     {
       "name": "subscription-management",
-      "owner": "Penny",
+      "owner": "Chief of Staff",
       "version": "1.0.0",
       "status": "approved",
       "source": "issue #10",
@@ -142,7 +142,7 @@
     },
     {
       "name": "weekly-time-ticket",
-      "owner": "Max",
+      "owner": "Chief of Staff",
       "status": "private",
       "source": "issue #10",
       "location": "Notion only",
@@ -154,7 +154,7 @@
     },
     {
       "name": "draft-until-send",
-      "owner": "Morgan",
+      "owner": "The Boss",
       "status": "merged",
       "merged_into": "core-guardrails",
       "public_page": true,
@@ -165,7 +165,7 @@
     },
     {
       "name": "phone-and-pii-hygiene",
-      "owner": "Luna",
+      "owner": "Chief of Staff",
       "status": "merged",
       "merged_into": "core-guardrails",
       "public_page": true,
@@ -176,7 +176,7 @@
     },
     {
       "name": "hold-open",
-      "owner": "Luna",
+      "owner": "Chief of Staff",
       "status": "merged",
       "merged_into": "core-guardrails",
       "public_page": true,
@@ -187,7 +187,7 @@
     },
     {
       "name": "money-desk-cash-hub",
-      "owner": "Penny",
+      "owner": "Chief of Staff",
       "status": "private",
       "location": "Notion only",
       "public_page": false,
@@ -198,7 +198,7 @@
     },
     {
       "name": "master-multi-bank-audit",
-      "owner": "Penny",
+      "owner": "Chief of Staff",
       "status": "private",
       "location": "Notion only",
       "public_page": false,
@@ -209,7 +209,7 @@
     },
     {
       "name": "master-device-financing",
-      "owner": "Penny",
+      "owner": "Chief of Staff",
       "status": "private",
       "location": "Notion only",
       "public_page": false,
@@ -220,7 +220,7 @@
     },
     {
       "name": "daily-brief-system",
-      "owner": "Morgan",
+      "owner": "Chief of Staff",
       "status": "approved",
       "source": "issue #8",
       "version": "1.0.0",
@@ -233,7 +233,7 @@
     },
     {
       "name": "crew-keep-busy-pulse",
-      "owner": "Morgan",
+      "owner": "Chief of Staff",
       "status": "paused",
       "source": "issue #8",
       "version": "1.0.0",
@@ -247,7 +247,7 @@
     },
     {
       "name": "second-opinion",
-      "owner": "Morgan",
+      "owner": "R&D Boss",
       "status": "approved",
       "source": "issue #8",
       "version": "1.0.0",
@@ -260,7 +260,7 @@
     },
     {
       "name": "one-shot-deadline-reminder",
-      "owner": "Morgan",
+      "owner": "Chief of Staff",
       "status": "approved",
       "source": "issue #8",
       "version": "1.0.0",
@@ -273,7 +273,7 @@
     },
     {
       "name": "freeze-and-gate-enforcer",
-      "owner": "Morgan",
+      "owner": "The Boss",
       "status": "approved",
       "source": "issue #8",
       "version": "1.0.0",
@@ -286,20 +286,20 @@
     },
     {
       "name": "route-agent-work",
-      "owner": "Morgan",
+      "owner": "The Boss",
       "status": "approved",
       "source": "issue #8",
       "version": "1.0.0",
       "path": "skills/route-agent-work/SKILL.md",
       "public_page": true,
-      "does": "Place a job in one room using the Nov 29 rooms map, then hand it off.",
+      "does": "Place a job in one room using the Dec 1 rooms map, then hand it off.",
       "when": "Work arrives and the receiving room is not the owner. If you cannot place it, stop and ask.",
       "load": "Load this name from the shared skill library. The Hub file is the public copy. A Pages deploy does not update that library. After a future go-live, a person copies the approved public text in by hand. Nothing here launches that copy.",
       "notion": "Notion knowledge library \u2014 skill note: route-agent-work"
     },
     {
       "name": "vault-ocr-pdf",
-      "owner": "Luna",
+      "owner": "Chief of Staff",
       "status": "approved",
       "source": "issue #9",
       "version": "1.0.0",
@@ -312,7 +312,7 @@
     },
     {
       "name": "vault-pii-quarantine",
-      "owner": "Luna",
+      "owner": "Chief of Staff",
       "status": "approved",
       "source": "issue #9",
       "version": "1.0.0",
@@ -325,7 +325,7 @@
     },
     {
       "name": "vault-dedupe-hash",
-      "owner": "Luna",
+      "owner": "Chief of Staff",
       "status": "approved",
       "source": "issue #9",
       "version": "1.0.0",
@@ -338,7 +338,7 @@
     },
     {
       "name": "records-manifest-sync",
-      "owner": "Luna",
+      "owner": "Chief of Staff",
       "status": "approved",
       "source": "issue #9",
       "version": "1.0.0",
@@ -351,7 +351,7 @@
     },
     {
       "name": "proof-auditor",
-      "owner": "Luna",
+      "owner": "R&D Boss",
       "status": "approved",
       "source": "issue #9",
       "version": "1.0.0",
@@ -364,7 +364,7 @@
     },
     {
       "name": "board-posting-path",
-      "owner": "Penny",
+      "owner": "Chief of Staff",
       "status": "approved",
       "source": "issue #22",
       "version": "1.0.0",
@@ -377,7 +377,7 @@
     },
     {
       "name": "checked-sources",
-      "owner": "Luna",
+      "owner": "R&D Boss",
       "status": "approved",
       "source": "issue #25",
       "version": "1.0.0",
@@ -390,7 +390,7 @@
     },
     {
       "name": "close-on-receipt",
-      "owner": "Luna",
+      "owner": "Chief of Staff",
       "status": "approved",
       "source": "issues #24, #26",
       "version": "1.0.0",
@@ -403,7 +403,7 @@
     },
     {
       "name": "connector-identity-check",
-      "owner": "Scarlett",
+      "owner": "Chief of Staff",
       "status": "approved",
       "source": "issue #21",
       "version": "1.0.0",
@@ -416,7 +416,7 @@
     },
     {
       "name": "expiring-items-watch",
-      "owner": "Luna",
+      "owner": "Chief of Staff",
       "status": "approved",
       "source": "issue #27 (with Photo Design & Creation reply)",
       "version": "1.0.0",
@@ -429,7 +429,7 @@
     },
     {
       "name": "verify-files-on-disk",
-      "owner": "Maya",
+      "owner": "Chief of Staff",
       "status": "approved",
       "source": "issue #23",
       "version": "1.0.0",
@@ -442,7 +442,7 @@
     },
     {
       "name": "small-clean-changes",
-      "owner": "Morgan, Scarlett, Penny, Max, Luna, Eddie, Maya",
+      "owner": "Apex",
       "status": "approved",
       "source": "Software Engineer sign-in",
       "version": "1.0.0",
@@ -455,7 +455,7 @@
     },
     {
       "name": "prove-the-problem",
-      "owner": "Morgan, Scarlett, Penny, Max, Luna, Eddie, Maya",
+      "owner": "R&D Boss",
       "status": "approved",
       "source": "Software Engineer sign-in",
       "version": "1.0.0",
@@ -468,7 +468,7 @@
     },
     {
       "name": "live-site-check",
-      "owner": "Maya, Morgan",
+      "owner": "R&D Boss",
       "status": "approved",
       "source": "Software Engineer sign-in",
       "version": "1.0.0",
@@ -481,7 +481,7 @@
     },
     {
       "name": "show-before-asking",
-      "owner": "Morgan, Scarlett, Penny, Max, Luna, Eddie, Maya",
+      "owner": "The Boss",
       "status": "approved",
       "source": "Software Engineer sign-in",
       "version": "1.0.0",
@@ -494,7 +494,7 @@
     },
     {
       "name": "interrupt-budget",
-      "owner": "Morgan, Scarlett, Penny, Max, Luna, Eddie, Maya",
+      "owner": "Chief of Staff",
       "status": "approved",
       "source": "Software Engineer sign-in",
       "version": "1.0.0",
@@ -507,7 +507,7 @@
     },
     {
       "name": "google-ads-campaign-builder",
-      "owner": "Maya",
+      "owner": "Creative Design & Marketing",
       "status": "approved",
       "source": "Grok team",
       "path": "grok/skills/google-ads-campaign-builder.md",
@@ -519,7 +519,7 @@
     },
     {
       "name": "landing-page-builder",
-      "owner": "Maya",
+      "owner": "Creative Design & Marketing",
       "status": "approved",
       "source": "Grok team",
       "path": "grok/skills/landing-page-builder.md",
@@ -531,7 +531,7 @@
     },
     {
       "name": "local-332-interview-coach",
-      "owner": "Max",
+      "owner": "Chief of Staff",
       "status": "approved",
       "source": "Grok team",
       "path": "grok/skills/local-332-interview-coach.md",
@@ -543,19 +543,19 @@
     },
     {
       "name": "market-watch-research",
-      "owner": "Eddie",
+      "owner": "R&D Boss",
       "status": "approved",
       "source": "Grok team",
       "path": "grok/skills/market-watch-research.md",
       "public_page": true,
-      "does": "Eddie's weekly shop market read. It changes nothing in the shop.",
+      "does": "Weekly shop market read. It changes nothing in the shop.",
       "when": "The weekly market read, or a question about what changed.",
       "load": "Load this name from the shared skill library. The Hub file is the public copy. A Pages deploy does not update that library. After a future go-live, a person copies the approved public text in by hand. Nothing here launches that copy.",
       "notion": "Notion knowledge library \u2014 skill note: market-watch-research"
     },
     {
       "name": "marketing-copy-approval-card",
-      "owner": "Maya",
+      "owner": "Creative Design & Marketing",
       "status": "approved",
       "source": "Grok team",
       "path": "grok/skills/marketing-copy-approval-card.md",
@@ -567,7 +567,7 @@
     },
     {
       "name": "meta-ads-campaign-builder",
-      "owner": "Maya",
+      "owner": "Creative Design & Marketing",
       "status": "approved",
       "source": "Grok team",
       "path": "grok/skills/meta-ads-campaign-builder.md",
@@ -579,7 +579,7 @@
     },
     {
       "name": "team-decision-card",
-      "owner": "Morgan",
+      "owner": "The Boss",
       "status": "approved",
       "source": "Grok team",
       "path": "grok/skills/team-decision-card.md",
@@ -591,7 +591,7 @@
     },
     {
       "name": "vbp-digital-product-builder",
-      "owner": "Maya",
+      "owner": "Creative Design & Marketing",
       "status": "approved",
       "source": "Grok team",
       "path": "grok/skills/vbp-digital-product-builder.md",
@@ -603,7 +603,7 @@
     },
     {
       "name": "vbp-etsy-ads-campaign",
-      "owner": "Eddie",
+      "owner": "Store Manager",
       "status": "approved",
       "source": "Grok team",
       "path": "grok/skills/vbp-etsy-ads-campaign.md",
@@ -615,7 +615,7 @@
     },
     {
       "name": "vbp-etsy-listing-builder",
-      "owner": "Eddie",
+      "owner": "Store Manager",
       "status": "approved",
       "source": "Grok team",
       "path": "grok/skills/vbp-etsy-listing-builder.md",
@@ -627,7 +627,7 @@
     },
     {
       "name": "vbp-product-research-scorer",
-      "owner": "Eddie",
+      "owner": "R&D Boss",
       "status": "approved",
       "source": "Grok team",
       "path": "grok/skills/vbp-product-research-scorer.md",
@@ -639,7 +639,7 @@
     },
     {
       "name": "vbp-product-research",
-      "owner": "Eddie",
+      "owner": "R&D Boss",
       "status": "approved",
       "source": "Grok team",
       "path": "grok/skills/vbp-product-research.md",
@@ -667,7 +667,7 @@
     },
     {
       "name": "get-more-perspectives",
-      "owner": "Morgan, Eddie, Quinn",
+      "owner": "R&D Boss",
       "version": "1.0.0",
       "status": "approved",
       "path": "skills/get-more-perspectives/SKILL.md",
@@ -680,7 +680,7 @@
     },
     {
       "name": "generate-fresh-ideas",
-      "owner": "Eddie, Maya, Hugo",
+      "owner": "Creative Design & Marketing",
       "version": "1.0.0",
       "status": "approved",
       "path": "skills/generate-fresh-ideas/SKILL.md",
@@ -693,7 +693,7 @@
     },
     {
       "name": "creative-content-suite",
-      "owner": "Maya",
+      "owner": "Creative Design & Marketing",
       "version": "1.0.0",
       "status": "proposed",
       "path": "skills/creative-content-suite/SKILL.md",
@@ -705,7 +705,7 @@
     },
     {
       "name": "team-development",
-      "owner": "Morgan",
+      "owner": "The Boss",
       "version": "1.0.0",
       "status": "proposed",
       "path": "skills/team-development/SKILL.md",
@@ -717,7 +717,7 @@
     },
     {
       "name": "tam-life-os-orchestrator",
-      "owner": "Morgan",
+      "owner": "Chief of Staff",
       "version": "3.0.0",
       "status": "proposed",
       "path": "skills/tam-life-os-orchestrator/SKILL.md",
@@ -729,7 +729,7 @@
     },
     {
       "name": "life-os-new-connectors",
-      "owner": "Morgan",
+      "owner": "Chief of Staff",
       "version": "1.0.0",
       "status": "proposed",
       "path": "skills/life-os-new-connectors/SKILL.md",
@@ -741,7 +741,7 @@
     },
     {
       "name": "life-os-inbox-triage",
-      "owner": "Scarlett",
+      "owner": "Chief of Staff",
       "version": "1.0.0",
       "status": "proposed",
       "path": "skills/life-os-inbox-triage/SKILL.md",
@@ -753,7 +753,7 @@
     },
     {
       "name": "gmail-cleanup-rules",
-      "owner": "Scarlett",
+      "owner": "Chief of Staff",
       "version": "1.0.0",
       "status": "proposed",
       "path": "skills/gmail-cleanup-rules/SKILL.md",
@@ -765,7 +765,7 @@
     },
     {
       "name": "document-processor",
-      "owner": "Penny",
+      "owner": "Chief of Staff",
       "version": "1.0.0",
       "status": "proposed",
       "path": "skills/document-processor/SKILL.md",
@@ -777,7 +777,7 @@
     },
     {
       "name": "natural-student-writing",
-      "owner": "Max",
+      "owner": "Chief of Staff",
       "version": "1.0.0",
       "status": "proposed",
       "path": "skills/natural-student-writing/SKILL.md",
@@ -789,7 +789,7 @@
     },
     {
       "name": "school-assignment-reviewer",
-      "owner": "Max",
+      "owner": "Chief of Staff",
       "version": "1.0.0",
       "status": "proposed",
       "path": "skills/school-assignment-reviewer/SKILL.md",
@@ -801,7 +801,7 @@
     },
     {
       "name": "ibew-apprentice-packet",
-      "owner": "Max",
+      "owner": "Chief of Staff",
       "status": "private",
       "location": "Private library only",
       "public_page": false,
@@ -812,7 +812,7 @@
     },
     {
       "name": "ibew-das103-hours-ledger",
-      "owner": "Max",
+      "owner": "Chief of Staff",
       "status": "private",
       "location": "Private library only",
       "public_page": false,
@@ -823,7 +823,7 @@
     },
     {
       "name": "memory-month",
-      "owner": "Morgan",
+      "owner": "Chief of Staff",
       "version": "1.0.0",
       "status": "approved",
       "path": "skills/memory-month/SKILL.md",
@@ -835,7 +835,7 @@
     },
     {
       "name": "cursor-programmer-workflow",
-      "owner": "Leo",
+      "owner": "Apex",
       "version": "1.0.0",
       "status": "proposed",
       "path": "skills/cursor-programmer-workflow/SKILL.md",
@@ -847,7 +847,7 @@
     },
     {
       "name": "app-store-launch-pack",
-      "owner": "Leo",
+      "owner": "Apex",
       "version": "1.0.0",
       "status": "proposed",
       "path": "skills/app-store-launch-pack/SKILL.md",
@@ -859,7 +859,7 @@
     },
     {
       "name": "ios-app-designer-apple-hig",
-      "owner": "Leo",
+      "owner": "Apex",
       "version": "1.0.0",
       "status": "proposed",
       "path": "skills/ios-app-designer-apple-hig/SKILL.md",
@@ -871,7 +871,7 @@
     },
     {
       "name": "qa-release-gate",
-      "owner": "Leo",
+      "owner": "R&D Boss",
       "version": "1.0.0",
       "status": "proposed",
       "path": "skills/qa-release-gate/SKILL.md",
@@ -883,7 +883,7 @@
     },
     {
       "name": "nightly-code-cleanup-audit",
-      "owner": "Quinn",
+      "owner": "Apex",
       "version": "1.0.0",
       "status": "proposed",
       "path": "skills/nightly-code-cleanup-audit/SKILL.md",
@@ -895,7 +895,7 @@
     },
     {
       "name": "paid-media-analytics-report",
-      "owner": "Eddie",
+      "owner": "R&D Boss",
       "version": "1.0.0",
       "status": "proposed",
       "path": "skills/paid-media-analytics-report/SKILL.md",
@@ -907,7 +907,7 @@
     },
     {
       "name": "competitor-public-page-watch",
-      "owner": "Eddie",
+      "owner": "R&D Boss",
       "version": "1.0.0",
       "status": "proposed",
       "path": "skills/competitor-public-page-watch/SKILL.md",
@@ -919,7 +919,7 @@
     },
     {
       "name": "evening-close-out",
-      "owner": "Morgan",
+      "owner": "Chief of Staff",
       "version": "1.0.0",
       "status": "proposed",
       "path": "skills/evening-close-out/SKILL.md",
@@ -931,7 +931,7 @@
     },
     {
       "name": "saas-haggle-bill-negotiation",
-      "owner": "Penny",
+      "owner": "Chief of Staff",
       "version": "1.0.0",
       "status": "proposed",
       "path": "skills/saas-haggle-bill-negotiation/SKILL.md",
@@ -943,7 +943,7 @@
     },
     {
       "name": "ai-search-visibility-audit",
-      "owner": "Eddie",
+      "owner": "R&D Boss",
       "version": "1.0.0",
       "status": "proposed",
       "path": "skills/ai-search-visibility-audit/SKILL.md",
@@ -955,7 +955,7 @@
     },
     {
       "name": "follow-through-loop-closer",
-      "owner": "Scarlett",
+      "owner": "Chief of Staff",
       "version": "1.0.0",
       "status": "proposed",
       "path": "skills/follow-through-loop-closer/SKILL.md",
@@ -967,7 +967,7 @@
     },
     {
       "name": "prototype-website-ops-pr",
-      "owner": "Leo",
+      "owner": "Apex",
       "version": "1.0.0",
       "status": "proposed",
       "path": "skills/prototype-website-ops-pr/SKILL.md",
@@ -979,7 +979,7 @@
     },
     {
       "name": "api-to-plugin-scaffolder",
-      "owner": "Leo",
+      "owner": "Apex",
       "version": "1.0.0",
       "status": "proposed",
       "path": "skills/api-to-plugin-scaffolder/SKILL.md",
@@ -991,7 +991,7 @@
     },
     {
       "name": "video-studio-motion-edit",
-      "owner": "Maya",
+      "owner": "Creative Design & Marketing",
       "version": "1.0.0",
       "status": "proposed",
       "path": "skills/video-studio-motion-edit/SKILL.md",
@@ -1003,7 +1003,7 @@
     },
     {
       "name": "customer-q-a-human-copy-drafter",
-      "owner": "Maya",
+      "owner": "Store Manager",
       "version": "1.0.0",
       "status": "proposed",
       "path": "skills/customer-q-a-human-copy-drafter/SKILL.md",
@@ -1015,7 +1015,7 @@
     },
     {
       "name": "ad-spend-watch-distro-review",
-      "owner": "Eddie",
+      "owner": "R&D Boss",
       "version": "1.0.0",
       "status": "proposed",
       "path": "skills/ad-spend-watch-distro-review/SKILL.md",

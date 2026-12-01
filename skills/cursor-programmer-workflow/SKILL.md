@@ -1,7 +1,7 @@
 ---
 name: cursor-programmer-workflow
 version: 1.0.0
-owner: Leo
+owner: Apex
 status: proposed
 description: "Use for coding, bug fixes, feature builds, refactors, and codebase cleanups so every change is small, verified, and safe."
 ---

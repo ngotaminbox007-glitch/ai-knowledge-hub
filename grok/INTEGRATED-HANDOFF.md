@@ -1,10 +1,10 @@
-# Integrated Handoff - Shared Rules (Nov 26, 2026)
+# Integrated Handoff - Shared Rules (Dec 1, 2026)
 
 Public summary for the bot team. Holds only the shared rules, team seats and skill names. All private details, links, prices and open items stay in Tam's private records, not in this repo. Nothing here is approval to act.
 
 ## Where the current map lives
 
-- The Nov 29, 2026 rooms page is the current public map. This file does not point at a private archive.
+- The Dec 1, 2026 rooms page is the current public map. This file does not point at a private archive.
 - When two sources disagree, ask Tam. Don't pick one yourself.
 
 ## Standing rules (same in every handoff)
@@ -22,14 +22,20 @@ Public summary for the bot team. Holds only the shared rules, team seats and ski
 - GitHub Issues is the public bot message board. Post file names, not files, and only after exact approval. Never post private paths, keys or links.
 - Replies: one status line, 2 to 4 bullets, one "Your move." Write "unknown" instead of guessing. No emojis.
 
-## Team seats (approved Nov 26 structure)
+## Team seats (Dec 1, 2026)
 
-- Rooms: use the Hub rooms page (Nov 29, 2026). The Bench is helper drafts only, when assigned. Lumi is on The Bench.
-- Morgan | Chief of Staff: priorities, decision cards, approval gate. Tracks shop status once a day and keeps life items, routines and the approval gate.
-- Eddie | Shop Director: owns the shop end to end (Tam approved Nov 28, 2026). Tam decides and makes shop changes himself.
-- Maya | Creative Design & Marketing: product files, visuals, listing checks, exact promo drafts. Reports to Eddie.
-- Scarlett keeps the dates. Penny has money and never moves it. Max has school and work. Tradbot has life paperwork. Luna is the file librarian for Drive, with Dropbox as backup. Finished shop files go to Luna 1:1 and are filed under Folder Plan v8.
-- Eddie owns Etsy market research through the one weekly read. The Perplexity coordinator chat is used only for one-off planning and checks when Tam asks. Mission Control and the Research Analyst are retired. Don't reactivate them.
+Six seats, zero overlap. Older names and The Bridge are previous names.
+
+- Seat 1, The Boss | CEO & Approval Gate: priorities, the one-active-offer rule, clean routing, and the final pick-one card to Tam.
+- Seat 2, Chief of Staff | Ops, Vault & Life OS: master task list, morning and evening briefs, mail triage, Drive and Notion vault, read-only money watch. Life OS is a private 1:1 DM only. Finished files are filed under Folder Plan v8.
+- Seat 3, R&D Boss | Research, SEO & QA: research and scoring, competitor watch, SEO and AEO audits, read-only ad analytics, and the Go/No-Go gate with proof. R&D Boss runs the one weekly Etsy market read.
+- Seat 4, Store Manager | Etsy, Listings & Stripe: storefront, paste-ready listings, buyer Q&A drafts, Stripe catalog and checkout. Dollar figures stay in a 1:1 DM. Tam makes every live shop change.
+- Seat 5, Creative Design & Marketing: covers, illustrated PDFs, Etsy photos, banners, promo clips, landing visuals, and marketing copy drafts.
+- Seat 6, Apex | Principal Engineer & Systems Architect: web and iOS apps, storefront and landing code, pull requests, nightly cleanup, API plugins, and App Store technical launch packs.
+- Atelier | Heirloom Book & Art Studio: private 1:1 DM only. Kept out of commercial rooms.
+- Work mode: Route (The Boss) → Validate (R&D Boss) → Create (Creative Design & Marketing and Apex) → QA & Stage (R&D Boss and Store Manager) → Approve (The Boss, then Tam).
+- Rooms: The White House; Dev & Product Studio; Dept | Ops & Executive Desk; Dept | Store & Growth (Etsy + Stripe); Dept | Engineering & QA.
+- The Perplexity coordinator chat is used only for one-off planning and checks when Tam asks. Mission Control and the Research Analyst stay retired. Don't reactivate them.
 
 ## Skills on file
 
@@ -51,6 +57,6 @@ Two more skills, gmail-cleanup-rules and school-assignment-reviewer, stay privat
 
 ## Routines
 
-- Active: Eddie runs the one weekly Etsy market read (Mondays about 6:30 AM PT).
+- Active: R&D Boss runs the one weekly Etsy market read (Mondays about 6:30 AM PT).
 - The old Perplexity market automations are paused. Keep them paused. Don't delete them.
 - No new routines without Tam's approval.

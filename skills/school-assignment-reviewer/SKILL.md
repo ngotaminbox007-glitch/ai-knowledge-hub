@@ -1,7 +1,7 @@
 ---
 name: school-assignment-reviewer
 version: 1.0.0
-owner: Max
+owner: Chief of Staff
 status: proposed
 description: "Check a draft against the assignment sheet. Does not rewrite it."
 ---
