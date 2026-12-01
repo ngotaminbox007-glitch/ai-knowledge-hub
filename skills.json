@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
-  "updated": "2026-11-30",
+  "updated": "2026-12-01",
   "rules": "Check this file before uploading a skill. If the name is listed, do not upload it again. New skills are added with status proposed and wait for Tam's review. private, vault, and money rows stay in this file and off the public pages. paused means the routine is not active. draft-until-send stays merged into core-guardrails and is not a separate live skill. Human pages and roster.json read this file. A Pages deploy does not update the shared skill library.",
   "statuses": [
     "approved",
@@ -832,6 +832,102 @@
       "when": "The first Monday of the month, or when Tam says memory month. One bot at a time.",
       "load": "Load this name from the shared skill library. The Hub file is the public copy. A Pages deploy does not update that library. Nothing here edits a live profile.",
       "notion": "Notion knowledge library \u2014 skill note: memory-month"
+    },
+    {
+      "name": "cursor-programmer-workflow",
+      "owner": "Leo",
+      "version": "1.0.0",
+      "status": "proposed",
+      "path": "skills/cursor-programmer-workflow/SKILL.md",
+      "public_page": true,
+      "does": "Keep a code change small, verified, and on a pull request. It does not merge or deploy.",
+      "when": "A bug fix, feature, refactor, or cleanup in a repo.",
+      "load": "Proposed. Name it when it matches, then wait for Tam before you run it. A Pages deploy does not put it in the shared library.",
+      "notion": "Notion knowledge library \u2014 skill note: cursor-programmer-workflow"
+    },
+    {
+      "name": "app-store-launch-pack",
+      "owner": "Leo",
+      "version": "1.0.0",
+      "status": "proposed",
+      "path": "skills/app-store-launch-pack/SKILL.md",
+      "public_page": true,
+      "does": "Draft an App Store listing pack: copy, screenshots, pricing, privacy labels, and review notes. It does not submit.",
+      "when": "An iOS app is being prepared for the App Store.",
+      "load": "Proposed. Name it when it matches, then wait for Tam before you run it. A Pages deploy does not put it in the shared library.",
+      "notion": "Notion knowledge library \u2014 skill note: app-store-launch-pack"
+    },
+    {
+      "name": "ios-app-designer-apple-hig",
+      "owner": "Leo",
+      "version": "1.0.0",
+      "status": "proposed",
+      "path": "skills/ios-app-designer-apple-hig/SKILL.md",
+      "public_page": true,
+      "does": "Design iOS flows, screens, and a compact Apple HIG spec. It does not write production code or submit to Apple.",
+      "when": "An iOS screen, flow, icon, or design system is asked for before build.",
+      "load": "Proposed. Name it when it matches, then wait for Tam before you run it. A Pages deploy does not put it in the shared library.",
+      "notion": "Notion knowledge library \u2014 skill note: ios-app-designer-apple-hig"
+    },
+    {
+      "name": "qa-release-gate",
+      "owner": "Leo",
+      "version": "1.0.0",
+      "status": "proposed",
+      "path": "skills/qa-release-gate/SKILL.md",
+      "public_page": true,
+      "does": "Write a test plan, file bugs with proof, and give a written go or no-go. It does not ship.",
+      "when": "An app or site build needs a check before release.",
+      "load": "Proposed. Name it when it matches, then wait for Tam before you run it. A Pages deploy does not put it in the shared library.",
+      "notion": "Notion knowledge library \u2014 skill note: qa-release-gate"
+    },
+    {
+      "name": "nightly-code-cleanup-audit",
+      "owner": "Quinn",
+      "version": "1.0.0",
+      "status": "proposed",
+      "path": "skills/nightly-code-cleanup-audit/SKILL.md",
+      "public_page": true,
+      "does": "Audit a codebase and draft one small cleanup pull request per area. It does not merge, deploy, or start a schedule.",
+      "when": "A cleanup pass for dead code, duplication, comment noise, or a local best-practice fix.",
+      "load": "Proposed. Name it when it matches, then wait for Tam before you run it. A Pages deploy does not put it in the shared library.",
+      "notion": "Notion knowledge library \u2014 skill note: nightly-code-cleanup-audit"
+    },
+    {
+      "name": "paid-media-analytics-report",
+      "owner": "Eddie",
+      "version": "1.0.0",
+      "status": "proposed",
+      "path": "skills/paid-media-analytics-report/SKILL.md",
+      "public_page": true,
+      "does": "Turn an ad export into one sourced performance report. Read only. It does not change a campaign or send the report.",
+      "when": "A weekly or monthly read of Google, Meta, LinkedIn, TikTok, or Etsy ads.",
+      "load": "Proposed. Name it when it matches, then wait for Tam before you run it. A Pages deploy does not put it in the shared library.",
+      "notion": "Notion knowledge library \u2014 skill note: paid-media-analytics-report"
+    },
+    {
+      "name": "competitor-public-page-watch",
+      "owner": "Eddie",
+      "version": "1.0.0",
+      "status": "proposed",
+      "path": "skills/competitor-public-page-watch/SKILL.md",
+      "public_page": true,
+      "does": "Read public competitor and listing pages and report dated changes. It does not sign up, contact, post, or spend.",
+      "when": "A public page, price, listing, or campaign needs a fresh check.",
+      "load": "Proposed. Name it when it matches, then wait for Tam before you run it. A Pages deploy does not put it in the shared library.",
+      "notion": "Notion knowledge library \u2014 skill note: competitor-public-page-watch"
+    },
+    {
+      "name": "evening-close-out",
+      "owner": "Morgan",
+      "version": "1.0.0",
+      "status": "proposed",
+      "path": "skills/evening-close-out/SKILL.md",
+      "public_page": true,
+      "does": "Close the day with proof, park low-urgency notes, and name tomorrow's first move. It does not send, post, pay, or delete.",
+      "when": "End of day, before the next morning brief.",
+      "load": "Proposed. Name it when it matches, then wait for Tam before you run it. A Pages deploy does not put it in the shared library.",
+      "notion": "Notion knowledge library \u2014 skill note: evening-close-out"
     }
   ]
 }
