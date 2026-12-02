@@ -1,7 +1,7 @@
 ---
 name: nightly-code-cleanup-audit
 version: 1.0.0
-owner: Quinn
+owner: Apex
 status: proposed
 description: "Use when auditing a codebase to draft small, focused cleanup pull requests per area for dead code, needless complexity, comment noise, and best practices."
 ---

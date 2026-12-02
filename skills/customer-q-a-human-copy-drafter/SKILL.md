@@ -1,7 +1,7 @@
 ---
 name: customer-q-a-human-copy-drafter
 version: 1.0.0
-owner: Maya
+owner: Store Manager
 status: proposed
 description: "Use when drafting doc-cited customer Q&A, buyer support replies, and sales follow-ups, or when rewriting copy in the user's real voice with a change log. Draft only."
 ---

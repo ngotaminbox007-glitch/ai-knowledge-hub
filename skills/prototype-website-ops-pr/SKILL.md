@@ -1,7 +1,7 @@
 ---
 name: prototype-website-ops-pr
 version: 1.0.0
-owner: Leo
+owner: Apex
 status: proposed
 description: "Use when turning an idea into a draft-PR live prototype with click-path screenshots, or opening a website ops pull request for SEO, speed, accessibility, CRO, and schema. Never merge or deploy."
 ---

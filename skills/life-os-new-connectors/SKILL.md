@@ -1,7 +1,7 @@
 ---
 name: life-os-new-connectors
 version: 1.0.0
-owner: Morgan
+owner: Chief of Staff
 status: proposed
 description: "Points Cursor or a Grok bot at new connectors and workflows that are not already on the Life OS desk. Does not install them by itself."
 ---
@@ -20,12 +20,12 @@ Gmail, Google Drive, Google Calendar, Outlook, Notion, GitHub, Linear, Stripe, V
 
 | Connector | What it adds | Room | Install path | Hard stops |
 |-----------|--------------|------|--------------|------------|
-| Google Workspace MCP (official) | Structured tools for Gmail, Drive, Docs, Sheets, Calendar, Tasks | Scarlett + Luna | Google Cloud OAuth client marked "AI-powered agent", then MCP URLs in Cursor or Claude | No send, no permanent delete, no new Drive folder without yes |
-| n8n (self-host or cloud) | Visual workflows that run while Tam is away; MCP endpoint on the instance | Morgan | n8n cloud or self-host, then n8n MCP | No auto-send, no auto-spend |
-| Composio MCP | One connection for many apps (Etsy, Dropbox, QuickBooks, etc.) | Morgan | connect.composio.dev/mcp | Ask before any write |
-| Canva | Design cards inside chat | Maya | Grok Bot Connect Apps or Cursor catalog | Work on a copy; strip location data |
-| QuickBooks Online | Read-only books check | Penny | Grok Bot Connect Apps | Private; not on the public Hub |
-| Etsy (via Composio or browser) | Listing and order reads | Eddie | Composio or manual | No auto-publish, no refund promise |
+| Google Workspace MCP (official) | Structured tools for Gmail, Drive, Docs, Sheets, Calendar, Tasks | Chief of Staff | Google Cloud OAuth client marked "AI-powered agent", then MCP URLs in Cursor or Claude | No send, no permanent delete, no new Drive folder without yes |
+| n8n (self-host or cloud) | Visual workflows that run while Tam is away; MCP endpoint on the instance | Chief of Staff | n8n cloud or self-host, then n8n MCP | No auto-send, no auto-spend |
+| Composio MCP | One connection for many apps (Etsy, Dropbox, QuickBooks, etc.) | Chief of Staff | connect.composio.dev/mcp | Ask before any write |
+| Canva | Design cards inside chat | Creative Design & Marketing | Grok Bot Connect Apps or Cursor catalog | Work on a copy; strip location data |
+| QuickBooks Online | Read-only books check | Chief of Staff | Grok Bot Connect Apps | Private; not on the public Hub. Dollar figures stay in a 1:1 DM. |
+| Etsy (via Composio or browser) | Listing and order reads | Store Manager | Composio or manual | No auto-publish, no refund promise |
 
 ## Cursor install steps (for the person, not the bot)
 

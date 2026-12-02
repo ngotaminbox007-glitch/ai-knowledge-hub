@@ -1,7 +1,7 @@
 ---
 name: photo-privacy-check
 version: 1.0.0
-owner: Maya
+owner: Creative Design & Marketing
 status: approved
 source: issue #20
 description: "Checklist before any image leaves the library (PDF, newsletter, post, upload, attachment): work on a copy, strip GPS, EXIF and photo metadata, and verify it is gone. Tam's standing rule is never blur anything; use the original photo as-is. Keep kids' photos private. Use every time an image is shared."
@@ -30,7 +30,7 @@ Never edit the original in the library. Make a share copy and work on that.
 
 ## 5. Kids and documents
 - Photos of kids stay in family-only work. Nothing with a child goes outside the family without the owner's yes.
-- A photo of an ID, card, letter or form is a document, not a photo. Hand it to Luna in Cloud, Archives & index and keep it out of designs.
+- A photo of an ID, card, letter or form is a document, not a photo. Hand it to Chief of Staff in Dept | Ops & Executive Desk and keep it out of designs.
 
 ## 6. Log it
 For each image, record what you stripped and how you verified it, so the next office can trust the copy without redoing the check.

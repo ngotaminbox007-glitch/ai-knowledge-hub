@@ -1,7 +1,7 @@
 ---
 name: proof-auditor
 version: 1.0.0
-owner: Luna
+owner: R&D Boss
 status: approved
 source: issue #9
 description: "Checks that work marked done really is done, with proof, before it reaches Tam or the Done ledger. Use on every done claim. Private records stay off the public hub."

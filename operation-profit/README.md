@@ -20,10 +20,13 @@ Local workspace for VetBuiltPrintables listing copy, competitor strategy, and sm
 
 ## Guardrails
 
+- Seat 4 (Store Manager | Etsy, Listings & Stripe) drafts listings, tags, buyer Q&A, and Stripe catalog copy. Seat 5 (Creative Design & Marketing) drafts covers, photos, banners, and marketing copy.
+- Never publish live, change prices, launch ads, spend money, send external messages, merge, or delete without Tam's exact yes. A past yes does not cover a new item.
 - Agent **writes files only**. It does not publish to Etsy, spend ad budget, or send messages.
 - Do not invent page or question counts. If the PDF is missing, write `UNVERIFIED` and stop.
-- Every IBEW/NECA/ALLIANCE mention needs a clear **not affiliated** line.
-- Disclose AI help on Etsy when AI tools were used.
+- Creator line, exact: “Created by a U.S. Navy Electrician's Mate (EM3) veteran and student.”
+- Every IBEW/NECA/ALLIANCE mention needs a clear **not affiliated** line. No union or IBEW brand claim. No copied NEC text.
+- Disclose AI help on Etsy when AI tools were used, and include a no-refund line on digital downloads. Do not promise a refund.
 - Listing drafts must call for **preview images** (real PDF pages + at least one printed-page photo when ready).
 
 ## Current products

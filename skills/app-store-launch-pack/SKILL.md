@@ -1,7 +1,7 @@
 ---
 name: app-store-launch-pack
 version: 1.0.0
-owner: Leo
+owner: Apex
 status: proposed
 description: "Use when preparing an iOS app for Apple App Store launch: listing copy, screenshot shot list, pricing plan, privacy labels, App Review notes, and release notes."
 ---

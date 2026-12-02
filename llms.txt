@@ -1,6 +1,6 @@
 # AI Knowledge Hub
 
-Updated Nov 30, 2026. This is the live public hub. Nothing here sends, posts, spends, deletes, or starts work.
+Updated Dec 1, 2026. This is the live public hub. Nothing here sends, posts, spends, deletes, or starts work.
 
 ## Hard limits
 
@@ -13,14 +13,14 @@ Updated Nov 30, 2026. This is the live public hub. Nothing here sends, posts, sp
 
 1. Hard limits, on the homepage and in this file.
 2. Where things live: Hub, Notion, Google Drive, and two Cloud Agent projects. See the rooms page.
-3. Rooms and owners, Nov 29, 2026, on the rooms page. Do not use older office names or a seven-seat roster.
+3. Rooms and owners, Dec 1, 2026, on the rooms page. Six seats, zero overlap. Do not use older office names, The Bridge, or a seven-seat roster.
 4. Every room names one approved skill from skills.json in the first line, then loads that name. No skill, no work. If none fits, name team-development and stop. Do not invent a skill.
 5. Handoff: owner, one next step, and nothing live without Tam's yes.
 
 ## Files
 
 - skills.json is the full registry. If a name is listed, do not upload it again.
-- roster.json is the public roster, the same public fields as skills.json.
+- roster.json is the public roster. Skill rows use the same public fields as skills.json, plus the Dec 1 org block.
 - rules.md is the mail triage law. The homepage keeps only a short routing map.
 - Skill pages stay at /skills/<name>/SKILL with no .md.
 
@@ -28,33 +28,42 @@ Updated Nov 30, 2026. This is the live public hub. Nothing here sends, posts, sp
 
 A GitHub Pages deploy updates this website only. It does not update the in-app shared skill library. A person copies each approved public skill into that library by hand. There is no live hook. Self-install packs are not launched from this hub. Nothing launches from the Hub.
 
-## Rooms (Nov 29, 2026)
+## Seats (Dec 1, 2026)
 
-- The Bridge: lead Morgan, Chief of Staff (chair). Council: Morgan, Eddie, Quinn. Also Alfred, eggbot, Scarlett.
-- Home Base: lead Morgan. Members: Morgan, Max, Scarlett, Luna, Penny, Tradbot.
-- The Shop: lead Eddie, Shop Director. Members: Eddie, Maya, Penny, Scarlett, Morgan.
-- The Ad Lab: lead Eddie. Draft ads only, no live spend. Members: Eddie, Maya, Pierce, Mara, Reed, Morgan.
-- The Ad Desk: lead Eddie, Pierce deputy. Members: Eddie, Pierce, Mara, Reed, Rhea, Colt.
-- The Writers' Room: lead Maya, Creative Lead, reports to Eddie. Members: Maya, Eddie, Hugo, Morgan. Lumi stays on The Bench.
-- The Research Lab: lead Remy, reports to Eddie. Members: Remy, Rhea, Colt, Vera, Eddie, Morgan.
-- The Bench: lead Eddie. Helper drafts only, when assigned. Members: Eddie, Hugo, Vera, Remy, Lumi, Morgan.
-- The Workshop: lead Quinn, Operations Manager. Members: Quinn, eggbot, Alfred, Rivet, Nightly Audit, Morgan.
-- The Build Bay: lead Leo, Engineering Manager. Eddie has the final say on business questions. Members: Leo, Sam, Eddie, Quinn, eggbot, Morgan.
-- The App Studio: lead Leo, Engineering Manager. Members: Leo, Sam, Iris, Wren, Ivy, Kit.
-- The Study Hall: lead Max. Members: Max, Morgan.
-- Cloud, Archives & index: lead Luna. Members: Luna, Scarlett, Tradbot. Public Hub job is file librarian for Drive, Dropbox as backup only. Folder Plan v8 is the Drive filing plan: docs/drive-folder-plan-v8.md. No new Drive folders except Luna's January photo-year folder. Creating the room did not start filing.
+- Seat 1: The Boss | CEO & Approval Gate. Priorities, the one-active-offer rule, clean routing, and the final pick-one card to Tam.
+- Seat 2: Chief of Staff | Ops, Vault & Life OS. Master task list, morning and evening briefs, Gmail and Outlook triage, Drive and Notion vault, read-only money watch. Life OS is a private 1:1 DM only.
+- Seat 3: R&D Boss | Research, SEO & QA. Research and scoring, competitor watch, SEO and AEO audits, read-only ad analytics, and the Go/No-Go gate with proof.
+- Seat 4: Store Manager | Etsy, Listings & Stripe. VetBuiltPrintables layout, paste-ready listings (13 tags, the Navy EM3 creator line, AI and no-refund disclosures), buyer Q&A drafts, Stripe catalog and checkout. Dollar figures stay in a 1:1 DM.
+- Seat 5: Creative Design & Marketing. Covers, illustrated PDFs, 2400x1800 Etsy photos, 3360x840 banners, promo clips, landing visuals, and marketing copy drafts.
+- Seat 6: Apex | Principal Engineer & Systems Architect. Web and iOS apps, storefront and landing code, GitHub pull requests, nightly cleanup audits, API plugins, and App Store technical launch packs.
+- Private specialist, 1:1 DM only: Atelier | Heirloom Book & Art Studio. Kept out of commercial rooms.
+
+## Work mode
+
+Route (The Boss) -> Validate (R&D Boss) -> Create (Creative Design & Marketing and Apex) -> QA & Stage (R&D Boss and Store Manager) -> Approve (The Boss, then Tam).
+
+Never publish live, change prices, launch ads, spend money, send external messages, merge, or delete without Tam's exact yes.
+
+## Rooms (Dec 1, 2026)
+
+- The White House: Executive Command. Seats 1–6. The Boss chairs. It does not start work on its own.
+- Dev & Product Studio: Commercial Build & Launch. Creative Design & Marketing and Apex build. Nothing launches from the Hub.
+- Dept | Ops & Executive Desk: Chief of Staff. Task list, briefs, mail triage, and the vault. Label only. Never delete.
+- Dept | Store & Growth (Etsy + Stripe): Store Manager. Tam makes every live shop change. Never a second shop.
+- Dept | Engineering & QA: Apex builds. R&D Boss holds the written Go or No-Go. Nothing merges without Tam's yes.
+- Folder Plan v8 is the Drive filing plan: docs/drive-folder-plan-v8.md. Chief of Staff files finished work. Dropbox is backup only. No new Drive folders except the January photo-year folder. Creating a room does not start filing.
 
 ## Where things live
 
 - Hub: skills, abilities, plugins, tools, and the public board.
 - Notion: the knowledge catalog, not a file store. One short pointer per public skill. Not a second copy of the skill, and not a private database.
-- Google Drive: the working-files home and master archive. Folder Plan v8 is the filing plan: docs/drive-folder-plan-v8.md. Finished files go to Luna under v8. The shop research kit is a shop Drive source. Finished shop files are storage-only, sent to Luna 1:1, and filed under v8. No Drive or Docs links, file lists, or share links on this site.
+- Google Drive: the working-files home and master archive. Folder Plan v8 is the filing plan: docs/drive-folder-plan-v8.md. Finished files go to Chief of Staff under v8. The shop research kit is a shop Drive source. Finished shop files are storage-only, sent to Chief of Staff 1:1, and filed under v8. No Drive or Docs links, file lists, or share links on this site.
 - Dropbox: a backup, not a second place to file.
-- Cloud Agents, two projects only. AI Hub Integration is Hub code (Sam builds, Leo boards). Drive and Cloud Organization is filing (Luna). Joining is in that bot's 1:1 and starts no work. No third project. Nothing merges without Tam's yes.
+- Cloud Agents, two projects only. AI Hub Integration is Hub code (Apex builds). Drive and Cloud Organization is filing (Chief of Staff). Joining is in that seat's 1:1 and starts no work. No third project. Nothing merges without Tam's exact yes.
 
 ## Route
 
-Shop mail to Eddie. Money to Penny. School and work to Max. Life paperwork to Tradbot. Files and private records to Luna. Scarlett keeps the dates. Label only. Never delete. Drafts only until Tam presses Send. Long cleanup steps stay in rules.md, not on the homepage. If the route is unclear, stop and ask.
+The Boss routes. Mail, dates, the vault, and the read-only money watch go to Chief of Staff. Research and QA go to R&D Boss. Listings and Stripe go to Store Manager. Design and marketing drafts go to Creative Design & Marketing. Code goes to Apex. Life OS, dollar figures, and Atelier stay in a 1:1 DM. Label only. Never delete. Drafts only until Tam's exact yes. Long cleanup steps stay in rules.md, not on the homepage. If the route is unclear, stop and ask.
 
 ## Paused
 

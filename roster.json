@@ -1,11 +1,11 @@
 {
   "updated": "2026-12-01",
   "source": "skills.json",
-  "note": "Public roster only. Same public fields as skills.json. Private, vault, and money rows are not listed.",
+  "note": "Public roster only. Skill rows use the same public fields as skills.json. Private, vault, and money rows are not listed. Owners are the Dec 1, 2026 seats.",
   "skills": [
     {
       "name": "core-guardrails",
-      "owner": "Morgan",
+      "owner": "The Boss",
       "status": "approved",
       "does": "Shared safety rules every room loads before a task. draft-until-send lives here and is not a separate live skill.",
       "when": "At the start of a session, and before anything would be sent, submitted, shared, or deleted.",
@@ -22,7 +22,7 @@
     },
     {
       "name": "handoff",
-      "owner": "Penny",
+      "owner": "The Boss",
       "status": "approved",
       "does": "Pass work to the owning room with what, why, have, need, and deadline, and wait for RECEIVED.",
       "when": "The job moves from one room to another.",
@@ -34,7 +34,7 @@
     },
     {
       "name": "email-cleanup-triage",
-      "owner": "Scarlett",
+      "owner": "Chief of Staff",
       "status": "approved",
       "does": "Sort mail and protect never-spam categories. The long rules live on the rules page and in rules.md.",
       "when": "A mail cleanup or triage job. Not for writing or sending mail.",
@@ -46,7 +46,7 @@
     },
     {
       "name": "deadline-countdown",
-      "owner": "Max",
+      "owner": "Chief of Staff",
       "status": "approved",
       "does": "Build a reminder plan for a hard deadline after checking the due time at the source.",
       "when": "An assignment, application window, test, or form has a fixed due time.",
@@ -58,7 +58,7 @@
     },
     {
       "name": "doc-naming-handoff",
-      "owner": "Luna",
+      "owner": "Chief of Staff",
       "status": "approved",
       "does": "Name a finished document once and hand it off so it has one catalog row.",
       "when": "A document is ready to file or pass on.",
@@ -70,7 +70,7 @@
     },
     {
       "name": "quote-official-text",
-      "owner": "Luna",
+      "owner": "Chief of Staff",
       "status": "approved",
       "does": "Quote a source exactly, with the date, and keep your own reading on a separate line.",
       "when": "You are reporting what a letter, email, or notice said. Leave personal details out of the quote.",
@@ -82,7 +82,7 @@
     },
     {
       "name": "photo-privacy-check",
-      "owner": "Maya",
+      "owner": "Creative Design & Marketing",
       "status": "approved",
       "does": "Check an image before it leaves the library. Work on a copy and strip location and camera data.",
       "when": "An image would be attached, posted, or uploaded.",
@@ -94,7 +94,7 @@
     },
     {
       "name": "google-photos-assistant",
-      "owner": "Luna",
+      "owner": "Chief of Staff",
       "status": "proposed",
       "does": "Organize and file photos from Google Photos or Drive using the public Permanent Drive Folder Plan v8. Distinguishes document-photos from real photos. Proposal-only.",
       "when": "Tam mentions Google Photos, organize photos, file photos, photo folder plan, Takeout, or 10 Photos.",
@@ -106,7 +106,7 @@
     },
     {
       "name": "draft-until-send",
-      "owner": "Morgan",
+      "owner": "The Boss",
       "status": "merged",
       "does": "Merged into core-guardrails. Not a separate live skill.",
       "when": "Do not load this name.",
@@ -116,7 +116,7 @@
     },
     {
       "name": "phone-and-pii-hygiene",
-      "owner": "Luna",
+      "owner": "Chief of Staff",
       "status": "merged",
       "does": "Merged into core-guardrails. Not a separate live skill.",
       "when": "Do not load this name.",
@@ -126,7 +126,7 @@
     },
     {
       "name": "hold-open",
-      "owner": "Luna",
+      "owner": "Chief of Staff",
       "status": "merged",
       "does": "Merged into core-guardrails. Not a separate live skill.",
       "when": "Do not load this name.",
@@ -136,7 +136,7 @@
     },
     {
       "name": "daily-brief-system",
-      "owner": "Morgan",
+      "owner": "Chief of Staff",
       "status": "approved",
       "does": "One short daily plan from open items, with facts marked separately from assumptions.",
       "when": "Once a day, or when Tam asks what is next.",
@@ -148,7 +148,7 @@
     },
     {
       "name": "crew-keep-busy-pulse",
-      "owner": "Morgan",
+      "owner": "Chief of Staff",
       "status": "paused",
       "does": "A cross-room check-in. This routine is paused and is not active.",
       "when": "Do not run it. Do not assign idle work from it.",
@@ -161,7 +161,7 @@
     },
     {
       "name": "second-opinion",
-      "owner": "Morgan",
+      "owner": "R&D Boss",
       "status": "approved",
       "does": "A second room reviews the plan before it goes to Tam.",
       "when": "The step is large or hard to undo.",
@@ -173,7 +173,7 @@
     },
     {
       "name": "one-shot-deadline-reminder",
-      "owner": "Morgan",
+      "owner": "Chief of Staff",
       "status": "approved",
       "does": "One reminder for a low-stakes, one-time date.",
       "when": "A callback, pickup, or renewal. Use deadline-countdown for a hard due time.",
@@ -185,7 +185,7 @@
     },
     {
       "name": "freeze-and-gate-enforcer",
-      "owner": "Morgan",
+      "owner": "The Boss",
       "status": "approved",
       "does": "Stop send, pay, delete, share, or file unless Tam said yes for that item.",
       "when": "Before any outside-facing action, and when Tam pauses a topic.",
@@ -197,9 +197,9 @@
     },
     {
       "name": "route-agent-work",
-      "owner": "Morgan",
+      "owner": "The Boss",
       "status": "approved",
-      "does": "Place a job in one room using the Nov 29 rooms map, then hand it off.",
+      "does": "Place a job in one room using the Dec 1 rooms map, then hand it off.",
       "when": "Work arrives and the receiving room is not the owner. If you cannot place it, stop and ask.",
       "load": "Load this name from the shared skill library. The Hub file is the public copy. A Pages deploy does not update that library. After a future go-live, a person copies the approved public text in by hand. Nothing here launches that copy.",
       "notion": "Notion knowledge library \u2014 skill note: route-agent-work",
@@ -209,7 +209,7 @@
     },
     {
       "name": "records-manifest-sync",
-      "owner": "Luna",
+      "owner": "Chief of Staff",
       "status": "approved",
       "does": "Match the document catalog to the files that exist, one row per file.",
       "when": "After a file is added, moved, or renamed.",
@@ -221,7 +221,7 @@
     },
     {
       "name": "proof-auditor",
-      "owner": "Luna",
+      "owner": "R&D Boss",
       "status": "approved",
       "does": "Check that a done claim has proof that can be opened.",
       "when": "Someone says a job is done. A claim without proof is not done.",
@@ -233,7 +233,7 @@
     },
     {
       "name": "board-posting-path",
-      "owner": "Penny",
+      "owner": "Chief of Staff",
       "status": "approved",
       "does": "Post to the public board from the bot's own chat, not from a group room.",
       "when": "A board post is actually needed. File names only. No r\u00e9sum\u00e9.",
@@ -245,7 +245,7 @@
     },
     {
       "name": "checked-sources",
-      "owner": "Luna",
+      "owner": "R&D Boss",
       "status": "approved",
       "does": "Name the sources opened for a status line, and name any usual source that was skipped.",
       "when": "A status, brief, or board check claims something was looked at.",
@@ -257,7 +257,7 @@
     },
     {
       "name": "close-on-receipt",
-      "owner": "Luna",
+      "owner": "Chief of Staff",
       "status": "approved",
       "does": "Close an item only when the named closing document is in hand and checked.",
       "when": "Someone wants to mark an item done. A courtesy reply does not close it.",
@@ -269,7 +269,7 @@
     },
     {
       "name": "connector-identity-check",
-      "owner": "Scarlett",
+      "owner": "Chief of Staff",
       "status": "approved",
       "does": "Ask a connector who it is signed in as, and report that identity.",
       "when": "Before relying on a mail, calendar, or drive connection.",
@@ -281,7 +281,7 @@
     },
     {
       "name": "expiring-items-watch",
-      "owner": "Luna",
+      "owner": "Chief of Staff",
       "status": "approved",
       "does": "List items that can expire, with the date. Do not submit or delete them.",
       "when": "A draft, download link, or approval card can disappear on its own.",
@@ -293,7 +293,7 @@
     },
     {
       "name": "verify-files-on-disk",
-      "owner": "Maya",
+      "owner": "Chief of Staff",
       "status": "approved",
       "does": "Confirm a file is on disk before saying it is attached.",
       "when": "Files are handed off or attached. A chat preview is not the file.",
@@ -305,7 +305,7 @@
     },
     {
       "name": "small-clean-changes",
-      "owner": "Morgan, Scarlett, Penny, Max, Luna, Eddie, Maya",
+      "owner": "Apex",
       "status": "approved",
       "does": "Keep a code or hub change small: one job, matched to what is already there.",
       "when": "Before a change is offered for review.",
@@ -317,7 +317,7 @@
     },
     {
       "name": "prove-the-problem",
-      "owner": "Morgan, Scarlett, Penny, Max, Luna, Eddie, Maya",
+      "owner": "R&D Boss",
       "status": "approved",
       "does": "Show proof before reporting that something is broken, and try to disprove it first.",
       "when": "You are about to report a bug, outage, or broken link.",
@@ -329,7 +329,7 @@
     },
     {
       "name": "live-site-check",
-      "owner": "Maya, Morgan",
+      "owner": "R&D Boss",
       "status": "approved",
       "does": "Look at a public site the way a signed-out visitor would.",
       "when": "A check of a live public page. It does not publish or deploy.",
@@ -341,7 +341,7 @@
     },
     {
       "name": "show-before-asking",
-      "owner": "Morgan, Scarlett, Penny, Max, Luna, Eddie, Maya",
+      "owner": "The Boss",
       "status": "approved",
       "does": "Show the screen Tam would see before asking for a yes.",
       "when": "A visible change is ready for a decision.",
@@ -353,7 +353,7 @@
     },
     {
       "name": "interrupt-budget",
-      "owner": "Morgan, Scarlett, Penny, Max, Luna, Eddie, Maya",
+      "owner": "Chief of Staff",
       "status": "approved",
       "does": "Decide whether a ping is worth interrupting now, later, or not at all.",
       "when": "You are about to ping Tam.",
@@ -365,7 +365,7 @@
     },
     {
       "name": "google-ads-campaign-builder",
-      "owner": "Maya",
+      "owner": "Creative Design & Marketing",
       "status": "approved",
       "does": "Draft a small search-ad test. Draft only. No live spend.",
       "when": "A Google Ads draft is asked for.",
@@ -376,7 +376,7 @@
     },
     {
       "name": "landing-page-builder",
-      "owner": "Maya",
+      "owner": "Creative Design & Marketing",
       "status": "approved",
       "does": "Plan a simple page for one offer. Publishing waits for Tam's yes.",
       "when": "A landing page or product page is asked for.",
@@ -387,7 +387,7 @@
     },
     {
       "name": "local-332-interview-coach",
-      "owner": "Max",
+      "owner": "Chief of Staff",
       "status": "approved",
       "does": "Run interview and aptitude practice. Do not write coursework or submit anything.",
       "when": "Interview or aptitude practice is asked for.",
@@ -398,9 +398,9 @@
     },
     {
       "name": "market-watch-research",
-      "owner": "Eddie",
+      "owner": "R&D Boss",
       "status": "approved",
-      "does": "Eddie's weekly shop market read. It changes nothing in the shop.",
+      "does": "Weekly shop market read. It changes nothing in the shop.",
       "when": "The weekly market read, or a question about what changed.",
       "load": "Load this name from the shared skill library. The Hub file is the public copy. A Pages deploy does not update that library. After a future go-live, a person copies the approved public text in by hand. Nothing here launches that copy.",
       "notion": "Notion knowledge library \u2014 skill note: market-watch-research",
@@ -409,7 +409,7 @@
     },
     {
       "name": "marketing-copy-approval-card",
-      "owner": "Maya",
+      "owner": "Creative Design & Marketing",
       "status": "approved",
       "does": "Draft one piece of marketing copy as an approval card.",
       "when": "A post, pin, or announcement is asked for. Nothing sends without Tam's yes.",
@@ -420,7 +420,7 @@
     },
     {
       "name": "meta-ads-campaign-builder",
-      "owner": "Maya",
+      "owner": "Creative Design & Marketing",
       "status": "approved",
       "does": "Draft a small Meta ad test. Draft only. No live spend.",
       "when": "A Facebook or Instagram ad draft is asked for.",
@@ -431,7 +431,7 @@
     },
     {
       "name": "team-decision-card",
-      "owner": "Morgan",
+      "owner": "The Boss",
       "status": "approved",
       "does": "Put one decision on one short card for Tam, with one owner and one next step.",
       "when": "A question, plan, or handoff needs a yes.",
@@ -442,7 +442,7 @@
     },
     {
       "name": "vbp-digital-product-builder",
-      "owner": "Maya",
+      "owner": "Creative Design & Marketing",
       "status": "approved",
       "does": "Build and check a digital product file. It does not publish the listing.",
       "when": "A workbook, printable, or template file is asked for.",
@@ -453,7 +453,7 @@
     },
     {
       "name": "vbp-etsy-ads-campaign",
-      "owner": "Eddie",
+      "owner": "Store Manager",
       "status": "approved",
       "does": "Draft a small shop ad plan with a stop rule. No live spend.",
       "when": "A shop ad or coupon plan is asked for.",
@@ -464,7 +464,7 @@
     },
     {
       "name": "vbp-etsy-listing-builder",
-      "owner": "Eddie",
+      "owner": "Store Manager",
       "status": "approved",
       "does": "Write a paste-ready listing draft. Tam makes the shop change himself.",
       "when": "A listing title, tags, or description is asked for.",
@@ -475,7 +475,7 @@
     },
     {
       "name": "vbp-product-research-scorer",
-      "owner": "Eddie",
+      "owner": "R&D Boss",
       "status": "approved",
       "does": "Score a product idea before anything is built. Read only.",
       "when": "A new product idea needs a demand check.",
@@ -486,7 +486,7 @@
     },
     {
       "name": "vbp-product-research",
-      "owner": "Eddie",
+      "owner": "R&D Boss",
       "status": "approved",
       "does": "Read-only shop research. It changes nothing in the shop. The shop research kit is a shop source only.",
       "when": "Buyer or competitor research is asked for.",
@@ -509,7 +509,7 @@
     },
     {
       "name": "get-more-perspectives",
-      "owner": "Morgan, Eddie, Quinn",
+      "owner": "R&D Boss",
       "status": "approved",
       "does": "Gather more than one view before a big decision. It does not decide.",
       "when": "A decision needs a stress test.",
@@ -521,7 +521,7 @@
     },
     {
       "name": "generate-fresh-ideas",
-      "owner": "Eddie, Maya, Hugo",
+      "owner": "Creative Design & Marketing",
       "status": "approved",
       "does": "Offer new angles on source material already shared. Draft only.",
       "when": "A remix or a fresh take is asked for.",
@@ -533,7 +533,7 @@
     },
     {
       "name": "creative-content-suite",
-      "owner": "Maya",
+      "owner": "Creative Design & Marketing",
       "status": "proposed",
       "does": "All-in-one content studio: design-system extraction, image generation, PDF creation/processing, humanizing AI text, scholarly polish, and marketing campaign briefs. Draft only.",
       "when": "Tam wants campaign briefs, images, PDFs, humanized writing, academic polish, or a design system from UI screenshots.",
@@ -545,7 +545,7 @@
     },
     {
       "name": "team-development",
-      "owner": "Morgan",
+      "owner": "The Boss",
       "status": "proposed",
       "does": "Write a one-owner card before the team builds or changes a skill. It does not build.",
       "when": "No approved skill owns the job, or a room wants a new skill.",
@@ -557,7 +557,7 @@
     },
     {
       "name": "tam-life-os-orchestrator",
-      "owner": "Morgan",
+      "owner": "Chief of Staff",
       "status": "proposed",
       "does": "Single Life OS orchestrator: inbox triage, Drive folder-plan enforcement, one-way Drive-to-Dropbox sync, master index, preflight fact checks, and Notion Best-copy automation. Proposal-only.",
       "when": "Tam asks to clean inbox, sync the vault, run a full Life OS pass, or a health check.",
@@ -569,7 +569,7 @@
     },
     {
       "name": "life-os-new-connectors",
-      "owner": "Morgan",
+      "owner": "Chief of Staff",
       "status": "proposed",
       "does": "Points a bot at new connectors and workflows that are not already on the Life OS desk. It does not install them.",
       "when": "Tam asks to add a new connector, plugin, or automation that is not already covered.",
@@ -581,7 +581,7 @@
     },
     {
       "name": "life-os-inbox-triage",
-      "owner": "Scarlett",
+      "owner": "Chief of Staff",
       "status": "proposed",
       "does": "Sort a new item into one room before anyone opens a file. It does not file or send.",
       "when": "Mail or a loose item has not been placed in a room yet.",
@@ -593,7 +593,7 @@
     },
     {
       "name": "gmail-cleanup-rules",
-      "owner": "Scarlett",
+      "owner": "Chief of Staff",
       "status": "proposed",
       "does": "Label mail. Never delete. Never send. The long law stays in email-cleanup-triage.",
       "when": "A mailbox cleanup. Not for writing a reply.",
@@ -605,7 +605,7 @@
     },
     {
       "name": "document-processor",
-      "owner": "Penny",
+      "owner": "Chief of Staff",
       "status": "proposed",
       "does": "Merge, split, rotate, or stamp a document the room already has. It does not create a folder.",
       "when": "The job is the file itself, not where it lives.",
@@ -617,7 +617,7 @@
     },
     {
       "name": "natural-student-writing",
-      "owner": "Max",
+      "owner": "Chief of Staff",
       "status": "proposed",
       "does": "Draft from the assignment in the student's own voice. It does not submit the work.",
       "when": "A school draft is requested.",
@@ -629,7 +629,7 @@
     },
     {
       "name": "school-assignment-reviewer",
-      "owner": "Max",
+      "owner": "Chief of Staff",
       "status": "proposed",
       "does": "Check a draft against the assignment sheet. It does not rewrite the draft.",
       "when": "A draft exists and needs a rubric check.",
@@ -641,7 +641,7 @@
     },
     {
       "name": "memory-month",
-      "owner": "Morgan",
+      "owner": "Chief of Staff",
       "status": "approved",
       "does": "Once a month, sort one bot profile into keep, drop, and never. The live profile stays until Tam says yes.",
       "when": "The first Monday of the month, or when Tam says memory month. One bot at a time.",
@@ -653,7 +653,7 @@
     },
     {
       "name": "cursor-programmer-workflow",
-      "owner": "Leo",
+      "owner": "Apex",
       "status": "proposed",
       "does": "Keep a code change small, verified, and on a pull request. It does not merge or deploy.",
       "when": "A bug fix, feature, refactor, or cleanup in a repo.",
@@ -665,7 +665,7 @@
     },
     {
       "name": "app-store-launch-pack",
-      "owner": "Leo",
+      "owner": "Apex",
       "status": "proposed",
       "does": "Draft an App Store listing pack: copy, screenshots, pricing, privacy labels, and review notes. It does not submit.",
       "when": "An iOS app is being prepared for the App Store.",
@@ -677,7 +677,7 @@
     },
     {
       "name": "ios-app-designer-apple-hig",
-      "owner": "Leo",
+      "owner": "Apex",
       "status": "proposed",
       "does": "Design iOS flows, screens, and a compact Apple HIG spec. It does not write production code or submit to Apple.",
       "when": "An iOS screen, flow, icon, or design system is asked for before build.",
@@ -689,7 +689,7 @@
     },
     {
       "name": "qa-release-gate",
-      "owner": "Leo",
+      "owner": "R&D Boss",
       "status": "proposed",
       "does": "Write a test plan, file bugs with proof, and give a written go or no-go. It does not ship.",
       "when": "An app or site build needs a check before release.",
@@ -701,7 +701,7 @@
     },
     {
       "name": "nightly-code-cleanup-audit",
-      "owner": "Quinn",
+      "owner": "Apex",
       "status": "proposed",
       "does": "Audit a codebase and draft one small cleanup pull request per area. It does not merge, deploy, or start a schedule.",
       "when": "A cleanup pass for dead code, duplication, comment noise, or a local best-practice fix.",
@@ -713,7 +713,7 @@
     },
     {
       "name": "paid-media-analytics-report",
-      "owner": "Eddie",
+      "owner": "R&D Boss",
       "status": "proposed",
       "does": "Turn an ad export into one sourced performance report. Read only. It does not change a campaign or send the report.",
       "when": "A weekly or monthly read of Google, Meta, LinkedIn, TikTok, or Etsy ads.",
@@ -725,7 +725,7 @@
     },
     {
       "name": "competitor-public-page-watch",
-      "owner": "Eddie",
+      "owner": "R&D Boss",
       "status": "proposed",
       "does": "Read public competitor and listing pages and report dated changes. It does not sign up, contact, post, or spend.",
       "when": "A public page, price, listing, or campaign needs a fresh check.",
@@ -737,7 +737,7 @@
     },
     {
       "name": "evening-close-out",
-      "owner": "Morgan",
+      "owner": "Chief of Staff",
       "status": "proposed",
       "does": "Close the day with proof, park low-urgency notes, and name tomorrow's first move. It does not send, post, pay, or delete.",
       "when": "End of day, before the next morning brief.",
@@ -749,7 +749,7 @@
     },
     {
       "name": "saas-haggle-bill-negotiation",
-      "owner": "Penny",
+      "owner": "Chief of Staff",
       "status": "proposed",
       "does": "Audit recurring SaaS and vendor bills for unused seats, duplicates, and cheaper alternatives, then draft a vendor counter-offer. Read only until the user approves.",
       "when": "A recurring software or vendor bill needs a seat, duplicate, or renewal check.",
@@ -761,7 +761,7 @@
     },
     {
       "name": "ai-search-visibility-audit",
-      "owner": "Eddie",
+      "owner": "R&D Boss",
       "status": "proposed",
       "does": "Check whether AI assistants and search engines recommend a brand or product for real buyer questions, then draft evidence-backed visibility fixes.",
       "when": "A brand or product needs a generative-engine or search visibility check.",
@@ -773,7 +773,7 @@
     },
     {
       "name": "follow-through-loop-closer",
-      "owner": "Scarlett",
+      "owner": "Chief of Staff",
       "status": "proposed",
       "does": "Scan email, chat, meetings, and tasks for dropped promises and draft follow-ups that close the open loops. Draft only.",
       "when": "Promises across mail, chat, meetings, or tasks may have been dropped.",
@@ -785,7 +785,7 @@
     },
     {
       "name": "prototype-website-ops-pr",
-      "owner": "Leo",
+      "owner": "Apex",
       "status": "proposed",
       "does": "Turn an idea into a draft-PR prototype with click-path screenshots, or open a website ops pull request for SEO, speed, accessibility, CRO, and schema. It does not merge or deploy.",
       "when": "An idea needs a live prototype, or a site needs a search, speed, accessibility, conversion, or schema fix.",
@@ -797,7 +797,7 @@
     },
     {
       "name": "api-to-plugin-scaffolder",
-      "owner": "Leo",
+      "owner": "Apex",
       "status": "proposed",
       "does": "Wrap an external API into a Cursor or Agent MCP plugin plus companion skills, and verify it locally before any publish step.",
       "when": "An external API should become a local plugin and skill pack.",
@@ -809,7 +809,7 @@
     },
     {
       "name": "video-studio-motion-edit",
-      "owner": "Maya",
+      "owner": "Creative Design & Marketing",
       "status": "proposed",
       "does": "Direct a brief into a video ad or explainer, cut uploaded footage with captions and exports, or add scene-by-scene motion titles, hooks, and transitions. Copies only. It does not publish.",
       "when": "A brief, an upload, or a cut needs a video draft.",
@@ -821,7 +821,7 @@
     },
     {
       "name": "customer-q-a-human-copy-drafter",
-      "owner": "Maya",
+      "owner": "Store Manager",
       "status": "proposed",
       "does": "Draft doc-cited customer Q&A, buyer support replies, and sales follow-ups, or rewrite copy in the user's real voice with a change log. Draft only.",
       "when": "A customer reply or a voice rewrite is asked for.",
@@ -833,7 +833,7 @@
     },
     {
       "name": "ad-spend-watch-distro-review",
-      "owner": "Eddie",
+      "owner": "R&D Boss",
       "status": "proposed",
       "does": "Audit a paid-ad or Apple Search Ads export against targets and draft paused-keyword, bid, budget, and distribution changes. Read only on live accounts.",
       "when": "A paid-ad or Apple Search Ads export needs a target check.",
@@ -843,5 +843,84 @@
       "path": "skills/ad-spend-watch-distro-review/SKILL.md",
       "url": "skills/ad-spend-watch-distro-review/SKILL"
     }
-  ]
+  ],
+  "org": {
+    "name": "The White House",
+    "effective": "2026-12-01",
+    "rule": "Six seats, zero overlap. One owner and one next step. Atelier is not a commercial seat.",
+    "seats": [
+      {
+        "seat": 1,
+        "name": "The Boss",
+        "title": "CEO & Approval Gate",
+        "owns": "Priorities, the one-active-offer rule, clean routing with one owner and one next step, and the final pick-one approval gate to Tam."
+      },
+      {
+        "seat": 2,
+        "name": "Chief of Staff",
+        "title": "Ops, Vault & Life OS",
+        "owns": "The single master task list, morning and evening briefs, Gmail and Outlook triage, the Drive and Notion vault, and a read-only money watch. Life OS stays in a private 1:1 DM."
+      },
+      {
+        "seat": 3,
+        "name": "R&D Boss",
+        "title": "Research, SEO & QA",
+        "owns": "Product and market research and scoring, competitor watch, SEO and AEO audits, read-only ad analytics, and a skeptical Go/No-Go QA release gate with proof."
+      },
+      {
+        "seat": 4,
+        "name": "Store Manager",
+        "title": "Etsy, Listings & Stripe",
+        "owns": "VetBuiltPrintables storefront layout, sections, and placement; paste-ready listings with 13 tags, the exact creator line, an AI disclosure, and a no-refund line; buyer Q&A drafts; Stripe catalog and checkout. No union or IBEW brand claim. No copied NEC text. Dollar figures stay in a 1:1 DM."
+      },
+      {
+        "seat": 5,
+        "name": "Creative Design & Marketing",
+        "title": "Creative Design & Marketing",
+        "owns": "Book and workbook covers, illustrated PDFs, 2400x1800 Etsy photos, 3360x840 banners, promo clips, landing visuals, and marketing copy drafts."
+      },
+      {
+        "seat": 6,
+        "name": "Apex",
+        "title": "Principal Engineer & Systems Architect",
+        "owns": "Web and iOS apps, storefront and landing code, GitHub pull requests, nightly cleanup audits, API plugins, and App Store technical launch packs."
+      }
+    ],
+    "private_specialist": {
+      "name": "Atelier",
+      "title": "Heirloom Book & Art Studio",
+      "lane": "1:1 DM only",
+      "owns": "Private personal heirloom books and editorial art. Kept strictly out of commercial rooms."
+    },
+    "work_mode": [
+      "Route \u2014 The Boss",
+      "Validate \u2014 R&D Boss",
+      "Create \u2014 Creative Design & Marketing and Apex",
+      "QA & Stage \u2014 R&D Boss and Store Manager",
+      "Approve \u2014 The Boss, then Tam"
+    ],
+    "rooms": [
+      {
+        "name": "The White House",
+        "role": "Executive Command \u2014 Seats 1\u20136"
+      },
+      {
+        "name": "Dev & Product Studio",
+        "role": "Commercial Build & Launch"
+      },
+      {
+        "name": "Dept | Ops & Executive Desk",
+        "role": "Task list, briefs, mail triage, and vault"
+      },
+      {
+        "name": "Dept | Store & Growth",
+        "role": "Etsy + Stripe"
+      },
+      {
+        "name": "Dept | Engineering & QA",
+        "role": "Build, cleanup, and the QA release gate"
+      }
+    ],
+    "gate": "Never publish live, change prices, launch ads, spend money, send external messages, merge, or delete without Tam's exact yes."
+  }
 }

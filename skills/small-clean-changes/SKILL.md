@@ -1,7 +1,7 @@
 ---
 name: small-clean-changes
 version: 1.0.0
-owner: Software Engineer
+owner: Apex
 status: proposed
 source: Software Engineer sign-in
 description: "Keep every change to code, the hub or a shared file small, plain and easy to review: one job per change, match what's there, and a self-check before anyone is asked to look. Use before you open a pull request, push, or hand off any edit."

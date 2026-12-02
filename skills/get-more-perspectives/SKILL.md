@@ -1,7 +1,7 @@
 ---
 name: get-more-perspectives
 version: 1.0.0
-owner: Morgan, Eddie, Quinn
+owner: R&D Boss
 status: approved
 source: shared skill library
 description: "Use when Tam wants multiple expert perspectives on a big decision, is stuck between options, wants to stress-test a strategy, or asks what experts would think or to convene advisors. Skip it when the decision is small enough that a panel is overkill."
@@ -22,4 +22,4 @@ description: "Use when Tam wants multiple expert perspectives on a big decision,
 
 ## 2. Who uses it
 
-Assigned to Morgan, Eddie, and Quinn. Use it on harder plans only, not every status line. It is a thinking tool, not a decision-maker, and it does not replace the live council.
+Assigned to R&D Boss. Use it on harder plans only, not every status line. It is a thinking tool, not a decision-maker, and it does not replace The Boss's pick-one card.

@@ -1,7 +1,7 @@
 ---
 name: api-to-plugin-scaffolder
 version: 1.0.0
-owner: Leo
+owner: Apex
 status: proposed
 description: "Use when wrapping an external API into a Cursor or Agent MCP plugin plus companion skills, and verifying the plugin locally before any publish step."
 ---

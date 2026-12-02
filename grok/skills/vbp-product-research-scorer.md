@@ -1,7 +1,7 @@
 NAME: vbp-product-research-scorer
 DESCRIPTION: Research demand and competitors for a digital product idea and score it before anything is built. Trigger on product idea, what should I sell, niche research, competitor check, demand check, is this worth building, next product.
 INSTRUCTIONS:
-Owner: Eddie. Rule: sell and promote what already exists first. A new build needs a verified first sale or Tam asking for that specific build.
+Owner: R&D Boss (Seat 3). Rule: sell and promote what already exists first. The Boss keeps one active offer. A new build needs a verified first sale or Tam asking for that specific build.
 Steps:
 1. Search Etsy and Google for the idea. Record for the top 10 listings: price, review count, shop sales count (these are whole-shop totals, say so), listing age, free alternatives, with links and the date checked.
 2. Score 1-5 on: buyer proof (reviews/sales), fit with the shop (trade, exam, veteran-to-trades, printable tools), Etsy AI-rule risk (blank templates and practice tests are low risk; how-to guides are high), build time, and price room. Total = money x odds x speed.

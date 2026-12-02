@@ -6,7 +6,7 @@
 
 This entire hub lives permanently at **https://ngotaminbox007-glitch.github.io/ai-knowledge-hub/** — including the machine index at **https://ngotaminbox007-glitch.github.io/ai-knowledge-hub/llms.txt**, the current team model, and the live skill registry in skills.json. The website is the number-one source: where anything conflicts with it, the website wins. Historical copies of the full manuscript and the Nov 4 inventory were moved to private storage. They are not current instructions.
 
-**Read order for any AI:** 1) hard limits on the homepage → 2) the rooms page (Nov 29, 2026 map) → 3) the one skill that matches, from skills.json → 4) this file for mail triage. Older seat names are not the current map.
+**Read order for any AI:** 1) hard limits on the homepage → 2) the rooms page (Dec 1, 2026 map) → 3) the one skill that matches, from skills.json → 4) this file for mail triage. Older seat names are not the current map.
 
 **Install is plug and play:** skills are plain markdown folders — no build, no dependencies. Direct injection: paste the SKILL.md into any AI's instructions or system prompt. Plug-in: drop the unzipped skill folder into the agent's skills directory (Claude Code: ~/.claude/skills/, Cursor: .cursor/rules or AGENTS.md, ChatGPT: upload the zip, Perplexity: marketplace or load_skill). Full package: use skill-source-package.zip for general sources. Current sources and approval status are in skills.json. Verify: ask the AI to recite the hard limits; if it can't, re-inject.
 
@@ -14,7 +14,7 @@ This entire hub lives permanently at **https://ngotaminbox007-glitch.github.io/a
 
 ## Who the user is (personalization context)
 
-**Tam Ngo** — U.S. Navy veteran (Electrician's Mate, EM3), Santa Clara County, California. Electrical apprenticeship student. Runs the Notion Life Hub and an AI network across Perplexity, ChatGPT, Grok, and Cursor.
+**Tam** — U.S. Navy veteran (Electrician's Mate, EM3) and electrical apprenticeship student. Runs the Notion Life Hub and an AI network across Perplexity, ChatGPT, Grok, and Cursor.
 
 **Preferences:** plain, practical updates separating verified facts from open items, ending with one immediate next step. Explicit approval before anything is sent, submitted, filed, shared, or deleted. Private document masters separate from redacted outbound copies. Short phone-friendly replies. Use this history when creating anything personalized.
 
@@ -30,7 +30,7 @@ Every AI in this network follows the same loop:
 
 ## Rooms and owners
 
-The current public map is the rooms page, dated Nov 29, 2026. Shop mail to Eddie. Money to Penny. School and work to Max. Life paperwork to Tradbot. Files and private records to Luna. Scarlett keeps the dates. Luna's public Hub job is file librarian for Drive, with Dropbox as backup only. Label only. Never delete. Drafts only until Tam presses Send.
+The current public map is the rooms page, dated Dec 1, 2026. The Boss routes. Mail, dates, the vault, and the read-only money watch go to Chief of Staff. Research and QA go to R&D Boss. Listings and Stripe go to Store Manager. Design and marketing drafts go to Creative Design & Marketing. Code goes to Apex. Chief of Staff files in Drive, with Dropbox as backup only. Life OS stays in a private 1:1 DM. Label only. Never delete. Drafts only until Tam's exact yes.
 
 1. **Be honest about what you did** — never claim done/sent/saved/checked unless you actually did it and saw the result.
 2. **Draft until send** — never send emails, letters, forms, payments, or submissions yourself; prepare, show, wait for Tam to press Send.

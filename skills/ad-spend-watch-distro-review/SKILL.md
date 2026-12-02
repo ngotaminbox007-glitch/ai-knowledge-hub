@@ -1,7 +1,7 @@
 ---
 name: ad-spend-watch-distro-review
 version: 1.0.0
-owner: Eddie
+owner: R&D Boss
 status: proposed
 description: "Use when auditing a paid-ad or Apple Search Ads export against the user's targets, then drafting paused-keyword, bid, budget, and distribution changes. Strictly read only on live accounts."
 ---

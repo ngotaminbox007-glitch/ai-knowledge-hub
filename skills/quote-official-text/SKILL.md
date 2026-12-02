@@ -1,7 +1,7 @@
 ---
 name: quote-official-text
 version: 1.0.0
-owner: Luna
+owner: Chief of Staff
 status: approved
 source: issue #19
 description: "When reporting what an official letter, email or notice said, quote it word for word with its date and keep your own reading on a separate labeled line. Use whenever an office passes on what a source said."

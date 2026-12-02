@@ -1,7 +1,7 @@
 ---
 name: verify-files-on-disk
 version: 1.0.0
-owner: Maya
+owner: Chief of Staff
 status: approved
 source: issue #23
 description: "A chat preview is not the file. Before saying you have an attachment, confirm it is on disk, count unique files by sha256, and ask only for what is missing. Use every time files arrive in chat or from an export."
@@ -16,7 +16,7 @@ Phone photo uploads can show a preview in chat while the file never lands in the
 2. **Count by content:** `sha256sum *` — the same photo sent twice is one file.
 3. **Report:** `received: 4 unique files (6 sent, 2 duplicates); missing: 1 (preview only, never landed)`.
 4. **Ask only for what is missing.** Never ask for a full resend when some files landed.
-5. **Handoffs to Luna:** pass the on-disk file with its sha256 and byte size (see `doc-naming-handoff`). It counts as handed off only after RECEIVED with a matching hash.
+5. **Handoffs to Chief of Staff:** pass the on-disk file with its sha256 and byte size (see `doc-naming-handoff`). It counts as handed off only after RECEIVED with a matching hash.
 
 Check script:
 ```

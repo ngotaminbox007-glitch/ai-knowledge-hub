@@ -1,7 +1,7 @@
 ---
 name: second-opinion
 version: 1.0.0
-owner: Morgan
+owner: R&D Boss
 status: approved
 source: issue #8
 description: "A review step before any big or hard-to-undo step: a second office checks the plan before it goes to Tam for approval. Use before bulk moves, filings, payments, money decisions, or anything touching VA, legal, or government matters."

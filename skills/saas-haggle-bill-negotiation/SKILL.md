@@ -1,7 +1,7 @@
 ---
 name: saas-haggle-bill-negotiation
 version: 1.0.0
-owner: Penny
+owner: Chief of Staff
 status: proposed
 description: "Use when auditing recurring SaaS and vendor bills for unused seats, duplicate tools, and cheaper alternatives, then drafting a vendor counter-offer. Read only until the user approves."
 ---

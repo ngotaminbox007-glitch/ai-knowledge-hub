@@ -1,7 +1,7 @@
 NAME: meta-ads-campaign-builder
 DESCRIPTION: Draft a small Facebook/Instagram (Meta) ad test for one product: objective, audience, budget, ad copy within Meta limits, creative brief and a stop rule. Trigger on Meta ads, Facebook ads, Instagram ads, boost post, paid social, retargeting.
 INSTRUCTIONS:
-Owner: Maya, with Eddie for offer and price and Penny for spend. Draft only. Tam creates or approves every ad and spend.
+Owner: Creative Design & Marketing (Seat 5). Draft only. Store Manager may supply the offer. Never launch or spend without Tam's exact yes.
 1. Check fit first: Meta ads pay off only when the Etsy listing already converts organically or with Etsy Ads. Say so if it's too early.
 2. Campaign: objective Traffic or Sales (link to the Etsy listing or Kit page); audience by interest and job (electrical apprentice, trade school, IBEW apprenticeship prep, veterans in trades), US, age 18-45 unless data says otherwise; Advantage+ placements unless a reason exists.
 3. Budget: one campaign, one broad ad set, 3 genuinely different creatives (angle, hook, format) with 2 copy variants each; $5/day for at least 7 days; judge on cost per sale, not CTR alone; change one variable at a time; scale winners by duplicating into a fresh campaign. Never more spend without Tam's yes.

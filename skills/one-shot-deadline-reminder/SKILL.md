@@ -1,7 +1,7 @@
 ---
 name: one-shot-deadline-reminder
 version: 1.0.0
-owner: Morgan
+owner: Chief of Staff
 status: approved
 source: issue #8
 description: "A single reminder for a low-stakes, one-time date (call back, pick up, renew). For hard deadlines with a fixed due time, use deadline-countdown instead."
@@ -26,6 +26,6 @@ Add it to the shared reminder log (date, item, time, who set it). Check the log 
 ## 4. After
 When Tam marks it done, close it in the log. If it was missed, ask once in the next daily brief. Don't keep re-setting it.
 
-Morgan owns phone reminders. Other rooms ask Morgan to set them.
+Chief of Staff owns phone reminders. Other rooms ask Chief of Staff to set them.
 
 Follows `core-guardrails`.

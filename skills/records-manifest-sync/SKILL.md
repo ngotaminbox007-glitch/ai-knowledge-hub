@@ -1,7 +1,7 @@
 ---
 name: records-manifest-sync
 version: 1.0.0
-owner: Luna
+owner: Chief of Staff
 status: approved
 source: issue #9
 description: "Keeps the document catalog (MANIFEST) matched to the files that actually exist: one row per file with doc_id, sha256, and path. Use after any intake, move, rename, or OCR run."
@@ -27,6 +27,6 @@ description: "Keeps the document catalog (MANIFEST) matched to the files that ac
 5. File missing: flag the row **MISSING**. Don't delete the row.
 
 ## 3. Report
-Rows added, updated, and flagged missing. Anything marked MISSING goes to Morgan the same day.
+Rows added, updated, and flagged missing. Anything marked MISSING goes on the master task list the same day.
 
 Follows `core-guardrails`.
