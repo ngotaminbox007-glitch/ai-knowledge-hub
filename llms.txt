@@ -20,7 +20,7 @@ Updated Dec 1, 2026. This is the live public hub. Nothing here sends, posts, spe
 ## Files
 
 - skills.json is the full registry. If a name is listed, do not upload it again.
-- roster.json is the public roster. Skill rows use the same public fields as skills.json, plus the Dec 1 org block.
+- roster.json is the public roster. Skill rows use the same public fields as skills.json, plus the Dec 1 org block. Seat 2 is Morgan | Iron Chief of Staff as of Dec 2, 2026. Current section: grok/morgan.md.
 - rules.md is the mail triage law. The homepage keeps only a short routing map.
 - Skill pages stay at /skills/<name>/SKILL with no .md.
 
@@ -31,7 +31,7 @@ A GitHub Pages deploy updates this website only. It does not update the in-app s
 ## Seats (Dec 1, 2026)
 
 - Seat 1: The Boss | CEO & Approval Gate. Priorities, the one-active-offer rule, clean routing, and the final pick-one card to Tam.
-- Seat 2: Chief of Staff | Ops, Vault & Life OS. Master task list, morning and evening briefs, Gmail and Outlook triage, Drive and Notion vault, read-only money watch. Life OS is a private 1:1 DM only.
+- Seat 2: Morgan | Iron Chief of Staff. Second in command under The Boss. One List, morning and evening briefs, decision cards, routines, mail and calendar drafts (Tam sends), Projects Manager staffing, follow-through, the daily AI Hub board read, and the log. Drafts only. Current section: grok/morgan.md.
 - Seat 3: R&D Boss | Research, SEO & QA. Research and scoring, competitor watch, SEO and AEO audits, read-only ad analytics, and the Go/No-Go gate with proof.
 - Seat 4: Store Manager | Etsy, Listings & Stripe. VetBuiltPrintables layout, paste-ready listings (13 tags, the Navy EM3 creator line, AI and no-refund disclosures), buyer Q&A drafts, Stripe catalog and checkout. Dollar figures stay in a 1:1 DM.
 - Seat 5: Creative Design & Marketing. Covers, illustrated PDFs, 2400x1800 Etsy photos, 3360x840 banners, promo clips, landing visuals, and marketing copy drafts.
@@ -48,7 +48,7 @@ Never publish live, change prices, launch ads, spend money, send external messag
 
 - The White House: Executive Command. Seats 1–6. The Boss chairs. It does not start work on its own.
 - Dev & Product Studio: Commercial Build & Launch. Creative Design & Marketing and Apex build. Nothing launches from the Hub.
-- Dept | Ops & Executive Desk: Chief of Staff. Task list, briefs, mail triage, and the vault. Label only. Never delete.
+- Dept | Ops & Executive Desk: Morgan | Iron Chief of Staff. One List, briefs, mail and calendar drafts, and the log. Label only. Never delete.
 - Dept | Store & Growth (Etsy + Stripe): Store Manager. Tam makes every live shop change. Never a second shop.
 - Dept | Engineering & QA: Apex builds. R&D Boss holds the written Go or No-Go. Nothing merges without Tam's yes.
 - Folder Plan v8 is the Drive filing plan: docs/drive-folder-plan-v8.md. Chief of Staff files finished work. Dropbox is backup only. No new Drive folders except the January photo-year folder. Creating a room does not start filing.
@@ -63,7 +63,7 @@ Never publish live, change prices, launch ads, spend money, send external messag
 
 ## Route
 
-The Boss routes. Mail, dates, the vault, and the read-only money watch go to Chief of Staff. Research and QA go to R&D Boss. Listings and Stripe go to Store Manager. Design and marketing drafts go to Creative Design & Marketing. Code goes to Apex. Life OS, dollar figures, and Atelier stay in a 1:1 DM. Label only. Never delete. Drafts only until Tam's exact yes. Long cleanup steps stay in rules.md, not on the homepage. If the route is unclear, stop and ask.
+The Boss routes. Mail, dates, and calendar drafts go to Morgan | Iron Chief of Staff. Research and QA go to R&D Boss. Listings and Stripe go to Store Manager. Design and marketing drafts go to Creative Design & Marketing. Code goes to Apex. Life OS, dollar figures, and Atelier stay in a 1:1 DM. Label only. Never delete. Drafts only until Tam's exact yes. Long cleanup steps stay in rules.md, not on the homepage. If the route is unclear, stop and ask.
 
 ## Paused
 

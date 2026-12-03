@@ -10,7 +10,7 @@ Public rooms and filing, Dec 1, 2026: use the Hub rooms page. The White House is
 | 1. Approver | The only person who approves sending, posting, spending, publishing, price changes, ads, deleting, or merging | Tam |
 | 2. Orchestrator | Plans changes, rebuilds and checks the system when Tam asks. Used for one-off jobs only, to save Perplexity credits | Perplexity Computer |
 | 3. Approval gate | Priorities, the one-active-offer rule, clean routing, and the final pick-one card | The Boss (Seat 1) |
-| 4. Seats | Five other seats. Zero overlap. | Chief of Staff, R&D Boss, Store Manager, Creative Design & Marketing, Apex |
+| 4. Seats | Five other seats. Zero overlap. | Morgan (Iron Chief of Staff), R&D Boss, Store Manager, Creative Design & Marketing, Apex |
 | 5. Data layer | Where the work lives | Notion is the knowledge catalog, not a file store. Google Drive is the working-files home and master archive. Dropbox is a backup, not a second place to file. |
 | 6. Message board and verification | Public-safe board and checks | AI Hub GitHub repo (Issues = board, file names only), GitHub Actions skill check, Cursor rules and Cloud Agents for code jobs |
 | 7. Skills and connectors | How each job is done, and which apps the seats can reach | Grok skill library (shared by all seats), Grok Connect Apps |
@@ -21,7 +21,7 @@ One owner and one next step on every job. A seat does not do another seat's work
 | Seat | Name | Owns |
 |---|---|---|
 | 1 | The Boss, CEO & Approval Gate | Priorities, the one-active-offer rule, clean routing, and the final pick-one approval gate to Tam. |
-| 2 | Chief of Staff, Ops, Vault & Life OS | The single master task list, morning and evening briefs, Gmail and Outlook triage, the Drive and Notion vault, and a read-only money watch. Life OS is a private 1:1 DM only. |
+| 2 | Morgan, Iron Chief of Staff | Second in command under The Boss. One List, morning and evening briefs, decision cards, routines, mail and calendar drafts (Tam sends), Projects Manager staffing, follow-through, the daily AI Hub board read, and the log. Drafts only. Current section: grok/morgan.md. |
 | 3 | R&D Boss, Research, SEO & QA | Product and market research and scoring, competitor watch, SEO and AEO audits, read-only ad analytics, and a skeptical Go/No-Go release gate with proof. |
 | 4 | Store Manager, Etsy, Listings & Stripe | VetBuiltPrintables layout, sections, placement, paste-ready listings (13 tags, the exact creator line, AI and no-refund disclosures), buyer Q&A drafts, and Stripe catalog and checkout. Dollar figures stay in a 1:1 DM. |
 | 5 | Creative Design & Marketing | Book and workbook covers, illustrated PDFs, 2400x1800 Etsy photos, 3360x840 banners, promo clips, landing visuals, and marketing copy drafts. |
@@ -41,7 +41,7 @@ Never publish live, change prices, launch ads, spend money, send external messag
 ## Rooms
 - The White House — Executive Command. Seats 1–6. The Boss chairs. It does not start work on its own.
 - Dev & Product Studio — Commercial Build & Launch.
-- Dept | Ops & Executive Desk — Chief of Staff.
+- Dept | Ops & Executive Desk — Morgan | Iron Chief of Staff.
 - Dept | Store & Growth (Etsy + Stripe) — Store Manager. VetBuiltPrintables is the only shop. Tam makes every live shop change.
 - Dept | Engineering & QA — Apex builds. R&D Boss holds the written Go or No-Go.
 
@@ -49,7 +49,7 @@ Never publish live, change prices, launch ads, spend money, send external messag
 1. The Boss places the job in one room. If it does not fit, stop and ask.
 2. The owner seat works in its lane and names one approved skill first.
 3. Finished files go to Chief of Staff and are filed in Drive under Folder Plan v8. Notion is not a file store. Shop files reach Chief of Staff 1:1, for storage only.
-4. Money stays read-only with Chief of Staff. A recorded sale, a deposited payout, and break-even are three separate checks. Dollar figures stay in a 1:1 DM.
+4. Money figures stay in a 1:1 DM. A recorded sale, a deposited payout, and break-even are three separate checks.
 5. The Boss brings one pick-one card to Tam.
 
 ## Listing compliance
@@ -81,12 +81,12 @@ Notion, GitHub, Canva, Vercel. Optional for marketing later: Buffer or Metricool
 Research Analyst schedules stay paused on Perplexity (Market sweep, Daily update, Weekly market read). R&D Boss runs market-watch-research as a single routine, 'Weekly Etsy market read', on Mondays around 6:30 AM PT. The Boss does not run market routines. The Perplexity teammates stay in place and are woken only for one-off jobs Tam asks for.
 
 ## Recommended tools per seat (researched Nov 26, 2026)
-Free tiers first. Anything paid needs Tam's exact yes, and Chief of Staff logs it on the read-only money watch before it starts. Etsy blocks the cloud browser, so tools that need an Etsy login run on Tam's own device. Dollar figures stay in a 1:1 DM.
+Free tiers first. Anything paid needs Tam's exact yes before it starts. Etsy blocks the cloud browser, so tools that need an Etsy login run on Tam's own device. Dollar figures stay in a 1:1 DM.
 
 | Seat | Connect in Grok (Connect Apps) | Outside tools | Why |
 |---|---|---|---|
 | The Boss | GitHub, through Cursor | The decision card | One pick-one card, then Tam |
-| Chief of Staff | Notion; Gmail; Outlook; calendars; Drive; finance read-only | Google Sheets as the routine log; Dropbox as backup only | Task list, briefs, triage, vault, read-only money watch |
+| Morgan (Iron Chief of Staff) | Notion; Gmail; Outlook; calendars; Drive | Google Sheets as the routine log; Dropbox as backup only | One List, briefs, mail and calendar drafts, and the log |
 | R&D Boss | Search Console and ad accounts, read-only | Etsy Marketplace Insights and Shop Stats; a free keyword lookup | Demand proof and the QA gate. It changes nothing live. |
 | Store Manager | Stripe, read-only, for catalog and checkout checks | Etsy Shop Manager on Tam's device | Paste-ready listings. Tam makes the live change. |
 | Creative Design & Marketing | Canva; Buffer or Metricool for drafts only | CapCut for short listing clips; Pinterest, which Tam posts | Covers, photos, banners, and copy drafts |
