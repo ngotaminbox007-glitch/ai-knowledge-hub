@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01",
+  "updated": "2026-12-02",
   "source": "skills.json",
   "note": "Public roster only. Skill rows use the same public fields as skills.json. Private, vault, and money rows are not listed. Owners are the Dec 1, 2026 seats.",
   "skills": [
@@ -10,7 +10,7 @@
       "does": "Shared safety rules every room loads before a task. draft-until-send lives here and is not a separate live skill.",
       "when": "At the start of a session, and before anything would be sent, submitted, shared, or deleted.",
       "load": "Load this name from the shared skill library. The Hub file is the public copy. A Pages deploy does not update that library. After a future go-live, a person copies the approved public text in by hand. Nothing here launches that copy.",
-      "notion": "Notion knowledge library \u2014 skill note: core-guardrails",
+      "notion": "Notion knowledge library — skill note: core-guardrails",
       "version": "1.0.0",
       "path": "skills/core-guardrails/SKILL.md",
       "url": "skills/core-guardrails/SKILL",
@@ -27,7 +27,7 @@
       "does": "Pass work to the owning room with what, why, have, need, and deadline, and wait for RECEIVED.",
       "when": "The job moves from one room to another.",
       "load": "Load this name from the shared skill library. The Hub file is the public copy. A Pages deploy does not update that library. After a future go-live, a person copies the approved public text in by hand. Nothing here launches that copy.",
-      "notion": "Notion knowledge library \u2014 skill note: handoff",
+      "notion": "Notion knowledge library — skill note: handoff",
       "version": "1.0.0",
       "path": "skills/handoff/SKILL.md",
       "url": "skills/handoff/SKILL"
@@ -39,7 +39,7 @@
       "does": "Sort mail and protect never-spam categories. The long rules live on the rules page and in rules.md.",
       "when": "A mail cleanup or triage job. Not for writing or sending mail.",
       "load": "Load this name from the shared skill library. The Hub file is the public copy. A Pages deploy does not update that library. After a future go-live, a person copies the approved public text in by hand. Nothing here launches that copy.",
-      "notion": "Notion knowledge library \u2014 skill note: email-cleanup-triage",
+      "notion": "Notion knowledge library — skill note: email-cleanup-triage",
       "version": "1.0.0",
       "path": "skill.md",
       "url": "skill"
@@ -51,7 +51,7 @@
       "does": "Build a reminder plan for a hard deadline after checking the due time at the source.",
       "when": "An assignment, application window, test, or form has a fixed due time.",
       "load": "Load this name from the shared skill library. The Hub file is the public copy. A Pages deploy does not update that library. After a future go-live, a person copies the approved public text in by hand. Nothing here launches that copy.",
-      "notion": "Notion knowledge library \u2014 skill note: deadline-countdown",
+      "notion": "Notion knowledge library — skill note: deadline-countdown",
       "version": "1.0.0",
       "path": "skills/deadline-countdown/SKILL.md",
       "url": "skills/deadline-countdown/SKILL"
@@ -63,7 +63,7 @@
       "does": "Name a finished document once and hand it off so it has one catalog row.",
       "when": "A document is ready to file or pass on.",
       "load": "Load this name from the shared skill library. The Hub file is the public copy. A Pages deploy does not update that library. After a future go-live, a person copies the approved public text in by hand. Nothing here launches that copy.",
-      "notion": "Notion knowledge library \u2014 skill note: doc-naming-handoff",
+      "notion": "Notion knowledge library — skill note: doc-naming-handoff",
       "version": "1.0.0",
       "path": "skills/doc-naming-handoff/SKILL.md",
       "url": "skills/doc-naming-handoff/SKILL"
@@ -75,7 +75,7 @@
       "does": "Quote a source exactly, with the date, and keep your own reading on a separate line.",
       "when": "You are reporting what a letter, email, or notice said. Leave personal details out of the quote.",
       "load": "Load this name from the shared skill library. The Hub file is the public copy. A Pages deploy does not update that library. After a future go-live, a person copies the approved public text in by hand. Nothing here launches that copy.",
-      "notion": "Notion knowledge library \u2014 skill note: quote-official-text",
+      "notion": "Notion knowledge library — skill note: quote-official-text",
       "version": "1.0.0",
       "path": "skills/quote-official-text/SKILL.md",
       "url": "skills/quote-official-text/SKILL"
@@ -87,7 +87,7 @@
       "does": "Check an image before it leaves the library. Work on a copy and strip location and camera data.",
       "when": "An image would be attached, posted, or uploaded.",
       "load": "Load this name from the shared skill library. The Hub file is the public copy. A Pages deploy does not update that library. After a future go-live, a person copies the approved public text in by hand. Nothing here launches that copy.",
-      "notion": "Notion knowledge library \u2014 skill note: photo-privacy-check",
+      "notion": "Notion knowledge library — skill note: photo-privacy-check",
       "version": "1.0.0",
       "path": "skills/photo-privacy-check/SKILL.md",
       "url": "skills/photo-privacy-check/SKILL"
@@ -99,7 +99,7 @@
       "does": "Organize and file photos from Google Photos or Drive using the public Permanent Drive Folder Plan v8. Distinguishes document-photos from real photos. Proposal-only.",
       "when": "Tam mentions Google Photos, organize photos, file photos, photo folder plan, Takeout, or 10 Photos.",
       "load": "Proposed. Name it when it matches, then wait for Tam before you run it. A Pages deploy does not put it in the shared library.",
-      "notion": "Notion knowledge library \u2014 skill note: google-photos-assistant",
+      "notion": "Notion knowledge library — skill note: google-photos-assistant",
       "version": "1.0.0",
       "path": "skills/google-photos-assistant/SKILL.md",
       "url": "skills/google-photos-assistant/SKILL"
@@ -111,7 +111,7 @@
       "does": "Merged into core-guardrails. Not a separate live skill.",
       "when": "Do not load this name.",
       "load": "Do not load this as its own skill. Use core-guardrails.",
-      "notion": "Notion knowledge library \u2014 skill note: core-guardrails",
+      "notion": "Notion knowledge library — skill note: core-guardrails",
       "merged_into": "core-guardrails"
     },
     {
@@ -121,7 +121,7 @@
       "does": "Merged into core-guardrails. Not a separate live skill.",
       "when": "Do not load this name.",
       "load": "Do not load this as its own skill. Use core-guardrails.",
-      "notion": "Notion knowledge library \u2014 skill note: core-guardrails",
+      "notion": "Notion knowledge library — skill note: core-guardrails",
       "merged_into": "core-guardrails"
     },
     {
@@ -131,7 +131,7 @@
       "does": "Merged into core-guardrails. Not a separate live skill.",
       "when": "Do not load this name.",
       "load": "Do not load this as its own skill. Use core-guardrails.",
-      "notion": "Notion knowledge library \u2014 skill note: core-guardrails",
+      "notion": "Notion knowledge library — skill note: core-guardrails",
       "merged_into": "core-guardrails"
     },
     {
@@ -141,7 +141,7 @@
       "does": "One short daily plan from open items, with facts marked separately from assumptions.",
       "when": "Once a day, or when Tam asks what is next.",
       "load": "Load this name from the shared skill library. The Hub file is the public copy. A Pages deploy does not update that library. After a future go-live, a person copies the approved public text in by hand. Nothing here launches that copy.",
-      "notion": "Notion knowledge library \u2014 skill note: daily-brief-system",
+      "notion": "Notion knowledge library — skill note: daily-brief-system",
       "version": "1.0.0",
       "path": "skills/daily-brief-system/SKILL.md",
       "url": "skills/daily-brief-system/SKILL"
@@ -153,7 +153,7 @@
       "does": "A cross-room check-in. This routine is paused and is not active.",
       "when": "Do not run it. Do not assign idle work from it.",
       "load": "Do not load this for a run. It is paused. A Pages deploy does not restart it.",
-      "notion": "Notion knowledge library \u2014 skill note: crew-keep-busy-pulse",
+      "notion": "Notion knowledge library — skill note: crew-keep-busy-pulse",
       "version": "1.0.0",
       "routine": "paused",
       "path": "skills/crew-keep-busy-pulse/SKILL.md",
@@ -166,7 +166,7 @@
       "does": "A second room reviews the plan before it goes to Tam.",
       "when": "The step is large or hard to undo.",
       "load": "Load this name from the shared skill library. The Hub file is the public copy. A Pages deploy does not update that library. After a future go-live, a person copies the approved public text in by hand. Nothing here launches that copy.",
-      "notion": "Notion knowledge library \u2014 skill note: second-opinion",
+      "notion": "Notion knowledge library — skill note: second-opinion",
       "version": "1.0.0",
       "path": "skills/second-opinion/SKILL.md",
       "url": "skills/second-opinion/SKILL"
@@ -178,7 +178,7 @@
       "does": "One reminder for a low-stakes, one-time date.",
       "when": "A callback, pickup, or renewal. Use deadline-countdown for a hard due time.",
       "load": "Load this name from the shared skill library. The Hub file is the public copy. A Pages deploy does not update that library. After a future go-live, a person copies the approved public text in by hand. Nothing here launches that copy.",
-      "notion": "Notion knowledge library \u2014 skill note: one-shot-deadline-reminder",
+      "notion": "Notion knowledge library — skill note: one-shot-deadline-reminder",
       "version": "1.0.0",
       "path": "skills/one-shot-deadline-reminder/SKILL.md",
       "url": "skills/one-shot-deadline-reminder/SKILL"
@@ -190,7 +190,7 @@
       "does": "Stop send, pay, delete, share, or file unless Tam said yes for that item.",
       "when": "Before any outside-facing action, and when Tam pauses a topic.",
       "load": "Load this name from the shared skill library. The Hub file is the public copy. A Pages deploy does not update that library. After a future go-live, a person copies the approved public text in by hand. Nothing here launches that copy.",
-      "notion": "Notion knowledge library \u2014 skill note: freeze-and-gate-enforcer",
+      "notion": "Notion knowledge library — skill note: freeze-and-gate-enforcer",
       "version": "1.0.0",
       "path": "skills/freeze-and-gate-enforcer/SKILL.md",
       "url": "skills/freeze-and-gate-enforcer/SKILL"
@@ -202,7 +202,7 @@
       "does": "Place a job in one room using the Dec 1 rooms map, then hand it off.",
       "when": "Work arrives and the receiving room is not the owner. If you cannot place it, stop and ask.",
       "load": "Load this name from the shared skill library. The Hub file is the public copy. A Pages deploy does not update that library. After a future go-live, a person copies the approved public text in by hand. Nothing here launches that copy.",
-      "notion": "Notion knowledge library \u2014 skill note: route-agent-work",
+      "notion": "Notion knowledge library — skill note: route-agent-work",
       "version": "1.0.0",
       "path": "skills/route-agent-work/SKILL.md",
       "url": "skills/route-agent-work/SKILL"
@@ -214,7 +214,7 @@
       "does": "Match the document catalog to the files that exist, one row per file.",
       "when": "After a file is added, moved, or renamed.",
       "load": "Load this name from the shared skill library. The Hub file is the public copy. A Pages deploy does not update that library. After a future go-live, a person copies the approved public text in by hand. Nothing here launches that copy.",
-      "notion": "Notion knowledge library \u2014 skill note: records-manifest-sync",
+      "notion": "Notion knowledge library — skill note: records-manifest-sync",
       "version": "1.0.0",
       "path": "skills/records-manifest-sync/SKILL.md",
       "url": "skills/records-manifest-sync/SKILL"
@@ -226,7 +226,7 @@
       "does": "Check that a done claim has proof that can be opened.",
       "when": "Someone says a job is done. A claim without proof is not done.",
       "load": "Load this name from the shared skill library. The Hub file is the public copy. A Pages deploy does not update that library. After a future go-live, a person copies the approved public text in by hand. Nothing here launches that copy.",
-      "notion": "Notion knowledge library \u2014 skill note: proof-auditor",
+      "notion": "Notion knowledge library — skill note: proof-auditor",
       "version": "1.0.0",
       "path": "skills/proof-auditor/SKILL.md",
       "url": "skills/proof-auditor/SKILL"
@@ -236,9 +236,9 @@
       "owner": "Chief of Staff",
       "status": "approved",
       "does": "Post to the public board from the bot's own chat, not from a group room.",
-      "when": "A board post is actually needed. File names only. No r\u00e9sum\u00e9.",
+      "when": "A board post is actually needed. File names only. No résumé.",
       "load": "Load this name from the shared skill library. The Hub file is the public copy. A Pages deploy does not update that library. After a future go-live, a person copies the approved public text in by hand. Nothing here launches that copy.",
-      "notion": "Notion knowledge library \u2014 skill note: board-posting-path",
+      "notion": "Notion knowledge library — skill note: board-posting-path",
       "version": "1.0.0",
       "path": "skills/board-posting-path/SKILL.md",
       "url": "skills/board-posting-path/SKILL"
@@ -250,7 +250,7 @@
       "does": "Name the sources opened for a status line, and name any usual source that was skipped.",
       "when": "A status, brief, or board check claims something was looked at.",
       "load": "Load this name from the shared skill library. The Hub file is the public copy. A Pages deploy does not update that library. After a future go-live, a person copies the approved public text in by hand. Nothing here launches that copy.",
-      "notion": "Notion knowledge library \u2014 skill note: checked-sources",
+      "notion": "Notion knowledge library — skill note: checked-sources",
       "version": "1.0.0",
       "path": "skills/checked-sources/SKILL.md",
       "url": "skills/checked-sources/SKILL"
@@ -262,7 +262,7 @@
       "does": "Close an item only when the named closing document is in hand and checked.",
       "when": "Someone wants to mark an item done. A courtesy reply does not close it.",
       "load": "Load this name from the shared skill library. The Hub file is the public copy. A Pages deploy does not update that library. After a future go-live, a person copies the approved public text in by hand. Nothing here launches that copy.",
-      "notion": "Notion knowledge library \u2014 skill note: close-on-receipt",
+      "notion": "Notion knowledge library — skill note: close-on-receipt",
       "version": "1.0.0",
       "path": "skills/close-on-receipt/SKILL.md",
       "url": "skills/close-on-receipt/SKILL"
@@ -274,7 +274,7 @@
       "does": "Ask a connector who it is signed in as, and report that identity.",
       "when": "Before relying on a mail, calendar, or drive connection.",
       "load": "Load this name from the shared skill library. The Hub file is the public copy. A Pages deploy does not update that library. After a future go-live, a person copies the approved public text in by hand. Nothing here launches that copy.",
-      "notion": "Notion knowledge library \u2014 skill note: connector-identity-check",
+      "notion": "Notion knowledge library — skill note: connector-identity-check",
       "version": "1.0.0",
       "path": "skills/connector-identity-check/SKILL.md",
       "url": "skills/connector-identity-check/SKILL"
@@ -286,7 +286,7 @@
       "does": "List items that can expire, with the date. Do not submit or delete them.",
       "when": "A draft, download link, or approval card can disappear on its own.",
       "load": "Load this name from the shared skill library. The Hub file is the public copy. A Pages deploy does not update that library. After a future go-live, a person copies the approved public text in by hand. Nothing here launches that copy.",
-      "notion": "Notion knowledge library \u2014 skill note: expiring-items-watch",
+      "notion": "Notion knowledge library — skill note: expiring-items-watch",
       "version": "1.0.0",
       "path": "skills/expiring-items-watch/SKILL.md",
       "url": "skills/expiring-items-watch/SKILL"
@@ -298,7 +298,7 @@
       "does": "Confirm a file is on disk before saying it is attached.",
       "when": "Files are handed off or attached. A chat preview is not the file.",
       "load": "Load this name from the shared skill library. The Hub file is the public copy. A Pages deploy does not update that library. After a future go-live, a person copies the approved public text in by hand. Nothing here launches that copy.",
-      "notion": "Notion knowledge library \u2014 skill note: verify-files-on-disk",
+      "notion": "Notion knowledge library — skill note: verify-files-on-disk",
       "version": "1.0.0",
       "path": "skills/verify-files-on-disk/SKILL.md",
       "url": "skills/verify-files-on-disk/SKILL"
@@ -310,7 +310,7 @@
       "does": "Keep a code or hub change small: one job, matched to what is already there.",
       "when": "Before a change is offered for review.",
       "load": "Load this name from the shared skill library. The Hub file is the public copy. A Pages deploy does not update that library. After a future go-live, a person copies the approved public text in by hand. Nothing here launches that copy.",
-      "notion": "Notion knowledge library \u2014 skill note: small-clean-changes",
+      "notion": "Notion knowledge library — skill note: small-clean-changes",
       "version": "1.0.0",
       "path": "skills/small-clean-changes/SKILL.md",
       "url": "skills/small-clean-changes/SKILL"
@@ -322,7 +322,7 @@
       "does": "Show proof before reporting that something is broken, and try to disprove it first.",
       "when": "You are about to report a bug, outage, or broken link.",
       "load": "Load this name from the shared skill library. The Hub file is the public copy. A Pages deploy does not update that library. After a future go-live, a person copies the approved public text in by hand. Nothing here launches that copy.",
-      "notion": "Notion knowledge library \u2014 skill note: prove-the-problem",
+      "notion": "Notion knowledge library — skill note: prove-the-problem",
       "version": "1.0.0",
       "path": "skills/prove-the-problem/SKILL.md",
       "url": "skills/prove-the-problem/SKILL"
@@ -334,7 +334,7 @@
       "does": "Look at a public site the way a signed-out visitor would.",
       "when": "A check of a live public page. It does not publish or deploy.",
       "load": "Load this name from the shared skill library. The Hub file is the public copy. A Pages deploy does not update that library. After a future go-live, a person copies the approved public text in by hand. Nothing here launches that copy.",
-      "notion": "Notion knowledge library \u2014 skill note: live-site-check",
+      "notion": "Notion knowledge library — skill note: live-site-check",
       "version": "1.0.0",
       "path": "skills/live-site-check/SKILL.md",
       "url": "skills/live-site-check/SKILL"
@@ -346,7 +346,7 @@
       "does": "Show the screen Tam would see before asking for a yes.",
       "when": "A visible change is ready for a decision.",
       "load": "Load this name from the shared skill library. The Hub file is the public copy. A Pages deploy does not update that library. After a future go-live, a person copies the approved public text in by hand. Nothing here launches that copy.",
-      "notion": "Notion knowledge library \u2014 skill note: show-before-asking",
+      "notion": "Notion knowledge library — skill note: show-before-asking",
       "version": "1.0.0",
       "path": "skills/show-before-asking/SKILL.md",
       "url": "skills/show-before-asking/SKILL"
@@ -358,7 +358,7 @@
       "does": "Decide whether a ping is worth interrupting now, later, or not at all.",
       "when": "You are about to ping Tam.",
       "load": "Load this name from the shared skill library. The Hub file is the public copy. A Pages deploy does not update that library. After a future go-live, a person copies the approved public text in by hand. Nothing here launches that copy.",
-      "notion": "Notion knowledge library \u2014 skill note: interrupt-budget",
+      "notion": "Notion knowledge library — skill note: interrupt-budget",
       "version": "1.0.0",
       "path": "skills/interrupt-budget/SKILL.md",
       "url": "skills/interrupt-budget/SKILL"
@@ -370,7 +370,7 @@
       "does": "Draft a small search-ad test. Draft only. No live spend.",
       "when": "A Google Ads draft is asked for.",
       "load": "Load this name from the shared skill library. The Hub file is the public copy. A Pages deploy does not update that library. After a future go-live, a person copies the approved public text in by hand. Nothing here launches that copy.",
-      "notion": "Notion knowledge library \u2014 skill note: google-ads-campaign-builder",
+      "notion": "Notion knowledge library — skill note: google-ads-campaign-builder",
       "path": "grok/skills/google-ads-campaign-builder.md",
       "url": "grok/skills/google-ads-campaign-builder.md"
     },
@@ -381,7 +381,7 @@
       "does": "Plan a simple page for one offer. Publishing waits for Tam's yes.",
       "when": "A landing page or product page is asked for.",
       "load": "Load this name from the shared skill library. The Hub file is the public copy. A Pages deploy does not update that library. After a future go-live, a person copies the approved public text in by hand. Nothing here launches that copy.",
-      "notion": "Notion knowledge library \u2014 skill note: landing-page-builder",
+      "notion": "Notion knowledge library — skill note: landing-page-builder",
       "path": "grok/skills/landing-page-builder.md",
       "url": "grok/skills/landing-page-builder.md"
     },
@@ -392,7 +392,7 @@
       "does": "Run interview and aptitude practice. Do not write coursework or submit anything.",
       "when": "Interview or aptitude practice is asked for.",
       "load": "Load this name from the shared skill library. The Hub file is the public copy. A Pages deploy does not update that library. After a future go-live, a person copies the approved public text in by hand. Nothing here launches that copy.",
-      "notion": "Notion knowledge library \u2014 skill note: local-332-interview-coach",
+      "notion": "Notion knowledge library — skill note: local-332-interview-coach",
       "path": "grok/skills/local-332-interview-coach.md",
       "url": "grok/skills/local-332-interview-coach.md"
     },
@@ -403,7 +403,7 @@
       "does": "Weekly shop market read. It changes nothing in the shop.",
       "when": "The weekly market read, or a question about what changed.",
       "load": "Load this name from the shared skill library. The Hub file is the public copy. A Pages deploy does not update that library. After a future go-live, a person copies the approved public text in by hand. Nothing here launches that copy.",
-      "notion": "Notion knowledge library \u2014 skill note: market-watch-research",
+      "notion": "Notion knowledge library — skill note: market-watch-research",
       "path": "grok/skills/market-watch-research.md",
       "url": "grok/skills/market-watch-research.md"
     },
@@ -414,7 +414,7 @@
       "does": "Draft one piece of marketing copy as an approval card.",
       "when": "A post, pin, or announcement is asked for. Nothing sends without Tam's yes.",
       "load": "Load this name from the shared skill library. The Hub file is the public copy. A Pages deploy does not update that library. After a future go-live, a person copies the approved public text in by hand. Nothing here launches that copy.",
-      "notion": "Notion knowledge library \u2014 skill note: marketing-copy-approval-card",
+      "notion": "Notion knowledge library — skill note: marketing-copy-approval-card",
       "path": "grok/skills/marketing-copy-approval-card.md",
       "url": "grok/skills/marketing-copy-approval-card.md"
     },
@@ -425,7 +425,7 @@
       "does": "Draft a small Meta ad test. Draft only. No live spend.",
       "when": "A Facebook or Instagram ad draft is asked for.",
       "load": "Load this name from the shared skill library. The Hub file is the public copy. A Pages deploy does not update that library. After a future go-live, a person copies the approved public text in by hand. Nothing here launches that copy.",
-      "notion": "Notion knowledge library \u2014 skill note: meta-ads-campaign-builder",
+      "notion": "Notion knowledge library — skill note: meta-ads-campaign-builder",
       "path": "grok/skills/meta-ads-campaign-builder.md",
       "url": "grok/skills/meta-ads-campaign-builder.md"
     },
@@ -436,7 +436,7 @@
       "does": "Put one decision on one short card for Tam, with one owner and one next step.",
       "when": "A question, plan, or handoff needs a yes.",
       "load": "Load this name from the shared skill library. The Hub file is the public copy. A Pages deploy does not update that library. After a future go-live, a person copies the approved public text in by hand. Nothing here launches that copy.",
-      "notion": "Notion knowledge library \u2014 skill note: team-decision-card",
+      "notion": "Notion knowledge library — skill note: team-decision-card",
       "path": "grok/skills/team-decision-card.md",
       "url": "grok/skills/team-decision-card.md"
     },
@@ -447,7 +447,7 @@
       "does": "Build and check a digital product file. It does not publish the listing.",
       "when": "A workbook, printable, or template file is asked for.",
       "load": "Load this name from the shared skill library. The Hub file is the public copy. A Pages deploy does not update that library. After a future go-live, a person copies the approved public text in by hand. Nothing here launches that copy.",
-      "notion": "Notion knowledge library \u2014 skill note: vbp-digital-product-builder",
+      "notion": "Notion knowledge library — skill note: vbp-digital-product-builder",
       "path": "grok/skills/vbp-digital-product-builder.md",
       "url": "grok/skills/vbp-digital-product-builder.md"
     },
@@ -458,7 +458,7 @@
       "does": "Draft a small shop ad plan with a stop rule. No live spend.",
       "when": "A shop ad or coupon plan is asked for.",
       "load": "Load this name from the shared skill library. The Hub file is the public copy. A Pages deploy does not update that library. After a future go-live, a person copies the approved public text in by hand. Nothing here launches that copy.",
-      "notion": "Notion knowledge library \u2014 skill note: vbp-etsy-ads-campaign",
+      "notion": "Notion knowledge library — skill note: vbp-etsy-ads-campaign",
       "path": "grok/skills/vbp-etsy-ads-campaign.md",
       "url": "grok/skills/vbp-etsy-ads-campaign.md"
     },
@@ -469,7 +469,7 @@
       "does": "Write a paste-ready listing draft. Tam makes the shop change himself.",
       "when": "A listing title, tags, or description is asked for.",
       "load": "Load this name from the shared skill library. The Hub file is the public copy. A Pages deploy does not update that library. After a future go-live, a person copies the approved public text in by hand. Nothing here launches that copy.",
-      "notion": "Notion knowledge library \u2014 skill note: vbp-etsy-listing-builder",
+      "notion": "Notion knowledge library — skill note: vbp-etsy-listing-builder",
       "path": "grok/skills/vbp-etsy-listing-builder.md",
       "url": "grok/skills/vbp-etsy-listing-builder.md"
     },
@@ -480,7 +480,7 @@
       "does": "Score a product idea before anything is built. Read only.",
       "when": "A new product idea needs a demand check.",
       "load": "Load this name from the shared skill library. The Hub file is the public copy. A Pages deploy does not update that library. After a future go-live, a person copies the approved public text in by hand. Nothing here launches that copy.",
-      "notion": "Notion knowledge library \u2014 skill note: vbp-product-research-scorer",
+      "notion": "Notion knowledge library — skill note: vbp-product-research-scorer",
       "path": "grok/skills/vbp-product-research-scorer.md",
       "url": "grok/skills/vbp-product-research-scorer.md"
     },
@@ -491,7 +491,7 @@
       "does": "Read-only shop research. It changes nothing in the shop. The shop research kit is a shop source only.",
       "when": "Buyer or competitor research is asked for.",
       "load": "Load this name from the shared skill library. The Hub file is the public copy. A Pages deploy does not update that library. After a future go-live, a person copies the approved public text in by hand. Nothing here launches that copy.",
-      "notion": "Notion knowledge library \u2014 skill note: vbp-product-research",
+      "notion": "Notion knowledge library — skill note: vbp-product-research",
       "path": "grok/skills/vbp-product-research.md",
       "url": "grok/skills/vbp-product-research.md"
     },
@@ -502,7 +502,7 @@
       "does": "Refresh the public benchmark from cited sources and show the diff before any change.",
       "when": "The benchmark tool needs a check. Owner stays Hub.",
       "load": "Load this name from the shared skill library. The Hub file is the public copy. A Pages deploy does not update that library. After a future go-live, a person copies the approved public text in by hand. Nothing here launches that copy.",
-      "notion": "Notion knowledge library \u2014 skill note: agent-benchmark",
+      "notion": "Notion knowledge library — skill note: agent-benchmark",
       "version": "1.0.0",
       "path": "skills/agent-benchmark/SKILL.md",
       "url": "skills/agent-benchmark/SKILL"
@@ -514,7 +514,7 @@
       "does": "Gather more than one view before a big decision. It does not decide.",
       "when": "A decision needs a stress test.",
       "load": "Load this name from the shared skill library. The Hub file is the public copy. A Pages deploy does not update that library. After a future go-live, a person copies the approved public text in by hand. Nothing here launches that copy.",
-      "notion": "Notion knowledge library \u2014 skill note: get-more-perspectives",
+      "notion": "Notion knowledge library — skill note: get-more-perspectives",
       "version": "1.0.0",
       "path": "skills/get-more-perspectives/SKILL.md",
       "url": "skills/get-more-perspectives/SKILL"
@@ -526,7 +526,7 @@
       "does": "Offer new angles on source material already shared. Draft only.",
       "when": "A remix or a fresh take is asked for.",
       "load": "Load this name from the shared skill library. The Hub file is the public copy. A Pages deploy does not update that library. After a future go-live, a person copies the approved public text in by hand. Nothing here launches that copy.",
-      "notion": "Notion knowledge library \u2014 skill note: generate-fresh-ideas",
+      "notion": "Notion knowledge library — skill note: generate-fresh-ideas",
       "version": "1.0.0",
       "path": "skills/generate-fresh-ideas/SKILL.md",
       "url": "skills/generate-fresh-ideas/SKILL"
@@ -538,7 +538,7 @@
       "does": "All-in-one content studio: design-system extraction, image generation, PDF creation/processing, humanizing AI text, scholarly polish, and marketing campaign briefs. Draft only.",
       "when": "Tam wants campaign briefs, images, PDFs, humanized writing, academic polish, or a design system from UI screenshots.",
       "load": "Proposed. Name it when it matches, then wait for Tam before you run it. A Pages deploy does not put it in the shared library.",
-      "notion": "Notion knowledge library \u2014 skill note: creative-content-suite",
+      "notion": "Notion knowledge library — skill note: creative-content-suite",
       "version": "1.0.0",
       "path": "skills/creative-content-suite/SKILL.md",
       "url": "skills/creative-content-suite/SKILL"
@@ -550,7 +550,7 @@
       "does": "Write a one-owner card before the team builds or changes a skill. It does not build.",
       "when": "No approved skill owns the job, or a room wants a new skill.",
       "load": "Proposed. Name it when it matches, then wait for Tam before you run it. A Pages deploy does not put it in the shared library.",
-      "notion": "Notion knowledge library \u2014 skill note: team-development",
+      "notion": "Notion knowledge library — skill note: team-development",
       "version": "1.0.0",
       "path": "skills/team-development/SKILL.md",
       "url": "skills/team-development/SKILL"
@@ -562,7 +562,7 @@
       "does": "Single Life OS orchestrator: inbox triage, Drive folder-plan enforcement, one-way Drive-to-Dropbox sync, master index, preflight fact checks, and Notion Best-copy automation. Proposal-only.",
       "when": "Tam asks to clean inbox, sync the vault, run a full Life OS pass, or a health check.",
       "load": "Proposed. Name it when it matches, then wait for Tam before you run it. A Pages deploy does not put it in the shared library.",
-      "notion": "Notion knowledge library \u2014 skill note: tam-life-os-orchestrator",
+      "notion": "Notion knowledge library — skill note: tam-life-os-orchestrator",
       "version": "3.0.0",
       "path": "skills/tam-life-os-orchestrator/SKILL.md",
       "url": "skills/tam-life-os-orchestrator/SKILL"
@@ -574,7 +574,7 @@
       "does": "Points a bot at new connectors and workflows that are not already on the Life OS desk. It does not install them.",
       "when": "Tam asks to add a new connector, plugin, or automation that is not already covered.",
       "load": "Proposed. Name it when it matches, then wait for Tam before you run it. A Pages deploy does not put it in the shared library.",
-      "notion": "Notion knowledge library \u2014 skill note: life-os-new-connectors",
+      "notion": "Notion knowledge library — skill note: life-os-new-connectors",
       "version": "1.0.0",
       "path": "skills/life-os-new-connectors/SKILL.md",
       "url": "skills/life-os-new-connectors/SKILL"
@@ -586,7 +586,7 @@
       "does": "Sort a new item into one room before anyone opens a file. It does not file or send.",
       "when": "Mail or a loose item has not been placed in a room yet.",
       "load": "Proposed. Name it when it matches, then wait for Tam before you run it. A Pages deploy does not put it in the shared library.",
-      "notion": "Notion knowledge library \u2014 skill note: life-os-inbox-triage",
+      "notion": "Notion knowledge library — skill note: life-os-inbox-triage",
       "version": "1.0.0",
       "path": "skills/life-os-inbox-triage/SKILL.md",
       "url": "skills/life-os-inbox-triage/SKILL"
@@ -598,7 +598,7 @@
       "does": "Label mail. Never delete. Never send. The long law stays in email-cleanup-triage.",
       "when": "A mailbox cleanup. Not for writing a reply.",
       "load": "Proposed. Name it when it matches, then wait for Tam before you run it. A Pages deploy does not put it in the shared library.",
-      "notion": "Notion knowledge library \u2014 skill note: gmail-cleanup-rules",
+      "notion": "Notion knowledge library — skill note: gmail-cleanup-rules",
       "version": "1.0.0",
       "path": "skills/gmail-cleanup-rules/SKILL.md",
       "url": "skills/gmail-cleanup-rules/SKILL"
@@ -610,7 +610,7 @@
       "does": "Merge, split, rotate, or stamp a document the room already has. It does not create a folder.",
       "when": "The job is the file itself, not where it lives.",
       "load": "Proposed. Name it when it matches, then wait for Tam before you run it. A Pages deploy does not put it in the shared library.",
-      "notion": "Notion knowledge library \u2014 skill note: document-processor",
+      "notion": "Notion knowledge library — skill note: document-processor",
       "version": "1.0.0",
       "path": "skills/document-processor/SKILL.md",
       "url": "skills/document-processor/SKILL"
@@ -622,7 +622,7 @@
       "does": "Draft from the assignment in the student's own voice. It does not submit the work.",
       "when": "A school draft is requested.",
       "load": "Proposed. Name it when it matches, then wait for Tam before you run it. A Pages deploy does not put it in the shared library.",
-      "notion": "Notion knowledge library \u2014 skill note: natural-student-writing",
+      "notion": "Notion knowledge library — skill note: natural-student-writing",
       "version": "1.0.0",
       "path": "skills/natural-student-writing/SKILL.md",
       "url": "skills/natural-student-writing/SKILL"
@@ -634,7 +634,7 @@
       "does": "Check a draft against the assignment sheet. It does not rewrite the draft.",
       "when": "A draft exists and needs a rubric check.",
       "load": "Proposed. Name it when it matches, then wait for Tam before you run it. A Pages deploy does not put it in the shared library.",
-      "notion": "Notion knowledge library \u2014 skill note: school-assignment-reviewer",
+      "notion": "Notion knowledge library — skill note: school-assignment-reviewer",
       "version": "1.0.0",
       "path": "skills/school-assignment-reviewer/SKILL.md",
       "url": "skills/school-assignment-reviewer/SKILL"
@@ -646,7 +646,7 @@
       "does": "Once a month, sort one bot profile into keep, drop, and never. The live profile stays until Tam says yes.",
       "when": "The first Monday of the month, or when Tam says memory month. One bot at a time.",
       "load": "Load this name from the shared skill library. The Hub file is the public copy. A Pages deploy does not update that library. Nothing here edits a live profile.",
-      "notion": "Notion knowledge library \u2014 skill note: memory-month",
+      "notion": "Notion knowledge library — skill note: memory-month",
       "version": "1.0.0",
       "path": "skills/memory-month/SKILL.md",
       "url": "skills/memory-month/SKILL"
@@ -658,7 +658,7 @@
       "does": "Keep a code change small, verified, and on a pull request. It does not merge or deploy.",
       "when": "A bug fix, feature, refactor, or cleanup in a repo.",
       "load": "Proposed. Name it when it matches, then wait for Tam before you run it. A Pages deploy does not put it in the shared library.",
-      "notion": "Notion knowledge library \u2014 skill note: cursor-programmer-workflow",
+      "notion": "Notion knowledge library — skill note: cursor-programmer-workflow",
       "version": "1.0.0",
       "path": "skills/cursor-programmer-workflow/SKILL.md",
       "url": "skills/cursor-programmer-workflow/SKILL"
@@ -670,7 +670,7 @@
       "does": "Draft an App Store listing pack: copy, screenshots, pricing, privacy labels, and review notes. It does not submit.",
       "when": "An iOS app is being prepared for the App Store.",
       "load": "Proposed. Name it when it matches, then wait for Tam before you run it. A Pages deploy does not put it in the shared library.",
-      "notion": "Notion knowledge library \u2014 skill note: app-store-launch-pack",
+      "notion": "Notion knowledge library — skill note: app-store-launch-pack",
       "version": "1.0.0",
       "path": "skills/app-store-launch-pack/SKILL.md",
       "url": "skills/app-store-launch-pack/SKILL"
@@ -682,7 +682,7 @@
       "does": "Design iOS flows, screens, and a compact Apple HIG spec. It does not write production code or submit to Apple.",
       "when": "An iOS screen, flow, icon, or design system is asked for before build.",
       "load": "Proposed. Name it when it matches, then wait for Tam before you run it. A Pages deploy does not put it in the shared library.",
-      "notion": "Notion knowledge library \u2014 skill note: ios-app-designer-apple-hig",
+      "notion": "Notion knowledge library — skill note: ios-app-designer-apple-hig",
       "version": "1.0.0",
       "path": "skills/ios-app-designer-apple-hig/SKILL.md",
       "url": "skills/ios-app-designer-apple-hig/SKILL"
@@ -694,7 +694,7 @@
       "does": "Write a test plan, file bugs with proof, and give a written go or no-go. It does not ship.",
       "when": "An app or site build needs a check before release.",
       "load": "Proposed. Name it when it matches, then wait for Tam before you run it. A Pages deploy does not put it in the shared library.",
-      "notion": "Notion knowledge library \u2014 skill note: qa-release-gate",
+      "notion": "Notion knowledge library — skill note: qa-release-gate",
       "version": "1.0.0",
       "path": "skills/qa-release-gate/SKILL.md",
       "url": "skills/qa-release-gate/SKILL"
@@ -706,7 +706,7 @@
       "does": "Audit a codebase and draft one small cleanup pull request per area. It does not merge, deploy, or start a schedule.",
       "when": "A cleanup pass for dead code, duplication, comment noise, or a local best-practice fix.",
       "load": "Proposed. Name it when it matches, then wait for Tam before you run it. A Pages deploy does not put it in the shared library.",
-      "notion": "Notion knowledge library \u2014 skill note: nightly-code-cleanup-audit",
+      "notion": "Notion knowledge library — skill note: nightly-code-cleanup-audit",
       "version": "1.0.0",
       "path": "skills/nightly-code-cleanup-audit/SKILL.md",
       "url": "skills/nightly-code-cleanup-audit/SKILL"
@@ -718,7 +718,7 @@
       "does": "Turn an ad export into one sourced performance report. Read only. It does not change a campaign or send the report.",
       "when": "A weekly or monthly read of Google, Meta, LinkedIn, TikTok, or Etsy ads.",
       "load": "Proposed. Name it when it matches, then wait for Tam before you run it. A Pages deploy does not put it in the shared library.",
-      "notion": "Notion knowledge library \u2014 skill note: paid-media-analytics-report",
+      "notion": "Notion knowledge library — skill note: paid-media-analytics-report",
       "version": "1.0.0",
       "path": "skills/paid-media-analytics-report/SKILL.md",
       "url": "skills/paid-media-analytics-report/SKILL"
@@ -730,7 +730,7 @@
       "does": "Read public competitor and listing pages and report dated changes. It does not sign up, contact, post, or spend.",
       "when": "A public page, price, listing, or campaign needs a fresh check.",
       "load": "Proposed. Name it when it matches, then wait for Tam before you run it. A Pages deploy does not put it in the shared library.",
-      "notion": "Notion knowledge library \u2014 skill note: competitor-public-page-watch",
+      "notion": "Notion knowledge library — skill note: competitor-public-page-watch",
       "version": "1.0.0",
       "path": "skills/competitor-public-page-watch/SKILL.md",
       "url": "skills/competitor-public-page-watch/SKILL"
@@ -742,7 +742,7 @@
       "does": "Close the day with proof, park low-urgency notes, and name tomorrow's first move. It does not send, post, pay, or delete.",
       "when": "End of day, before the next morning brief.",
       "load": "Proposed. Name it when it matches, then wait for Tam before you run it. A Pages deploy does not put it in the shared library.",
-      "notion": "Notion knowledge library \u2014 skill note: evening-close-out",
+      "notion": "Notion knowledge library — skill note: evening-close-out",
       "version": "1.0.0",
       "path": "skills/evening-close-out/SKILL.md",
       "url": "skills/evening-close-out/SKILL"
@@ -754,7 +754,7 @@
       "does": "Audit recurring SaaS and vendor bills for unused seats, duplicates, and cheaper alternatives, then draft a vendor counter-offer. Read only until the user approves.",
       "when": "A recurring software or vendor bill needs a seat, duplicate, or renewal check.",
       "load": "Proposed. Name it when it matches, then wait for Tam before you run it. A Pages deploy does not put it in the shared library.",
-      "notion": "Notion knowledge library \u2014 skill note: saas-haggle-bill-negotiation",
+      "notion": "Notion knowledge library — skill note: saas-haggle-bill-negotiation",
       "version": "1.0.0",
       "path": "skills/saas-haggle-bill-negotiation/SKILL.md",
       "url": "skills/saas-haggle-bill-negotiation/SKILL"
@@ -766,7 +766,7 @@
       "does": "Check whether AI assistants and search engines recommend a brand or product for real buyer questions, then draft evidence-backed visibility fixes.",
       "when": "A brand or product needs a generative-engine or search visibility check.",
       "load": "Proposed. Name it when it matches, then wait for Tam before you run it. A Pages deploy does not put it in the shared library.",
-      "notion": "Notion knowledge library \u2014 skill note: ai-search-visibility-audit",
+      "notion": "Notion knowledge library — skill note: ai-search-visibility-audit",
       "version": "1.0.0",
       "path": "skills/ai-search-visibility-audit/SKILL.md",
       "url": "skills/ai-search-visibility-audit/SKILL"
@@ -778,7 +778,7 @@
       "does": "Scan email, chat, meetings, and tasks for dropped promises and draft follow-ups that close the open loops. Draft only.",
       "when": "Promises across mail, chat, meetings, or tasks may have been dropped.",
       "load": "Proposed. Name it when it matches, then wait for Tam before you run it. A Pages deploy does not put it in the shared library.",
-      "notion": "Notion knowledge library \u2014 skill note: follow-through-loop-closer",
+      "notion": "Notion knowledge library — skill note: follow-through-loop-closer",
       "version": "1.0.0",
       "path": "skills/follow-through-loop-closer/SKILL.md",
       "url": "skills/follow-through-loop-closer/SKILL"
@@ -790,7 +790,7 @@
       "does": "Turn an idea into a draft-PR prototype with click-path screenshots, or open a website ops pull request for SEO, speed, accessibility, CRO, and schema. It does not merge or deploy.",
       "when": "An idea needs a live prototype, or a site needs a search, speed, accessibility, conversion, or schema fix.",
       "load": "Proposed. Name it when it matches, then wait for Tam before you run it. A Pages deploy does not put it in the shared library.",
-      "notion": "Notion knowledge library \u2014 skill note: prototype-website-ops-pr",
+      "notion": "Notion knowledge library — skill note: prototype-website-ops-pr",
       "version": "1.0.0",
       "path": "skills/prototype-website-ops-pr/SKILL.md",
       "url": "skills/prototype-website-ops-pr/SKILL"
@@ -802,7 +802,7 @@
       "does": "Wrap an external API into a Cursor or Agent MCP plugin plus companion skills, and verify it locally before any publish step.",
       "when": "An external API should become a local plugin and skill pack.",
       "load": "Proposed. Name it when it matches, then wait for Tam before you run it. A Pages deploy does not put it in the shared library.",
-      "notion": "Notion knowledge library \u2014 skill note: api-to-plugin-scaffolder",
+      "notion": "Notion knowledge library — skill note: api-to-plugin-scaffolder",
       "version": "1.0.0",
       "path": "skills/api-to-plugin-scaffolder/SKILL.md",
       "url": "skills/api-to-plugin-scaffolder/SKILL"
@@ -814,7 +814,7 @@
       "does": "Direct a brief into a video ad or explainer, cut uploaded footage with captions and exports, or add scene-by-scene motion titles, hooks, and transitions. Copies only. It does not publish.",
       "when": "A brief, an upload, or a cut needs a video draft.",
       "load": "Proposed. Name it when it matches, then wait for Tam before you run it. A Pages deploy does not put it in the shared library.",
-      "notion": "Notion knowledge library \u2014 skill note: video-studio-motion-edit",
+      "notion": "Notion knowledge library — skill note: video-studio-motion-edit",
       "version": "1.0.0",
       "path": "skills/video-studio-motion-edit/SKILL.md",
       "url": "skills/video-studio-motion-edit/SKILL"
@@ -826,7 +826,7 @@
       "does": "Draft doc-cited customer Q&A, buyer support replies, and sales follow-ups, or rewrite copy in the user's real voice with a change log. Draft only.",
       "when": "A customer reply or a voice rewrite is asked for.",
       "load": "Proposed. Name it when it matches, then wait for Tam before you run it. A Pages deploy does not put it in the shared library.",
-      "notion": "Notion knowledge library \u2014 skill note: customer-q-a-human-copy-drafter",
+      "notion": "Notion knowledge library — skill note: customer-q-a-human-copy-drafter",
       "version": "1.0.0",
       "path": "skills/customer-q-a-human-copy-drafter/SKILL.md",
       "url": "skills/customer-q-a-human-copy-drafter/SKILL"
@@ -838,7 +838,7 @@
       "does": "Audit a paid-ad or Apple Search Ads export against targets and draft paused-keyword, bid, budget, and distribution changes. Read only on live accounts.",
       "when": "A paid-ad or Apple Search Ads export needs a target check.",
       "load": "Proposed. Name it when it matches, then wait for Tam before you run it. A Pages deploy does not put it in the shared library.",
-      "notion": "Notion knowledge library \u2014 skill note: ad-spend-watch-distro-review",
+      "notion": "Notion knowledge library — skill note: ad-spend-watch-distro-review",
       "version": "1.0.0",
       "path": "skills/ad-spend-watch-distro-review/SKILL.md",
       "url": "skills/ad-spend-watch-distro-review/SKILL"
@@ -871,13 +871,15 @@
         "seat": 4,
         "name": "Store Manager",
         "title": "Etsy, Listings & Stripe",
-        "owns": "VetBuiltPrintables storefront layout, sections, and placement; paste-ready listings with 13 tags, the exact creator line, an AI disclosure, and a no-refund line; buyer Q&A drafts; Stripe catalog and checkout. No union or IBEW brand claim. No copied NEC text. Dollar figures stay in a 1:1 DM."
+        "owns": "VetBuiltPrintables storefront layout, sections, and placement; paste-ready listings with 13 tags, the exact creator line, an AI disclosure, and a no-refund line; buyer Q&A drafts; Stripe catalog and checkout. No union or IBEW brand claim. No copied NEC text. Dollar figures stay in a 1:1 DM.",
+        "fold_note": "As of Dec 1, 2026, Eddie (Shop Director / Store Manager) folded into Maya | Shop & Creative Director. This seat heading is kept so the fold is visible. It is not deleted."
       },
       {
         "seat": 5,
-        "name": "Creative Design & Marketing",
-        "title": "Creative Design & Marketing",
-        "owns": "Book and workbook covers, illustrated PDFs, 2400x1800 Etsy photos, 3360x840 banners, promo clips, landing visuals, and marketing copy drafts."
+        "name": "Maya | Shop & Creative Director",
+        "title": "Shop & Creative Director",
+        "owns": "VetBuiltPrintables Etsy shop end to end with one active offer, plus covers, product files, ads drafts (paused shells only), copy, and promo video. Tam presses every publish button. Renamed Dec 1, 2026. Public status: docs/maya-shop-creative-director.md.",
+        "formerly": "Creative Design & Marketing"
       },
       {
         "seat": 6,
@@ -893,16 +895,16 @@
       "owns": "Private personal heirloom books and editorial art. Kept strictly out of commercial rooms."
     },
     "work_mode": [
-      "Route \u2014 The Boss",
-      "Validate \u2014 R&D Boss",
-      "Create \u2014 Creative Design & Marketing and Apex",
-      "QA & Stage \u2014 R&D Boss and Store Manager",
-      "Approve \u2014 The Boss, then Tam"
+      "Route — The Boss",
+      "Validate — R&D Boss",
+      "Create — Creative Design & Marketing and Apex",
+      "QA & Stage — R&D Boss and Store Manager",
+      "Approve — The Boss, then Tam"
     ],
     "rooms": [
       {
         "name": "The White House",
-        "role": "Executive Command \u2014 Seats 1\u20136"
+        "role": "Executive Command — Seats 1–6"
       },
       {
         "name": "Dev & Product Studio",
