@@ -2,13 +2,13 @@
 name: creative-content-suite
 version: 1.0.0
 owner: Creative Design & Marketing
-status: proposed
-description: "All-in-one content studio: design-system extraction, image generation, PDF creation/processing, humanizing AI text, scholarly polish, and marketing campaign briefs. Draft only."
+status: approved
+description: "One hub skill that routes to six content modes: campaign plan, scholarly polish, humanize, design system, image generation, and PDF creation or processing. Read only the reference for the mode needed."
 ---
 
-# Creative Content Suite
+# creative-content-suite
 
-A hub skill that routes to six content-production modes. Read only the reference file for the mode(s) the current task needs — do not load all references at once.
+One hub skill that routes to six content modes. Read only the reference for the mode needed. Do not load the other references.
 
 ## Routing
 
@@ -44,7 +44,8 @@ Users often chain modes in one request. Run them in sequence, handing each mode'
 ## Cross-mode rules
 
 - **Ask for missing inputs before producing** (campaign goal/audience/timeline; paper type/target venue; reference image folder + project idea; target PDF specs). Ask only what the task actually needs.
-- **Confirm before expensive steps**: batches of image generations and multi-page PDF exports — state the plan and get a go-ahead.
+- **Confirm before a batch of images or a multi-page PDF export.** State the plan and get a go-ahead.
+- **Never fabricate an image or a path.**
 - **Language**: answer in the user's language; documents match the user's query language unless told otherwise.
 - **Deliverables**: save files under the output directory with human-readable names and hand them over with file references. For PDFs, always run the visual QA pass described in pdf-creation.md.
 - **Attribution**: campaign-plan mode derives from an Apache-2.0 skill; humanizer and scholarly-polish modes from MIT skills; design-system mode from the design-system-builder skill.

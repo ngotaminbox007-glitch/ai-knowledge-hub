@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
-  "updated": "2026-12-01",
+  "updated": "2026-12-02",
   "rules": "Check this file before uploading a skill. If the name is listed, do not upload it again. New skills are added with status proposed and wait for Tam's review. private, vault, and money rows stay in this file and off the public pages. paused means the routine is not active. draft-until-send stays merged into core-guardrails and is not a separate live skill. Human pages and roster.json read this file. A Pages deploy does not update the shared skill library.",
   "statuses": [
     "approved",
@@ -695,12 +695,12 @@
       "name": "creative-content-suite",
       "owner": "Creative Design & Marketing",
       "version": "1.0.0",
-      "status": "proposed",
+      "status": "approved",
       "path": "skills/creative-content-suite/SKILL.md",
       "public_page": true,
-      "does": "All-in-one content studio: design-system extraction, image generation, PDF creation/processing, humanizing AI text, scholarly polish, and marketing campaign briefs. Draft only.",
-      "when": "Tam wants campaign briefs, images, PDFs, humanized writing, academic polish, or a design system from UI screenshots.",
-      "load": "Proposed. Name it when it matches, then wait for Tam before you run it. A Pages deploy does not put it in the shared library.",
+      "does": "One hub skill that routes to six content modes: campaign plan, scholarly polish, humanize, design system, image generation, and PDF creation or processing. It reads only the reference for the mode needed.",
+      "when": "Campaign briefs, AI image generation, making copy sound human, design systems from screenshots, or PDF reports.",
+      "load": "Load this name from the shared skill library. The Hub file is the public copy. A Pages deploy does not update that library. After a future go-live, a person copies the approved public text in by hand. Nothing here launches that copy.",
       "notion": "Notion knowledge library \u2014 skill note: creative-content-suite"
     },
     {
