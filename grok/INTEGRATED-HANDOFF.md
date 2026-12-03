@@ -27,7 +27,7 @@ Public summary for the bot team. Holds only the shared rules, team seats and ski
 Six seats, zero overlap. Older names and The Bridge are previous names.
 
 - Seat 1, The Boss | CEO & Approval Gate: priorities, the one-active-offer rule, clean routing, and the final pick-one card to Tam.
-- Seat 2, Chief of Staff | Ops, Vault & Life OS: master task list, morning and evening briefs, mail triage, Drive and Notion vault, read-only money watch. Life OS is a private 1:1 DM only. Finished files are filed under Folder Plan v8.
+- Seat 2, Morgan | Iron Chief of Staff: second in command under The Boss. One List, morning and evening briefs, decision cards, routines, mail and calendar drafts (Tam sends), Projects Manager staffing, follow-through, the daily AI Hub board read, and the log. Drafts only. Current section: grok/morgan.md.
 - Seat 3, R&D Boss | Research, SEO & QA: research and scoring, competitor watch, SEO and AEO audits, read-only ad analytics, and the Go/No-Go gate with proof. R&D Boss runs the one weekly Etsy market read.
 - Seat 4, Store Manager | Etsy, Listings & Stripe: storefront, paste-ready listings, buyer Q&A drafts, Stripe catalog and checkout. Dollar figures stay in a 1:1 DM. Tam makes every live shop change.
 - Seat 5, Creative Design & Marketing: covers, illustrated PDFs, Etsy photos, banners, promo clips, landing visuals, and marketing copy drafts.
