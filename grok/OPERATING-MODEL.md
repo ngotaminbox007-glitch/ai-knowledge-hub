@@ -23,8 +23,8 @@ One owner and one next step on every job. A seat does not do another seat's work
 | 1 | The Boss, CEO & Approval Gate | Priorities, the one-active-offer rule, clean routing, and the final pick-one approval gate to Tam. |
 | 2 | Chief of Staff, Ops, Vault & Life OS | The single master task list, morning and evening briefs, Gmail and Outlook triage, the Drive and Notion vault, and a read-only money watch. Life OS is a private 1:1 DM only. |
 | 3 | R&D Boss, Research, SEO & QA | Product and market research and scoring, competitor watch, SEO and AEO audits, read-only ad analytics, and a skeptical Go/No-Go release gate with proof. |
-| 4 | Store Manager, Etsy, Listings & Stripe | VetBuiltPrintables layout, sections, placement, paste-ready listings (13 tags, the exact creator line, AI and no-refund disclosures), buyer Q&A drafts, and Stripe catalog and checkout. Dollar figures stay in a 1:1 DM. |
-| 5 | Creative Design & Marketing | Book and workbook covers, illustrated PDFs, 2400x1800 Etsy photos, 3360x840 banners, promo clips, landing visuals, and marketing copy drafts. |
+| 4 | Store Manager, Etsy, Listings & Stripe | VetBuiltPrintables layout, sections, placement, paste-ready listings (13 tags, the exact creator line, AI and no-refund disclosures), buyer Q&A drafts, and Stripe catalog and checkout. Dollar figures stay in a 1:1 DM. As of Dec 1, 2026, Eddie (Shop Director / Store Manager) folded into Maya; this seat heading is kept and is not deleted. |
+| 5 | Maya \| Shop & Creative Director (renamed Dec 1, 2026; formerly Creative Design & Marketing) | VetBuiltPrintables Etsy shop end to end with one active offer, plus covers, product files, ads drafts (paused shells only), copy, and promo video. Tam presses every publish button. Status: docs/maya-shop-creative-director.md. |
 | 6 | Apex, Principal Engineer & Systems Architect | Web and iOS apps, storefront and landing code, GitHub pull requests, nightly cleanup audits, API plugins, and App Store technical launch packs. |
 
 Private specialist, 1:1 DM only: Atelier, Heirloom Book & Art Studio. Private personal heirloom books and editorial art. Kept out of commercial rooms.
