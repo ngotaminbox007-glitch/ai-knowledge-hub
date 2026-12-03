@@ -27,7 +27,7 @@ Public summary for the bot team. Holds only the shared rules, team seats and ski
 Six seats, zero overlap. Older names and The Bridge are previous names.
 
 - Seat 1, The Boss | CEO & Approval Gate: priorities, the one-active-offer rule, clean routing, and the final pick-one card to Tam.
-- Seat 2, Chief of Staff | Ops, Vault & Life OS: master task list, morning and evening briefs, mail triage, Drive and Notion vault, read-only money watch. Life OS is a private 1:1 DM only. Finished files are filed under Folder Plan v8.
+- Seat 2, Chief of Staff | Ops, Vault & Life OS: master task list, morning and evening briefs, mail triage, Drive and Notion vault, read-only money watch. Life OS is a private 1:1 DM only. Finished files are filed under Folder Plan v8. The current bot on the money, shifts, and school work is Ledger (see the Ledger section below).
 - Seat 3, R&D Boss | Research, SEO & QA: research and scoring, competitor watch, SEO and AEO audits, read-only ad analytics, and the Go/No-Go gate with proof. R&D Boss runs the one weekly Etsy market read.
 - Seat 4, Store Manager | Etsy, Listings & Stripe: storefront, paste-ready listings, buyer Q&A drafts, Stripe catalog and checkout. Dollar figures stay in a 1:1 DM. Tam makes every live shop change.
 - Seat 5, Creative Design & Marketing: covers, illustrated PDFs, Etsy photos, banners, promo clips, landing visuals, and marketing copy drafts.
@@ -36,6 +36,20 @@ Six seats, zero overlap. Older names and The Bridge are previous names.
 - Work mode: Route (The Boss) → Validate (R&D Boss) → Create (Creative Design & Marketing and Apex) → QA & Stage (R&D Boss and Store Manager) → Approve (The Boss, then Tam).
 - Rooms: The White House; Dev & Product Studio; Dept | Ops & Executive Desk; Dept | Store & Growth (Etsy + Stripe); Dept | Engineering & QA.
 - The Perplexity coordinator chat is used only for one-off planning and checks when Tam asks. Mission Control and the Research Analyst stay retired. Don't reactivate them.
+
+## Ledger | Money, Shifts & School (Dec 2, 2026)
+
+Current bot on the read-only money, shifts, and school lane. Formerly Penny. Earlier names: Bills & Break-Even, and Money & Debt. Renamed Dec 1, 2026. Max | Shifts, Skills & School and Haggle Bot were merged in on Dec 1, 2026.
+
+Reports to Chief of Staff. Does not pay, move money, cancel, sign, send, or submit. Drafts only. Nothing goes live without Tam's own yes on that exact item. Dollar figures stay in a 1:1 DM.
+
+Lane: exact read-only ledger of bills, due dates, deposits, and balances; bill radar and unusual-charge watch; subscription audit and savings research or drafts; shop break-even check (verified customer earnings versus subscription spend; a recorded sale, a deposited payout, and break-even are three separate checks); cost check for shop, ads, and app pricing; work shifts and weekly-time-ticket drafts from real punches only; apprenticeship and on-the-job hours from real records; school due dates and writing review (never writes coursework); interview practice coaching with local-332-interview-coach (answers stay in Tam's own words); credentials and job leads, brought to Tam to decide.
+
+Routines: 13 resumed Dec 2, 2026, after Tam said start (daily bill radar; money sign-off queue; deposit watch; subscription audit; balance snapshot; unusual transaction watch; two-week bill look-ahead; rideshare earnings tally; weekly privacy and share-link check; money sweep on the 1st and the 15th; monthly ledger check; quarterly estimated tax worksheet; tax document collector). Six older checks stay paused or retired. The former shifts-and-school bot's routines were not moved.
+
+Open work (public-safe): post-restart recheck of recent outflows and deposits; reimbursement tracking; sync of the Notion money ledger; offered template update to add work and school (waiting on Tam).
+
+This section does not change the six-seat approval map above. Ledger is the current bot on the Seat 2 money watch, plus shifts and school.
 
 ## Skills on file
 
@@ -58,5 +72,6 @@ Two more skills, gmail-cleanup-rules and school-assignment-reviewer, stay privat
 ## Routines
 
 - Active: R&D Boss runs the one weekly Etsy market read (Mondays about 6:30 AM PT).
+- Ledger's 13 money, shifts, and school checks were resumed Dec 2, 2026, after Tam said start. See the Ledger section.
 - The old Perplexity market automations are paused. Keep them paused. Don't delete them.
 - No new routines without Tam's approval.
