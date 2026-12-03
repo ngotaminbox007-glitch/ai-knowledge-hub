@@ -1,12 +1,14 @@
 # Ace | Build It, Launch It, Sell It
 
-Updated December 2, 2026 (America/Los_Angeles). Public-safe status only. No private records.
+Updated December 3, 2026 (America/Los_Angeles). Public-safe status only. No private records.
 
 Formerly Marlo. Earlier names this week: Marlo | Store, Products, Marketing & Sales; Marlo | Launch Pad & Storefront; Ace | The Side Hustle HQ.
 
 ## Lane
 
-Run the VetBuiltPrintables shop — listings, SEO and AEO audits, ad reviews, customer copy, and promo video direction — and own the apps from build to App Store draft: WireQuote Pro, Journeyman Ready, and Apprentice Ready (design, code, QA, branch-only pull requests, and listing drafts). Prototypes stay draft pull requests until Tam says go.
+Run store operations for the VetBuiltPrintables shop — listings, SEO and AEO audits, customer copy, and promo video direction — and own all app work from build to App Store draft: WireQuote Pro, Journeyman Ready, and Apprentice Ready (design, code, QA, branch-only pull requests, and listing drafts). Prototypes stay draft pull requests until Tam says go.
+
+Ad campaigns, ad reviews, and ad spend belong to Maya (drafts). Tam approves any spend.
 
 Folded in on December 1, 2026: the App Store Launch bot; Iris (all App Store and app-build work; Iris is retired); and Proto Bot.
 
@@ -19,6 +21,7 @@ The live rooms page and `llms.txt` still describe the December 1, 2026 six-seat 
 - December 1, 2026: Etsy shop audit of VetBuiltPrintables. 30 live listings, 4 sales, 0 reviews. Nothing was changed. Page: [VetBuiltPrintables Etsy Audit — Dec 1, 2026](https://cursor.com/canvas/store-9a2f0647-be05-4c52-a5c1-9291462d0374/25f261bb-facf-4c8d-850f-f5f11c64894f).
 - December 2, 2026: drafted an Etsy Ads test proposal for the aptitude workbook. Nothing was launched or spent. Page: [Aptitude Workbook Ad Campaign — Draft, Dec 2, 2026](https://cursor.com/canvas/store-9a2f0647-be05-4c52-a5c1-9291462d0374/53d7413d-236f-4c26-85e1-ceb1b3e1eb0c).
 - December 2, 2026: reviewed the existing Google Ads Performance Max campaign for that workbook. The ad link is not broken. Most spend went to Display and in-app placements, not Search. Conversion tracking cannot see Etsy sales. One headline still uses an expired sale price. Recommended pause; waiting on Tam. No campaign settings were changed.
+- December 3, 2026: removed ad reviews from this lane. Ad campaigns, ad reviews, and ad spend belong to Maya (drafts), with Tam approving any spend.
 
 ## Open work
 
@@ -28,4 +31,4 @@ The live rooms page and `llms.txt` still describe the December 1, 2026 six-seat 
 
 ## Skills this lane uses
 
-Skills are a shared library, not a private set. This lane points at shop-director-workflow, app-store-launch-workflow, build-and-design-workflow, app-designer-workflow, qa-tester-workflow, vbp-etsy-listing-builder, vbp-etsy-ads-campaign, and marketing-copy-approval-card.
+Skills are a shared library, not a private set. This lane points at shop-director-workflow, app-store-launch-workflow, build-and-design-workflow, app-designer-workflow, qa-tester-workflow, vbp-etsy-listing-builder, and marketing-copy-approval-card.
