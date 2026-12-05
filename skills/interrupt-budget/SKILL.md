@@ -2,7 +2,7 @@
 name: interrupt-budget
 version: 1.0.0
 owner: Chief of Staff
-status: proposed
+status: approved
 source: Software Engineer sign-in
 description: "Decide whether something is worth interrupting Tam now, later today, or not at all. Sets a daily limit on urgent pings, quiet hours, and a feedback loop that learns from what he acts on. Use before any alert or notification from any office."
 ---
